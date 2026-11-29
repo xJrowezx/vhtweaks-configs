@@ -17811,6 +17811,14 @@ hash = "954e95463edeb24b8a13e06940077ce4a0b1e03198f3caf46d9ca20c3ecabe3e"
 metafile = true
 
 [[files]]
+file = "mods/ae2insertexportcard-1.18.2-1.0.0.jar"
+hash = "8b073473addf8c6758fe756cc3746bc4cd84f77767dc7d7d408f4114a61511fa"
+
+[[files]]
+file = "mods/ae2searchimprovementsbackport-1.0-all.jar"
+hash = "7e437bb8c2c1474d1d979a2524b54b4523a16b62d404ff27795a039bc3c8b530"
+
+[[files]]
 file = "mods/aeinfinitybooster.pw.toml"
 hash = "6049ce25c35da23208c19374bc6870064144df1f7aabac29f0115af03c8ad9e8"
 metafile = true
