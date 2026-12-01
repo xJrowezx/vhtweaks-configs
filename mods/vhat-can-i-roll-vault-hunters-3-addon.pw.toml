@@ -1,13 +1,13 @@
 name = "VHat Can I Roll? - Vault Hunters 3 addon"
-filename = "vhatcaniroll-1.16.1.jar"
+filename = "vhatcaniroll-1.17.2.jar"
 side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "bb8345859c2ba8c7fe5647badddbce8acb9e1428"
+hash-format = "sha256"
+hash = "7ffefcf6e89a038774b750c088c36072fc4a2260f31d97eef1be87aab2afdd48"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8665269
+file-id = 9934517
 project-id = 1098054

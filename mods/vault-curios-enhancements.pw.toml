@@ -1,13 +1,13 @@
 name = "Vault Curios Enhancements"
-filename = "vault_curios_enhancements-1.14.0.jar"
+filename = "vault_curios_enhancements-1.15.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "d7ea9a40632191ddfd6507e47f716c3cc7207041"
+hash-format = "sha256"
+hash = "39819da1fb9de9ceb983af4a8c7b0b386af3e38f5f5f6fe7d31a46462dd16ebb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7865182
+file-id = 9884065
 project-id = 967059
