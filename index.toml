@@ -14818,7 +14818,7 @@ hash = "652ea9f83092ea87f15dfbbd166b15e3ae3e3a69894f2fcdcead118818ad3778"
 
 [[files]]
 file = "config/the_vault/mod_box.json"
-hash = "21fe0293ee39b23638f1d8ef1c505b9e3a9b3896f7f75ea49ecb94d50fe1e868"
+hash = "b9592e66a1fa018280d2d6b8321fc798496bebb81ef8c11a705fc46034686e96"
 
 [[files]]
 file = "config/the_vault/modifier_groups.json"
@@ -15582,7 +15582,7 @@ hash = "83697e940c40810ce9408dbc6fa60400d84516d7871daf22bd94edf9faa4ae96"
 
 [[files]]
 file = "defaultconfigs/create-server.toml"
-hash = "bac016e1e35444e70e96f6cbddd6cb8ebf8dd0504975a088b0f838179d64aac2"
+hash = "6ceac3c39472a3daa1b321d73613ab5c1cfd1b97d6f14cd72a63a23b9ddbfb92"
 
 [[files]]
 file = "defaultconfigs/curios-server.toml"
@@ -17811,6 +17811,14 @@ hash = "954e95463edeb24b8a13e06940077ce4a0b1e03198f3caf46d9ca20c3ecabe3e"
 metafile = true
 
 [[files]]
+file = "mods/ae2insertexportcard-1.18.2-1.0.0.jar"
+hash = "8b073473addf8c6758fe756cc3746bc4cd84f77767dc7d7d408f4114a61511fa"
+
+[[files]]
+file = "mods/ae2searchimprovementsbackport-1.0-all.jar"
+hash = "7e437bb8c2c1474d1d979a2524b54b4523a16b62d404ff27795a039bc3c8b530"
+
+[[files]]
 file = "mods/aeinfinitybooster.pw.toml"
 hash = "6049ce25c35da23208c19374bc6870064144df1f7aabac29f0115af03c8ad9e8"
 metafile = true
@@ -19538,7 +19546,7 @@ hash = "e9ebbae73c509d2beb23a3868704ffd8a4179a993bdc5ac4e855e4ce192256ac"
 
 [[files]]
 file = "scripts/ae2.zs"
-hash = "456bc2ee5a10e63f862ad53b35417b69d40afbea4ffc0d7370f6cbe07b202446"
+hash = "a1c9d511ab27d3c985f9993f57888c6f9eb7e4cfb11a6371955e478ff701ff36"
 
 [[files]]
 file = "scripts/alexsmobs.zs"
