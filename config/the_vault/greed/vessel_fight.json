@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "health": {
+    "tierOne": 674000.0,
+    "growthPerTier": 1.45,
+    "softWallFromGreedTier": 6,
+    "softWallExtraGrowthPerTier": 1.2,
+    "lateCurveFromGreedTier": 16,
+    "lateCurveGrowthPerTier": 1.6,
+    "finalCurveFromGreedTier": 22,
+    "finalCurveGrowthPerTier": 2.0,
+    "steps": [
+      {
+        "fromGreedTier": 7,
+        "multiplier": 1.75
+      }
+    ]
+  },
+  "phases": [
+    {
+      "key": "hoard",
+      "name": "The Hoard",
+      "color": "#F2C94C",
+      "hpFrom": 100.0,
+      "hpTo": 75.0,
+      "rotation": [
+        "gilded_stomp",
+        "gold_rush",
+        "hoard_grab",
+        "gold_rush"
+      ],
+      "rotationGapTicks": 150,
+      "fillers": [
+        "gilded_combo",
+        "hoard_spin"
+      ],
+      "rangedFillers": [
+        "gilded_volley"
+      ],
+      "gapCloser": "rewind",
+      "passives": []
+    },
+    {
+      "key": "hourglass",
+      "name": "The Hourglass",
+      "color": "#A3E635",
+      "hpFrom": 75.0,
+      "hpTo": 50.0,
+      "rotation": [
+        "hourglass_collapse",
+        "sand_spears",
+        "acid_orbs",
+        "sand_spears"
+      ],
+      "rotationGapTicks": 160,
+      "fillers": [
+        "gilded_combo",
+        "hoard_spin"
+      ],
+      "rangedFillers": [
+        "gilded_volley"
+      ],
+      "gapCloser": "rewind",
+      "passives": [
+        "echo"
+      ],
+      "transitionIn": "transition_hoard_spills"
+    },
+    {
+      "key": "tax",
+      "name": "The Tax",
+      "color": "#D2384B",
+      "hpFrom": 50.0,
+      "hpTo": 25.0,
+      "rotation": [
+        "ledger",
+        "tax_cone",
+        "collection",
+        "tax_cone"
+      ],
+      "rotationGapTicks": 150,
+      "fillers": [
+        "gilded_combo",
+        "hoard_spin"
+      ],
+      "rangedFillers": [
+        "gilded_volley"
+      ],
+      "gapCloser": "rewind",
+      "passives": [
+        "interest"
+      ],
+      "transitionIn": "transition_time_stop"
+    },
+    {
+      "key": "null",
+      "name": "The Null",
+      "color": "#8B5CF6",
+      "hpFrom": 25.0,
+      "hpTo": 0.0,
+      "rotation": [
+        "blitz",
+        "null_stomp",
+        "gold_rush",
+        "hoard_grab",
+        "blitz"
+      ],
+      "rotationGapTicks": 130,
+      "fillers": [
+        "gilded_combo",
+        "hoard_spin"
+      ],
+      "rangedFillers": [
+        "gilded_volley"
+      ],
+      "gapCloser": "rewind",
+      "passives": [
+        "consume",
+        "rifts",
+        "emptyVessel"
+      ],
+      "transitionIn": "transition_empty"
+    }
+  ],
+  "attacks": {
+    "gilded_combo": {
+      "name": "Gilded Combo",
+      "params": {
+        "speed": 0.75,
+        "warn": 12.0,
+        "radius": 4.5,
+        "angle": 110.0,
+        "turn": 0.6,
+        "damage": 14.0
+      }
+    },
+    "hoard_spin": {
+      "name": "Hoard Spin",
+      "params": {
+        "speed": 0.7,
+        "warn": 14.0,
+        "secondWarn": 10.0,
+        "radius": 4.5,
+        "damage": 12.0
+      }
+    },
+    "gilded_volley": {
+      "name": "Gilded Volley",
+      "params": {
+        "blades": 3.0,
+        "spread": 22.0,
+        "warn": 18.0,
+        "length": 20.0,
+        "width": 1.6,
+        "damage": 14.0
+      }
+    },
+    "gilded_stomp": {
+      "name": "Gilded Stomp",
+      "params": {
+        "warn": 28.0,
+        "radius": 6.0,
+        "damage": 50.0,
+        "waveTo": 16.0,
+        "waveSpeed": 0.6,
+        "waveHeight": 0.55,
+        "waveDamage": 15.0,
+        "pools": 4.0,
+        "poolSeconds": 8.0
+      }
+    },
+    "gold_rush": {
+      "name": "Gold Rush",
+      "params": {
+        "aim": 12.0,
+        "lock": 12.0,
+        "length": 18.0,
+        "width": 3.0,
+        "speed": 1.8,
+        "damage": 45.0,
+        "exposed": 30.0
+      }
+    },
+    "hoard_grab": {
+      "name": "Hoard Grab",
+      "params": {
+        "follow": 30.0,
+        "lock": 16.0,
+        "radius": 3.2,
+        "damage": 60.0,
+        "lift": 14.0,
+        "exposed": 40.0
+      }
+    },
+    "rewind": {
+      "name": "Rewind",
+      "params": {
+        "follow": 14.0,
+        "lock": 12.0,
+        "radius": 3.2,
+        "damage": 40.0,
+        "exposed": 24.0
+      }
+    },
+    "sand_spears": {
+      "name": "Sand Spears",
+      "params": {
+        "count": 8.0,
+        "interval": 6.0,
+        "warn": 18.0,
+        "radius": 3.0,
+        "damage": 12.0
+      }
+    },
+    "hourglass_collapse": {
+      "name": "Hourglass Collapse",
+      "params": {
+        "duration": 80.0,
+        "radius": 10.0,
+        "pull": 0.05,
+        "damage": 60.0,
+        "exposed": 30.0
+      }
+    },
+    "acid_orbs": {
+      "name": "Acid Orbs",
+      "params": {
+        "count": 3.0,
+        "speed": 0.2,
+        "turn": 5.0,
+        "life": 200.0,
+        "damage": 18.0,
+        "corroded": 100.0
+      }
+    },
+    "collection": {
+      "name": "Collection",
+      "params": {
+        "maxTicks": 160.0,
+        "breakShare": 1.5,
+        "drainPerSecond": 6.0,
+        "healPerSecond": 0.4,
+        "failDamage": 50.0
+      }
+    },
+    "ledger": {
+      "name": "The Ledger",
+      "params": {
+        "size": 4.0,
+        "radius": 28.5,
+        "warn": 30.0,
+        "gap": 30.0,
+        "damage": 35.0,
+        "stamps": 2.0
+      }
+    },
+    "tax_cone": {
+      "name": "Tax Sweep",
+      "params": {
+        "warn": 26.0,
+        "radius": 10.0,
+        "angle": 160.0,
+        "damage": 45.0,
+        "exposed": 24.0
+      }
+    },
+    "roulette": {
+      "name": "Roulette",
+      "params": {
+        "wedges": 6.0,
+        "spinTicks": 110.0,
+        "firstHop": 2.0,
+        "lastHop": 12.0,
+        "warn": 26.0,
+        "damage": 60.0,
+        "cast": 20.0
+      }
+    },
+    "blitz": {
+      "name": "Blitz",
+      "params": {
+        "blinks": 3.0,
+        "warn": 14.0,
+        "swing": 7.0,
+        "radius": 4.5,
+        "angle": 120.0,
+        "damage": 16.0
+      }
+    },
+    "null_stomp": {
+      "name": "Null Stomp",
+      "params": {
+        "warn": 26.0,
+        "radius": 6.5,
+        "damage": 55.0,
+        "waves": 3.0,
+        "waveGap": 12.0,
+        "waveTo": 18.0,
+        "waveSpeed": 0.65,
+        "waveDamage": 18.0
+      }
+    },
+    "last_call": {
+      "name": "Last Call",
+      "params": {
+        "sealTicks": 40.0,
+        "exposed": 120.0
+      }
+    },
+    "transition_hoard_spills": {
+      "name": "The Hoard Spills",
+      "params": {
+        "warn": 40.0,
+        "inner": 4.0,
+        "damage": 40.0,
+        "motes": 18.0,
+        "adds": 2.0,
+        "length": 140.0
+      }
+    },
+    "transition_time_stop": {
+      "name": "Time Stops",
+      "params": {
+        "greyTicks": 40.0,
+        "waveAt": 44.0,
+        "waveDamage": 20.0,
+        "adds": 2.0,
+        "length": 120.0
+      }
+    },
+    "transition_empty": {
+      "name": "The Vessel Empties",
+      "params": {
+        "motes": 24.0,
+        "lifeSeconds": 4.0,
+        "length": 100.0
+      }
+    }
+  },
+  "fight": {
+    "rotationOrder": "shuffle",
+    "firstAttackTicks": 50,
+    "calmTicksBetweenAttacks": 20,
+    "bossSpeedBlocksPerSecond": 5.0,
+    "kiteDistance": 16.0,
+    "kiteSeconds": 5.0,
+    "rangedFillerMinDistance": 6.0,
+    "rangedFillerGapTicks": 90,
+    "rangedFalloffPercent": 65.0,
+    "rangedFalloffFrom": 8.0,
+    "rangedFalloffTo": 24.0,
+    "phaseGateEnabled": false,
+    "phaseGateSeconds": 25.0,
+    "enrageSeconds": 600.0,
+    "exposedBonusPercent": 50,
+    "guardedReductionPercent": 60.0,
+    "echoDelayTicks": 60,
+    "interestPerStackPercent": 8.0,
+    "gildedPerStackPercent": 5.0,
+    "gildedMaxStacks": 10,
+    "corrodedBonusPercent": 15.0,
+    "mechanicDamagePerPoint": 3.15,
+    "mechanicArmourSharePercent": 30.0,
+    "hitDamagePerPoint": 1.36,
+    "damageGrowthPerGreedTier": 1.15,
+    "damageSteps": [
+      {
+        "fromGreedTier": 7,
+        "multiplier": 2.0
+      }
+    ],
+    "lifeStealBossSharePercent": 25.0,
+    "voidDamagePerSecond": 15.0,
+    "voidMinRadius": 13.0,
+    "voidShrinkPerSecond": 0.15,
+    "curtainDamagePercentPerSecond": 20.0,
+    "addHits": 10,
+    "hitDamagePercent": 100.0,
+    "openingKeepers": 0,
+    "chains": {},
+    "lastCall": {
+      "atPercent": 10.0,
+      "round": [
+        "gilded_stomp",
+        "sand_spears",
+        "ledger",
+        "blitz"
+      ]
+    }
+  },
+  "stagger": {
+    "enabled": true,
+    "threshold": 100.0,
+    "thresholdGrowth": 1.5,
+    "durationTicks": 80,
+    "lockSeconds": 8.0,
+    "decayPerSecond": 5.0,
+    "decayDelaySeconds": 3.0,
+    "perStun": 12.0,
+    "perChill": 4.0,
+    "perFreeze": 15.0,
+    "perGlacialShatter": 20.0,
+    "perShock": 10.0,
+    "perTaunt": 8.0
+  },
+  "grades": {
+    "s": 330,
+    "a": 420,
+    "b": 510
+  },
+  "hoard": {
+    "enabled": true,
+    "spillEveryPercent": 2.0,
+    "motesPerSpill": 3,
+    "exposedMultiplier": 2.0,
+    "flingMin": 3.0,
+    "flingMax": 7.0,
+    "flightTicks": 18,
+    "floatMin": 0.4,
+    "floatMax": 2.6,
+    "fadeSeconds": 7.0,
+    "baseValue": 1.0,
+    "valuePerGreedTier": 0.5,
+    "decayEndSeconds": 600.0,
+    "decayFloor": 35.0,
+    "reputationShare": 0.0,
+    "reputationWorth": 1.0,
+    "killBurstMotes": 40,
+    "killAutoCollectTicks": 30,
+    "killBurstByGrade": {
+      "S": 2.0,
+      "A": 1.5,
+      "B": 1.0,
+      "C": 0.6
+    }
+  },
+  "visual": {
+    "cellSize": 0.125,
+    "edgeCells": 1.5,
+    "warnShare": 0.22,
+    "palette": "danger",
+    "tintEdges": false,
+    "light": "world",
+    "castBar": true,
+    "exposedText": true,
+    "fillAlpha": 0.34,
+    "armedAlpha": 0.16,
+    "holeShare": 0.14,
+    "scorch": true,
+    "burst": true,
+    "curtainBottomColor": "#4A7DFF",
+    "curtainTopColor": "#0B1E5B",
+    "curtainRimColor": "#9CC2FF",
+    "curtainOpacity": 0.6
+  },
+  "score": {
+    "speedPointsPerSecond": 100.0,
+    "cleanMax": 20000.0,
+    "cleanZeroAtMaxHealths": 3.0,
+    "hoardMax": 10000.0,
+    "tierMultiplierPerTier": 0.1,
+    "coinBonusByGrade": {
+      "S": 0.5,
+      "A": 0.25,
+      "B": 0.1,
+      "C": 0.0
+    },
+    "reputationCratesByGrade": {
+      "S": 1.0,
+      "A": 0.6,
+      "B": 0.3,
+      "C": 0.0
+    },
+    "firstClearCrate": true
+  },
+  "party": {
+    "maxPlayers": 4,
+    "healthPerExtraPlayerPercent": 75.0
+  },
+  "awakenings": []
+}

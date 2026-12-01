@@ -1,0 +1,44 @@
+{
+  "perPlayerCap": 64,
+  "stepLength": 0.7,
+  "trails": {
+    "dust": {
+      "name": "Dust",
+      "colorMode": "TINT",
+      "palette": [],
+      "emitters": [
+        {
+          "shape": "PIXEL",
+          "trigger": "DISTANCE",
+          "spacing": 0.22,
+          "interval": 0,
+          "count": 1.0,
+          "heightMin": 0.02,
+          "heightMax": 0.12,
+          "spread": 0.25,
+          "behind": 0.2,
+          "sizeMin": 1,
+          "sizeMax": 2,
+          "lifeMin": 14,
+          "lifeMax": 24,
+          "riseMin": 0.006,
+          "riseMax": 0.016,
+          "outward": 0.012,
+          "kick": 0.0,
+          "gravity": 0.0,
+          "drag": 0.9,
+          "bounce": 0.0,
+          "sway": 0.0,
+          "twinkle": 0.0,
+          "glint": 0.0,
+          "hold": 0.3,
+          "alpha": 0.7,
+          "flat": false,
+          "stick": false,
+          "align": false,
+          "hueStep": 0.0
+        }
+      ]
+    }
+  }
+}

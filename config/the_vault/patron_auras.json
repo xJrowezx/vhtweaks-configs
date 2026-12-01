@@ -1,0 +1,148 @@
+{
+  "auras": {
+    "dweller": {
+      "color": "#ff5555",
+      "colorLight": "",
+      "colorDark": "",
+      "radius": 0.7,
+      "cellSize": 0.125,
+      "fill": 0.1,
+      "softness": 0.4,
+      "edgeCells": 1,
+      "edgeAlpha": 0.22,
+      "pulseSeconds": 4.0,
+      "pulseDepth": 0.15,
+      "twinkle": 0.3,
+      "snap": true,
+      "details": []
+    },
+    "cheeser": {
+      "color": "#ffff55",
+      "colorLight": "",
+      "colorDark": "",
+      "radius": 0.7,
+      "cellSize": 0.125,
+      "fill": 0.1,
+      "softness": 0.4,
+      "edgeCells": 1,
+      "edgeAlpha": 0.22,
+      "pulseSeconds": 4.0,
+      "pulseDepth": 0.15,
+      "twinkle": 0.3,
+      "snap": true,
+      "details": [
+        {
+          "kind": "TWINKLE",
+          "count": 4,
+          "speed": 0.25,
+          "radiusShare": 0.8,
+          "height": 0.06,
+          "size": 1,
+          "alpha": 0.8,
+          "rate": 2.0,
+          "period": 3.0,
+          "life": 20
+        }
+      ]
+    },
+    "goblin": {
+      "color": "#00ff00",
+      "colorLight": "",
+      "colorDark": "",
+      "radius": 0.7,
+      "cellSize": 0.125,
+      "fill": 0.1,
+      "softness": 0.4,
+      "edgeCells": 1,
+      "edgeAlpha": 0.22,
+      "pulseSeconds": 4.0,
+      "pulseDepth": 0.15,
+      "twinkle": 0.3,
+      "snap": true,
+      "details": [
+        {
+          "kind": "RISE",
+          "count": 4,
+          "speed": 0.02,
+          "radiusShare": 0.8,
+          "height": 0.06,
+          "size": 1,
+          "alpha": 0.8,
+          "rate": 2.0,
+          "period": 3.0,
+          "life": 20
+        }
+      ]
+    },
+    "champion": {
+      "color": "#ffaa00",
+      "colorLight": "",
+      "colorDark": "",
+      "radius": 0.7,
+      "cellSize": 0.125,
+      "fill": 0.1,
+      "softness": 0.4,
+      "edgeCells": 1,
+      "edgeAlpha": 0.22,
+      "pulseSeconds": 4.0,
+      "pulseDepth": 0.15,
+      "twinkle": 0.3,
+      "snap": true,
+      "details": [
+        {
+          "kind": "ORBIT",
+          "count": 4,
+          "speed": 0.25,
+          "radiusShare": 0.8,
+          "height": 0.06,
+          "size": 1,
+          "alpha": 0.9,
+          "rate": 2.0,
+          "period": 3.0,
+          "life": 20
+        }
+      ]
+    },
+    "legend": {
+      "color": "#55ffff",
+      "colorLight": "",
+      "colorDark": "",
+      "radius": 0.7,
+      "cellSize": 0.125,
+      "fill": 0.1,
+      "softness": 0.4,
+      "edgeCells": 1,
+      "edgeAlpha": 0.22,
+      "pulseSeconds": 4.0,
+      "pulseDepth": 0.15,
+      "twinkle": 0.3,
+      "snap": true,
+      "details": [
+        {
+          "kind": "RIPPLE",
+          "count": 4,
+          "speed": 0.25,
+          "radiusShare": 0.8,
+          "height": 0.06,
+          "size": 1,
+          "alpha": 0.35,
+          "rate": 2.0,
+          "period": 3.0,
+          "life": 20
+        },
+        {
+          "kind": "ORBIT",
+          "count": 4,
+          "speed": -0.18,
+          "radiusShare": 0.8,
+          "height": 0.06,
+          "size": 1,
+          "alpha": 0.9,
+          "rate": 2.0,
+          "period": 3.0,
+          "life": 20
+        }
+      ]
+    }
+  }
+}

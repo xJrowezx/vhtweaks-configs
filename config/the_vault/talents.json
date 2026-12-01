@@ -6,7 +6,6 @@
         "type": "tiered",
         "id": "Intelligence",
         "name": "Intelligence",
-        "maxLearnableTier": 4,
         "tiers": [
           {
             "type": "gear_attribute",
@@ -14,7 +13,8 @@
             "value": 4.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_1"
           },
           {
             "type": "gear_attribute",
@@ -22,7 +22,8 @@
             "value": 8.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_2"
           },
           {
             "type": "gear_attribute",
@@ -30,7 +31,8 @@
             "value": 16.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_3"
           },
           {
             "type": "gear_attribute",
@@ -38,7 +40,8 @@
             "value": 24.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_4"
           },
           {
             "type": "gear_attribute",
@@ -46,7 +49,8 @@
             "value": 32.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_5"
           },
           {
             "type": "gear_attribute",
@@ -54,7 +58,8 @@
             "value": 40.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_6"
           },
           {
             "type": "gear_attribute",
@@ -62,7 +67,8 @@
             "value": 48.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_7"
           },
           {
             "type": "gear_attribute",
@@ -70,7 +76,8 @@
             "value": 56.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_8"
           },
           {
             "type": "gear_attribute",
@@ -78,7 +85,8 @@
             "value": 64.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_9"
           },
           {
             "type": "gear_attribute",
@@ -86,7 +94,8 @@
             "value": 72.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_10"
           },
           {
             "type": "gear_attribute",
@@ -94,7 +103,8 @@
             "value": 80.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_11"
           },
           {
             "type": "gear_attribute",
@@ -102,7 +112,8 @@
             "value": 88.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_12"
           },
           {
             "type": "gear_attribute",
@@ -110,7 +121,8 @@
             "value": 96.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_13"
           },
           {
             "type": "gear_attribute",
@@ -118,7 +130,8 @@
             "value": 104.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_14"
           },
           {
             "type": "gear_attribute",
@@ -126,7 +139,8 @@
             "value": 112.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_15"
           },
           {
             "type": "gear_attribute",
@@ -134,7 +148,8 @@
             "value": 120.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_16"
           },
           {
             "type": "gear_attribute",
@@ -142,7 +157,8 @@
             "value": 144.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_17"
           },
           {
             "type": "gear_attribute",
@@ -150,16 +166,15 @@
             "value": 180.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "intelligence_18"
           }
         ]
       },
-
       {
         "type": "tiered",
         "id": "Haste",
         "name": "Haste",
-        "maxLearnableTier": 3,
         "tiers": [
           {
             "type": "effect",
@@ -167,7 +182,8 @@
             "amplifier": 1,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "haste_1"
           },
           {
             "type": "effect",
@@ -175,7 +191,8 @@
             "amplifier": 2,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "haste_2"
           },
           {
             "type": "effect",
@@ -183,7 +200,8 @@
             "amplifier": 3,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "haste_3"
           },
           {
             "type": "effect",
@@ -191,7 +209,8 @@
             "amplifier": 4,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "haste_4"
           },
           {
             "type": "effect",
@@ -199,7 +218,8 @@
             "amplifier": 5,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 0
+            "unlockLevel": 0,
+            "id": "haste_5"
           }
         ]
       },
@@ -1126,6 +1146,58 @@
         "children": [
           {
             "type": "tiered",
+            "id": "Horde_Mastery",
+            "name": "Horde Reaping",
+            "tiers": [
+              {
+                "type": "player_stat",
+                "stat": "SOUL_CHANCE",
+                "value": 0.5,
+                "enemy": "@the_vault:mob_type/horde",
+                "learnPointCost": 1,
+                "regretPointCost": 1,
+                "unlockLevel": 0
+              },
+              {
+                "type": "player_stat",
+                "stat": "SOUL_CHANCE",
+                "value": 1.0,
+                "enemy": "@the_vault:mob_type/horde",
+                "learnPointCost": 1,
+                "regretPointCost": 1,
+                "unlockLevel": 0
+              },
+              {
+                "type": "player_stat",
+                "stat": "SOUL_CHANCE",
+                "value": 1.5,
+                "enemy": "@the_vault:mob_type/horde",
+                "learnPointCost": 1,
+                "regretPointCost": 1,
+                "unlockLevel": 0
+              },
+              {
+                "type": "player_stat",
+                "stat": "SOUL_CHANCE",
+                "value": 2.0,
+                "enemy": "@the_vault:mob_type/horde",
+                "learnPointCost": 1,
+                "regretPointCost": 1,
+                "unlockLevel": 0
+              },
+              {
+                "type": "player_stat",
+                "stat": "SOUL_CHANCE",
+                "value": 2.5,
+                "enemy": "@the_vault:mob_type/horde",
+                "learnPointCost": 1,
+                "regretPointCost": 1,
+                "unlockLevel": 0
+              }
+            ]
+          },
+          {
+            "type": "tiered",
             "id": "Assassin_Mastery",
             "name": "Assassin Mastery",
             "tiers": [
@@ -1726,58 +1798,6 @@
             "unlockLevel": 0,
             "id": "sorcery_18"
           }
-        ]
-      },
-      {
-        "type": "tiered",
-        "id": "Horde_Mastery",
-        "name": "Horde Reaping",
-        "tiers": [
-          {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 0.5,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-          {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 1.0,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-          {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 1.5,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-          {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 2.0,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-          {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 2.5,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              }
         ]
       },
 
@@ -6333,158 +6353,6 @@
         ]
       },
 
-
-      {
-        "type": "tiered",
-        "id": "Potent_Elixir",
-        "name": "Potent Elixir",
-        "maxLearnableTier": 3,
-        "tiers": [
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 4.0,
-            "additionalCooldownReduction": 0.04,
-            "additionalAbilityLevels": 1,
-            "additionalFlatMana": 20,
-            "additionalPercentMana": 0.1,
-            "additionalDuration": 100,
-            "additionalAmplifier": 1,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 8.0,
-            "additionalCooldownReduction": 0.08,
-            "additionalAbilityLevels": 2,
-            "additionalFlatMana": 40,
-            "additionalPercentMana": 0.15,
-            "additionalDuration": 200,
-            "additionalAmplifier": 2,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 12.0,
-            "additionalCooldownReduction": 0.12,
-            "additionalAbilityLevels": 3,
-            "additionalFlatMana": 60,
-            "additionalPercentMana": 0.2,
-            "additionalDuration": 300,
-            "additionalAmplifier": 3,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 16.0,
-            "additionalCooldownReduction": 0.13,
-            "additionalAbilityLevels": 4,
-            "additionalFlatMana": 80,
-            "additionalPercentMana": 0.22,
-            "additionalDuration": 360,
-            "additionalAmplifier": 4,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 20.0,
-            "additionalCooldownReduction": 0.14,
-            "additionalAbilityLevels": 5,
-            "additionalFlatMana": 100,
-            "additionalPercentMana": 0.24,
-            "additionalDuration": 500,
-            "additionalAmplifier": 4,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 24.0,
-            "additionalCooldownReduction": 0.14,
-            "additionalAbilityLevels": 5,
-            "additionalFlatMana": 120,
-            "additionalPercentMana": 0.25,
-            "additionalDuration": 420,
-            "additionalAmplifier": 4,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 28.0,
-            "additionalCooldownReduction": 0.15,
-            "additionalAbilityLevels": 5,
-            "additionalFlatMana": 140,
-            "additionalPercentMana": 0.26,
-            "additionalDuration": 480,
-            "additionalAmplifier": 5,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 32.0,
-            "additionalCooldownReduction": 0.16,
-            "additionalAbilityLevels": 5,
-            "additionalFlatMana": 160,
-            "additionalPercentMana": 0.27,
-            "additionalDuration": 540,
-            "additionalAmplifier": 5,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 36.0,
-            "additionalCooldownReduction": 0.17,
-            "additionalAbilityLevels": 6,
-            "additionalFlatMana": 180,
-            "additionalPercentMana": 0.28,
-            "additionalDuration": 600,
-            "additionalAmplifier": 5,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 40.0,
-            "additionalCooldownReduction": 0.18,
-            "additionalAbilityLevels": 7,
-            "additionalFlatMana": 200,
-            "additionalPercentMana": 0.29,
-            "additionalDuration": 660,
-            "additionalAmplifier": 6,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 44.0,
-            "additionalCooldownReduction": 0.19,
-            "additionalAbilityLevels": 8,
-            "additionalFlatMana": 220,
-            "additionalPercentMana": 0.3,
-            "additionalDuration": 720,
-            "additionalAmplifier": 6,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          }
-        ]
-      },
       {
         "type": "tiered",
         "id": "Healthy_Elixir",
@@ -6619,6 +6487,7 @@
           }
         ]
       },
+
       {
         "type": "tiered",
         "id": "Lunge",

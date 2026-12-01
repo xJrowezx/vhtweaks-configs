@@ -1,0 +1,1037 @@
+{
+  "LEVELS": [
+    {
+      "level": 0,
+      "rewards": [
+        {
+          "value": {
+            "item": "minecraft:oak_log",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 10.0
+        },
+        {
+          "value": {
+            "item": "minecraft:spruce_log",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 8.0
+        },
+        {
+          "value": {
+            "item": "minecraft:birch_log",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 8.0
+        },
+        {
+          "value": {
+            "item": "minecraft:sand",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 8.0
+        },
+        {
+          "value": {
+            "item": "minecraft:gravel",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 6.0
+        },
+        {
+          "value": {
+            "item": "minecraft:clay_ball",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 6.0
+        },
+        {
+          "value": {
+            "item": "minecraft:coal",
+            "count": {
+              "min": 24,
+              "max": 48,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 6.0
+        },
+        {
+          "value": {
+            "item": "minecraft:bone",
+            "count": {
+              "min": 16,
+              "max": 32,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:string",
+            "count": {
+              "min": 16,
+              "max": 32,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:sugar_cane",
+            "count": {
+              "min": 8,
+              "max": 16,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:iron_ingot",
+            "count": {
+              "min": 12,
+              "max": 24,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:copper_ingot",
+            "count": {
+              "min": 24,
+              "max": 48,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:redstone",
+            "count": {
+              "min": 24,
+              "max": 48,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:lapis_lazuli",
+            "count": {
+              "min": 16,
+              "max": 32,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:gold_ingot",
+            "count": {
+              "min": 8,
+              "max": 16,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:slime_ball",
+            "count": {
+              "min": 8,
+              "max": 16,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:obsidian",
+            "count": {
+              "min": 8,
+              "max": 16,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 1.0
+        },
+        {
+          "value": {
+            "item": "minecraft:ender_pearl",
+            "count": {
+              "min": 4,
+              "max": 8,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 1.0
+        },
+        {
+          "value": {
+            "item": "minecraft:diamond",
+            "count": {
+              "min": 3,
+              "max": 6,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "rewards": [
+        {
+          "value": {
+            "item": "minecraft:oak_log",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 8.0
+        },
+        {
+          "value": {
+            "item": "minecraft:dark_oak_log",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 6.0
+        },
+        {
+          "value": {
+            "item": "minecraft:sand",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 6.0
+        },
+        {
+          "value": {
+            "item": "minecraft:gravel",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:clay_ball",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:coal",
+            "count": {
+              "min": 48,
+              "max": 96,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:netherrack",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:soul_sand",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:iron_ingot",
+            "count": {
+              "min": 24,
+              "max": 48,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:gold_ingot",
+            "count": {
+              "min": 16,
+              "max": 32,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:redstone",
+            "count": {
+              "min": 48,
+              "max": 96,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:lapis_lazuli",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:quartz",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:glowstone_dust",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:prismarine_shard",
+            "count": {
+              "min": 16,
+              "max": 32,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:obsidian",
+            "count": {
+              "min": 16,
+              "max": 32,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:ender_pearl",
+            "count": {
+              "min": 8,
+              "max": 16,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:blaze_rod",
+            "count": {
+              "min": 6,
+              "max": 12,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 1.0
+        },
+        {
+          "value": {
+            "item": "minecraft:diamond",
+            "count": {
+              "min": 6,
+              "max": 12,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 1.0
+        },
+        {
+          "value": {
+            "item": "minecraft:emerald",
+            "count": {
+              "min": 8,
+              "max": 16,
+              "type": "uniform"
+            },
+            "rarity": "OMEGA"
+          },
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "level": 40,
+      "rewards": [
+        {
+          "value": {
+            "item": "minecraft:oak_log",
+            "count": {
+              "min": 96,
+              "max": 192,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 6.0
+        },
+        {
+          "value": {
+            "item": "minecraft:sand",
+            "count": {
+              "min": 96,
+              "max": 192,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:clay_ball",
+            "count": {
+              "min": 96,
+              "max": 192,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:netherrack",
+            "count": {
+              "min": 128,
+              "max": 256,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:soul_sand",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:iron_ingot",
+            "count": {
+              "min": 48,
+              "max": 96,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:gold_ingot",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:redstone",
+            "count": {
+              "min": 96,
+              "max": 192,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:quartz",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:glowstone_dust",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:prismarine_shard",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:obsidian",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:ender_pearl",
+            "count": {
+              "min": 16,
+              "max": 32,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:blaze_rod",
+            "count": {
+              "min": 12,
+              "max": 24,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:diamond",
+            "count": {
+              "min": 10,
+              "max": 20,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 1.0
+        },
+        {
+          "value": {
+            "item": "minecraft:emerald",
+            "count": {
+              "min": 16,
+              "max": 32,
+              "type": "uniform"
+            },
+            "rarity": "OMEGA"
+          },
+          "weight": 0.5
+        },
+        {
+          "value": {
+            "item": "minecraft:netherite_scrap",
+            "count": {
+              "min": 1,
+              "max": 2,
+              "type": "uniform"
+            },
+            "rarity": "OMEGA"
+          },
+          "weight": 0.25
+        }
+      ]
+    },
+    {
+      "level": 60,
+      "rewards": [
+        {
+          "value": {
+            "item": "minecraft:oak_log",
+            "count": {
+              "min": 128,
+              "max": 256,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:sand",
+            "count": {
+              "min": 128,
+              "max": 256,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:netherrack",
+            "count": {
+              "min": 192,
+              "max": 384,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:soul_sand",
+            "count": {
+              "min": 96,
+              "max": 192,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:iron_ingot",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:gold_ingot",
+            "count": {
+              "min": 48,
+              "max": 96,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:redstone",
+            "count": {
+              "min": 128,
+              "max": 256,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:quartz",
+            "count": {
+              "min": 96,
+              "max": 192,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:glowstone_dust",
+            "count": {
+              "min": 96,
+              "max": 192,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:obsidian",
+            "count": {
+              "min": 48,
+              "max": 96,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:ender_pearl",
+            "count": {
+              "min": 24,
+              "max": 48,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:blaze_rod",
+            "count": {
+              "min": 16,
+              "max": 32,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:diamond",
+            "count": {
+              "min": 14,
+              "max": 28,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 1.5
+        },
+        {
+          "value": {
+            "item": "minecraft:emerald",
+            "count": {
+              "min": 24,
+              "max": 48,
+              "type": "uniform"
+            },
+            "rarity": "OMEGA"
+          },
+          "weight": 0.75
+        },
+        {
+          "value": {
+            "item": "minecraft:netherite_scrap",
+            "count": {
+              "min": 2,
+              "max": 4,
+              "type": "uniform"
+            },
+            "rarity": "OMEGA"
+          },
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "level": 80,
+      "rewards": [
+        {
+          "value": {
+            "item": "minecraft:oak_log",
+            "count": {
+              "min": 192,
+              "max": 384,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:netherrack",
+            "count": {
+              "min": 256,
+              "max": 512,
+              "type": "uniform"
+            },
+            "rarity": "COMMON"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:iron_ingot",
+            "count": {
+              "min": 96,
+              "max": 192,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 5.0
+        },
+        {
+          "value": {
+            "item": "minecraft:gold_ingot",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 4.0
+        },
+        {
+          "value": {
+            "item": "minecraft:redstone",
+            "count": {
+              "min": 192,
+              "max": 384,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:quartz",
+            "count": {
+              "min": 128,
+              "max": 256,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:glowstone_dust",
+            "count": {
+              "min": 128,
+              "max": 256,
+              "type": "uniform"
+            },
+            "rarity": "RARE"
+          },
+          "weight": 3.0
+        },
+        {
+          "value": {
+            "item": "minecraft:obsidian",
+            "count": {
+              "min": 64,
+              "max": 128,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:ender_pearl",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:blaze_rod",
+            "count": {
+              "min": 24,
+              "max": 48,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 2.0
+        },
+        {
+          "value": {
+            "item": "minecraft:diamond",
+            "count": {
+              "min": 20,
+              "max": 40,
+              "type": "uniform"
+            },
+            "rarity": "EPIC"
+          },
+          "weight": 1.5
+        },
+        {
+          "value": {
+            "item": "minecraft:emerald",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "uniform"
+            },
+            "rarity": "OMEGA"
+          },
+          "weight": 1.0
+        },
+        {
+          "value": {
+            "item": "minecraft:netherite_scrap",
+            "count": {
+              "min": 3,
+              "max": 6,
+              "type": "uniform"
+            },
+            "rarity": "OMEGA"
+          },
+          "weight": 0.75
+        }
+      ]
+    }
+  ]
+}

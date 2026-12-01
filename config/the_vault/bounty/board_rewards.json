@@ -1,0 +1,76 @@
+{
+  "rewardsByRarity": {
+    "COMMON": [
+      {
+        "minLevel": 0,
+        "maxLevel": -1,
+        "minGreedTier": 0,
+        "scalesWithGreedTier": false,
+        "identified": false,
+        "type": "item",
+        "weight": 1,
+        "itemStack": {
+          "item": "the_vault:vault_gold"
+        },
+        "minAmount": 1,
+        "maxAmount": 4,
+        "minCoinCost": 0,
+        "maxCoinCost": 0
+      }
+    ],
+    "RARE": [
+      {
+        "minLevel": 0,
+        "maxLevel": -1,
+        "minGreedTier": 0,
+        "scalesWithGreedTier": false,
+        "identified": false,
+        "type": "item",
+        "weight": 1,
+        "itemStack": {
+          "item": "the_vault:vault_gold"
+        },
+        "minAmount": 1,
+        "maxAmount": 4,
+        "minCoinCost": 0,
+        "maxCoinCost": 0
+      }
+    ],
+    "EPIC": [
+      {
+        "minLevel": 0,
+        "maxLevel": -1,
+        "minGreedTier": 0,
+        "scalesWithGreedTier": false,
+        "identified": false,
+        "type": "item",
+        "weight": 1,
+        "itemStack": {
+          "item": "the_vault:vault_gold"
+        },
+        "minAmount": 1,
+        "maxAmount": 4,
+        "minCoinCost": 0,
+        "maxCoinCost": 0
+      }
+    ],
+    "OMEGA": [
+      {
+        "minLevel": 0,
+        "maxLevel": -1,
+        "minGreedTier": 0,
+        "scalesWithGreedTier": false,
+        "identified": false,
+        "type": "item",
+        "weight": 1,
+        "itemStack": {
+          "item": "the_vault:vault_gold"
+        },
+        "minAmount": 1,
+        "maxAmount": 4,
+        "minCoinCost": 0,
+        "maxCoinCost": 0
+      }
+    ]
+  }
+}

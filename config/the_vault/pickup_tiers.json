@@ -1,0 +1,34 @@
+{
+  "defaultTier": "plain",
+  "scrappedTier": "notable",
+  "gear": {
+    "mixed_roll": {
+      "tier": "notable"
+    },
+    "scrappy": {
+      "tier": "plain"
+    },
+    "common": {
+      "tier": "plain"
+    },
+    "rare": {
+      "tier": "notable"
+    },
+    "epic": {
+      "tier": "rare"
+    },
+    "omega": {
+      "tier": "jackpot"
+    },
+    "unique": {
+      "tier": "jackpot"
+    },
+    "chaotic": {
+      "tier": "jackpot"
+    },
+    "legendary": {
+      "tier": "jackpot"
+    }
+  },
+  "items": {}
+}

@@ -1,0 +1,93 @@
+{
+  "offeredScrolls": 3,
+  "baseActiveBounties": 1,
+  "refreshBasePrice": 2.0,
+  "refreshPriceGrowth": 1.1,
+  "heatPerRefresh": 1,
+  "heatPerAbandon": 1,
+  "coolingPerFinishedBounty": 1,
+  "renownRangePerRarity": {
+    "COMMON": {
+      "min": 1,
+      "max": 4
+    },
+    "RARE": {
+      "min": 5,
+      "max": 8
+    },
+    "EPIC": {
+      "min": 9,
+      "max": 12
+    },
+    "OMEGA": {
+      "min": 13,
+      "max": 16
+    }
+  },
+  "reputationPerRarity": {
+    "COMMON": {
+      "min": 3,
+      "max": 6
+    },
+    "RARE": {
+      "min": 7,
+      "max": 9
+    },
+    "EPIC": {
+      "min": 10,
+      "max": 12
+    },
+    "OMEGA": {
+      "min": 13,
+      "max": 20
+    }
+  },
+  "baseRarityWeights": {
+    "COMMON": 70.0,
+    "RARE": 20.0,
+    "EPIC": 8.0,
+    "OMEGA": 2.0
+  },
+  "rarityWeightChangePerRank": {
+    "COMMON": -1.0,
+    "RARE": 0.3,
+    "EPIC": 0.5,
+    "OMEGA": 0.2
+  },
+  "rarityRankFalloff": 17.5,
+  "ranks": [
+    {
+      "renownCost": 9,
+      "rewardName": "Elytra",
+      "rewards": [
+        {
+          "item": "minecraft:elytra",
+          "nbt": "{Damage:0}"
+        }
+      ]
+    },
+    {
+      "renownCost": 18,
+      "rewardName": "Unidentified Artifact",
+      "rewards": [
+        {
+          "item": "the_vault:unidentified_artifact"
+        }
+      ]
+    }
+  ],
+  "endlessRank": {
+    "renownCost": 150,
+    "rewardName": "Bounty Crate",
+    "rewards": [
+      {
+        "item": "the_vault:vault_crate_bounty"
+      }
+    ]
+  },
+  "flavorLinesByType": {
+    "vault": [
+      "Someone has to do it. Why not you?"
+    ]
+  }
+}

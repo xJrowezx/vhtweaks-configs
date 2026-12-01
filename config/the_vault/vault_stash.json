@@ -1,0 +1,42 @@
+{
+  "categories": [
+    {
+      "id": "gems",
+      "name": "Gems",
+      "icon": "minecraft:diamond",
+      "items": [
+        "minecraft:diamond"
+      ],
+      "itemTags": []
+    }
+  ],
+  "ladders": [],
+  "breakdowns": [],
+  "facetedFocus": "minecraft:barrier",
+  "logLines": 20,
+  "logMergeSeconds": 60,
+  "looks": {
+    "models": [
+      {
+        "id": "wooden_boxed",
+        "name": "Boxed Crate",
+        "variant": "Wooden",
+        "tint": "#FFFFFF",
+        "sound": "the_vault:vault_stash_open_wooden",
+        "unlock": {
+          "type": "default"
+        }
+      }
+    ],
+    "particles": [
+      {
+        "id": "none",
+        "name": "No particles",
+        "trail": "",
+        "unlock": {
+          "type": "default"
+        }
+      }
+    ]
+  }
+}

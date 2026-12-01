@@ -1,0 +1,33 @@
+{
+  "tasks": [
+    {
+      "id": "defeat_horde_mobs",
+      "title": "Defeat [{n} Horde mobs]",
+      "type": "kill",
+      "kind": "COUNT",
+      "normalNumber": 40,
+      "maxRarity": "EPIC",
+      "weight": 1.0,
+      "minLevel": 0,
+      "maxLevel": -1,
+      "minGreedTier": 0,
+      "targetGrowthPerGreedTier": 0.0,
+      "effort": 0,
+      "task": {
+        "children": [],
+        "operating": false,
+        "filter": "@minecraft:horde",
+        "counter": {
+          "variables": {},
+          "target": {
+            "count": 40,
+            "type": "constant"
+          },
+          "predicate": "GREATER_OR_EQUAL_TO",
+          "type": "target"
+        },
+        "type": "kill_entity"
+      }
+    }
+  ]
+}

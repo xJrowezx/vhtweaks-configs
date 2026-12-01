@@ -1,0 +1,16 @@
+{
+  "damagePerReputation": {
+    "min": 0.0025,
+    "max": 0.0125,
+    "step": 1.0E-4
+  },
+  "damageTakenPerReputation": {
+    "min": 5.0E-4,
+    "max": 0.002,
+    "step": 1.0E-4
+  },
+  "uses": 30,
+  "cacheDropFromTier": 12,
+  "cacheDropChance": 0.01,
+  "cacheDropChancePerTier": 0.001
+}
