@@ -14566,7 +14566,7 @@ hash = "61ed713a40a2aa30587a578fbe33c8f7575055cd90e0712789adac87f15f6b8b"
 
 [[files]]
 file = "config/the_vault/greed/greed_tree.json"
-hash = "344a8d25a064fe343356457c026bc4d6aebbd46549564691e71cce98294cf5c9"
+hash = "639226e165afdf8d02b7c5a3827b08395821d273769ff35faa2caf4da0a59cf9"
 
 [[files]]
 file = "config/the_vault/greed/greed_vaults.json"
