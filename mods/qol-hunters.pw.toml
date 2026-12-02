@@ -3,8 +3,8 @@ filename = "QOL-Hunters-0.43.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha256"
-hash = "1b306b4b2b1d3c218b3d94ca4cc7db6f7fc9d0be6b58e6c87bacdea34283689a"
+hash-format = "sha1"
+hash = "88317597aad7f802822595ca22d34283eece04ce"
 mode = "metadata:curseforge"
 
 [update]
