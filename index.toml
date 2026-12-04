@@ -15022,7 +15022,7 @@ hash = "ff0f7d6261a8eeeaecfa431887744638c624d51bc39b1646ce3beb9ae95fbf6d"
 
 [[files]]
 file = "config/the_vault/recipes/jewel_crafting_recipes.json"
-hash = "39aabfb93ba836b4a7ca17cafc968cc1c7ce386b7d3561a7d51f286fc1a145cf"
+hash = "83245d48271619e5b8f53eef64ad6a63a434d3c86d6ee1b1145a86c3cbadc682"
 
 [[files]]
 file = "config/the_vault/recipes/jewel_recipes.json"
