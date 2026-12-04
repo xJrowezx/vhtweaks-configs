@@ -4416,6 +4416,16 @@
       "id": "the_vault:vault/decor/city/plane",
       "name": "City Plane",
       "1.0": "config/the_vault/gen/1.0/template_pools/vault/decor/city/plane.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/00_test_rooms",
+      "name": "00 Test Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/00_test_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/00_test_common_rooms",
+      "name": "00 Test Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/00_test_common_rooms.json"
     }
   ]
 }

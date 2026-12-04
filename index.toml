@@ -11801,6 +11801,14 @@ file = "config/the_vault/gen/1.0/template_pools/vault/portals/portals.json"
 hash = "eff76b2011b8a2512fa64dc053b952550d0dbfd0f882b2edd0a32d4ba325dc27"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/00_test_common_rooms.json"
+hash = "42b9b8a26c91f7ba2c9fcb38093a314c9bd683769856c4e186614392f2728fd3"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/00_test_rooms.json"
+hash = "14da89d19eb66c189329ff11fb6be83fafbb7d92627aae714979a51057fe1bd3"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/aurora_cave_common_rooms.json"
 hash = "71176c5e4a79f7090a7d79581539154a253919887b37a0311b4e1c482ac9bbcb"
 
@@ -14133,6 +14141,10 @@ file = "config/the_vault/gen/1.0/template_pools/vault/vendor_rooms/vendor_rooms.
 hash = "be9bdfd9937ed80ca0e6e00556739e6fbfd95fa137766d475be6d493505865f2"
 
 [[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_00_test.json"
+hash = "a63bb755c5d5a5e46a5a285f7d26bdcf4f034a22d781d9691eb1aee649075e0c"
+
+[[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_aurora_cave.json"
 hash = "e8b22996b7e8aed51f174270fee1f6ede136ab2b78731c44b9703ff7121a5987"
 
@@ -14510,7 +14522,7 @@ hash = "98b5bd2810aca02159116cc4ea14586fadfcc9d1d40f298b1e08df439d701dda"
 
 [[files]]
 file = "config/the_vault/gen/template_pools.json"
-hash = "2dd40b571c22f4a9971089ed1f67928ebf4761ee5a8e4548059b153ca62a7275"
+hash = "5af172933d2139ad99e59ec49654cde4beb938128604e89d3ec7d2e2dbc76c38"
 
 [[files]]
 file = "config/the_vault/gen/templates.json"
@@ -14518,7 +14530,7 @@ hash = "580046d7b8746313a7c9019b6f7f7d0a9bdd8f963993cee6dfe2cfe732166f7b"
 
 [[files]]
 file = "config/the_vault/gen/themes.json"
-hash = "f7b6b80449fac632029d3b41d7c439e5d699fcbfbe2b126e34ce854de3952b27"
+hash = "60b30595613d9d16949bf10e8ed9b0eca508148c679c4fd46fa3636d18de35a7"
 
 [[files]]
 file = "config/the_vault/greed/greed.json"

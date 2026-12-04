@@ -1,6 +1,12 @@
 {
   "keys": [
     {
+      "id": "the_vault:classic_vault_00_test",
+      "name": "00 Test",
+      "color": 4367861,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_00_test.json"
+    },
+    {
       "id": "the_vault:classic_vault_plastic",
       "name": "Fantastic",
       "color": 4367861,
