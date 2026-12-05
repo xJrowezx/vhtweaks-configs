@@ -15370,7 +15370,7 @@ hash = "75afcf3735317b5ed85ff02ffea919e85dae76914be4a3079611ad4443d523b5"
 
 [[files]]
 file = "config/the_vault/vault_stash.json"
-hash = "2cf4405abfe5ce9813f3f2973ebf770465bb58df2709c7607468074b2c7cdb32"
+hash = "062e71eb9a5b3d4c179117e937fe0744cb1c9e3db839f523b1c4b45a761e8379"
 
 [[files]]
 file = "config/the_vault/vault_stats.json"
