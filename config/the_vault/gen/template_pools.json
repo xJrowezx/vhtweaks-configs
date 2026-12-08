@@ -4426,6 +4426,247 @@
       "id": "the_vault:vault/rooms/00_test_common_rooms",
       "name": "00 Test Common Rooms",
       "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/00_test_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/prismatic_umbra_rooms",
+      "name": "Prismatic Umbra Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/prismatic_umbra_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/prismatic_umbra_common_rooms",
+      "name": "Prismatic Umbra Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/prismatic_umbra_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/prismatic_umbra_starts",
+      "name": "Prismatic Umbra Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/prismatic_umbra_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/prismatic_umbra_tunnels",
+      "name": "Prismatic Umbra Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/prismatic_umbra_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/prismatic_lumen_rooms",
+      "name": "Prismatic Lumen Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/prismatic_lumen_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/prismatic_lumen_common_rooms",
+      "name": "Prismatic Lumen Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/prismatic_lumen_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/prismatic_lumen_starts",
+      "name": "Prismatic Lumen Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/prismatic_lumen_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/prismatic_lumen_tunnels",
+      "name": "Prismatic Lumen Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/prismatic_lumen_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/cherry_grove_rooms",
+      "name": "Cherry Grove Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/cherry_grove_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/cherry_grove_common_rooms",
+      "name": "Cherry Grove Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/cherry_grove_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/cherry_grove_starts",
+      "name": "Cherry Grove Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/cherry_grove_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/cherry_grove_tunnels",
+      "name": "Cherry Grove Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/cherry_grove_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/cherry_grove_rooms_pink",
+      "name": "Pink Cherry Grove Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/cherry_grove_rooms_pink.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/cherry_grove_common_rooms_pink",
+      "name": "Pink Cherry Grove Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/cherry_grove_common_rooms_pink.json"
+    },
+    {
+      "id": "the_vault:vault/starts/cherry_grove_starts_pink",
+      "name": "Pink Cherry Grove Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/cherry_grove_starts_pink.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/cherry_grove_tunnels_pink",
+      "name": "Pink Cherry Grove Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/cherry_grove_tunnels_pink.json"
+    },
+
+    {
+      "id": "the_vault:vault/rooms/cherry_grove_rooms_red",
+      "name": "Rec Cherry Grove Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/cherry_grove_rooms_red.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/cherry_grove_common_rooms_red",
+      "name": "Red Cherry Grove Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/cherry_grove_common_rooms_red.json"
+    },
+    {
+      "id": "the_vault:vault/starts/cherry_grove_starts_red",
+      "name": "Red Cherry Grove Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/cherry_grove_starts_red.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/cherry_grove_tunnels_red",
+      "name": "Red Cherry Grove Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/cherry_grove_tunnels_red.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/autumn_cherry_grove_rooms",
+      "name": "Autumn Cherry Grove Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/autumn_cherry_grove_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/autumn_cherry_grove_common_rooms",
+      "name": "Autumn Cherry Grove Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/autumn_cherry_grove_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/autumn_cherry_grove_starts",
+      "name": "Autumn Cherry Grove Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/autumn_cherry_grove_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/autumn_cherry_grove_tunnels",
+      "name": "Autumn Cherry Grove Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/autumn_cherry_grove_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/burger_king_rooms",
+      "name": "Burger King Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/burger_king_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/burger_king_common_rooms",
+      "name": "Burger King Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/burger_king_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/burger_king_starts",
+      "name": "Burger King Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/burger_king_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/burger_king_tunnels",
+      "name": "Burger King Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/burger_king_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/mc_donalds_rooms",
+      "name": "McDonalds Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/mc_donalds_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/mc_donalds_common_rooms",
+      "name": "McDonalds Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/mc_donalds_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/mc_donalds_starts",
+      "name": "McDonalds Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/mc_donalds_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/mc_donalds_tunnels",
+      "name": "McDonalds Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/mc_donalds_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ancient_idona_common_rooms",
+      "name": "Ancient Idona Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ancient_idona_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ancient_tenos_common_rooms",
+      "name": "Ancient Tenos Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ancient_tenos_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ancient_velara_common_rooms",
+      "name": "Ancient Velara Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ancient_velara_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ancient_wendarr_common_rooms",
+      "name": "Ancient Wendarr Common Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ancient_wendarr_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/ancient_idona_tunnels",
+      "name": "Ancient Idona Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/ancient_idona_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/ancient_tenos_tunnels",
+      "name": "Ancient Tenos Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/ancient_tenos_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/ancient_velara_tunnels",
+      "name": "Ancient Velara Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/ancient_velara_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/ancient_wendarr_tunnels",
+      "name": "Ancient Wendarr Tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/ancient_wendarr_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/starts/ancient_idona_starts",
+      "name": "Ancient Idona Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/ancient_idona_starts.json"
+    },
+    {
+      "id": "the_vault:vault/starts/ancient_tenos_starts",
+      "name": "Ancient Tenos Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/ancient_tenos_starts.json"
+    },
+    {
+      "id": "the_vault:vault/starts/ancient_velara_starts",
+      "name": "Ancient Velara Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/ancient_velara_starts.json"
+    },
+    {
+      "id": "the_vault:vault/starts/ancient_wendarr_starts",
+      "name": "Ancient Wendarr Starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/ancient_wendarr_starts.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ancient_idona_rooms",
+      "name": "Ancient Idona Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ancient_idona_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ancient_tenos_rooms",
+      "name": "Ancient Tenos Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ancient_tenos_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ancient_velara_rooms",
+      "name": "Ancient Velara Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ancient_velara_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ancient_wendarr_rooms",
+      "name": "Ancient Wendarr Rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ancient_wendarr_rooms.json"
     }
   ]
 }

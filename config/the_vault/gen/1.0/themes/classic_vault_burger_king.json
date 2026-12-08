@@ -1,0 +1,14 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/burger_king_starts",
+  "rooms": "the_vault:vault/rooms/burger_king_rooms",
+  "tunnels": "the_vault:vault/tunnels/burger_king_tunnels",
+  "ambient_light": 0.12,
+  "fog_color": 16114624,
+  "grass_color": 10728794,
+  "foliage_color": 9285194,
+  "water_color": 4889520,
+  "water_fog_color": 4889520,
+  "particle": "minecraft:ash",
+  "particle_probability": 0.003
+}

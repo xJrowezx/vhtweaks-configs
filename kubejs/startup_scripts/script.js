@@ -45,6 +45,10 @@ onEvent('item.registry', event => {
 
 onEvent('block.registry', event => {
 
+    //Black Ice
+	event.create('black_ice').displayName('Black Ice').material('ice').hardness(0.5).resistance(0.5).tagBlock('minecraft:mineable/pickaxe').requiresTool(true)
+    event.create('packed_black_ice').displayName('Packed Black Ice').material('ice').hardness(0.5).resistance(0.5).tagBlock('minecraft:mineable/pickaxe').requiresTool(true)
+
     //Alpha Theme
 	event.create('alpha_cobblestone').displayName('Alpha Cobblestone').material('stone').hardness(2.0).resistance(6.0).tagBlock('minecraft:mineable/pickaxe').requiresTool(true)
     event.create('alpha_cobblestone_mossy').displayName('Alpha Mossy Cobblestone').material('stone').hardness(2.0).resistance(6.0).tagBlock('minecraft:mineable/pickaxe').requiresTool(true)

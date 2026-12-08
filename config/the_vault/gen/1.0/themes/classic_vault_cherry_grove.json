@@ -1,0 +1,14 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/cherry_grove_starts",
+  "rooms": "the_vault:vault/rooms/cherry_grove_rooms",
+  "tunnels": "the_vault:vault/tunnels/cherry_grove_tunnels",
+  "ambient_light": 0.125,
+  "fog_color": 16766691,
+  "grass_color": 16777215,
+  "foliage_color": 5877296,
+  "water_color": 7128768,
+  "water_fog_color": 11067096,
+  "particle": "minecraft:white_ash",
+  "particle_probability": 0.01
+}

@@ -190,7 +190,10 @@
       "the_vault:jack_poison",
       "the_vault:grinch",
 
-      "the_vault:vault_yellow_gummy_soldier"
+      "the_vault:vault_yellow_gummy_soldier",
+
+      "woldsvaults:hostile_chicken",
+      "woldsvaults:hostile_pig"
       
     ],
     "the_vault:assassin": [
@@ -286,7 +289,9 @@
       "auxiliaryblocks:gingerbread_man",
       "auxiliaryblocks:gingerbread_man_small",
 
-      "auxiliaryblocks:snowdood"
+      "auxiliaryblocks:snowdood",
+      "woldsvaults:hostile_sheep",
+      "woldsvaults:hostile_turkey"
     ],
     "the_vault:tank": [
       "the_vault:t3_zombie",
@@ -303,7 +308,8 @@
       "the_vault:plastic_tank",
       "the_vault:plastic_villager_tank",
       "the_vault:craftenstein",
-      "the_vault:yeti"
+      "the_vault:yeti",
+      "the_vault:aggressive_cow"
     ],
     "the_vault:winterwalker": [
       "the_vault:winterwalker_t0",
@@ -346,7 +352,9 @@
       "the_vault:dungeon_black_widow_spider",
       "the_vault:dungeon_pillager",
       "the_vault:dungeon_vindicator",
-      "the_vault:dungeon_skeleton"
+      "the_vault:dungeon_skeleton",
+      "woldsvaults:witchskall",
+      "woldsvaults:vault_necromancer"
     ],
     "the_vault:illagers": [
       "minecraft:vindicator",

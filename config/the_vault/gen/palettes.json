@@ -2539,6 +2539,71 @@
       "id": "the_vault:city/base",
       "name": "City Base",
       "1.0": "config/the_vault/gen/1.0/palettes/city/base.json"
+    },
+    {
+      "id": "the_vault:universal_ancient_idona",
+      "name": "Universal Ancient Idona",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_ancient_idona.json"
+    },
+    {
+      "id": "the_vault:universal_ancient_tenos",
+      "name": "Universal Ancient Tenos",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_ancient_tenos.json"
+    },
+    {
+      "id": "the_vault:universal_ancient_velara",
+      "name": "Universal Ancient Velara",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_ancient_velara.json"
+    },
+    {
+      "id": "the_vault:universal_ancient_wendarr",
+      "name": "Universal Ancient Wendarr",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_ancient_wendarr.json"
+    },
+    {
+      "id": "the_vault:universal_autumn_cherry_grove",
+      "name": "Universal Autumn Cherry Grove",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_autumn_cherry_grove.json"
+    },
+    {
+      "id": "the_vault:universal_cherry_grove",
+      "name": "Universal Cherry Grove White",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_cherry_grove.json"
+    },
+    {
+      "id": "the_vault:universal_cherry_grove_pink",
+      "name": "Universal Cherry Grove Pink",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_cherry_grove_pink.json"
+    },
+    {
+      "id": "the_vault:universal_cherry_grove_red",
+      "name": "Universal Cherry Grove Red",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_cherry_grove_red.json"
+    },
+    {
+      "id": "the_vault:universal_mc_donalds",
+      "name": "Universal McDonalds",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_mc_donalds.json"
+    },
+    {
+      "id": "the_vault:universal_burger_king",
+      "name": "Universal Burger King",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_burger_king.json"
+    },
+    {
+      "id": "the_vault:universal_prismatic_umbra",
+      "name": "Universal Prismatic Umbra",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_prismatic_umbra.json"
+    },
+    {
+      "id": "the_vault:universal_prismatic_lumen",
+      "name": "Universal Prismatic Lumen",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_prismatic_lumen.json"
+    },
+    {
+      "id": "the_vault:generic/spawners/barnyard_mobs",
+      "name": "Barnyard Mobs",
+      "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/barnyard_mobs.json"
     }
   ]
 }

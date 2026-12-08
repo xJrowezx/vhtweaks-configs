@@ -359,6 +359,114 @@
         "amountMax": 1
       },
       "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_prismatic_lumen\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_prismatic_umbra\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_ancient_idona\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_ancient_tenos\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_ancient_velara\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_ancient_wendarr\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_autumn_cherry_grove\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_autumn_cherry_grove_red\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_autumn_cherry_grove_pink\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_cherry_grove\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_burger_king\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
+    },
+    {
+      "value": {
+        "id": "the_vault:augment",
+        "nbt": "{theme:\"the_vault:classic_vault_mc_donalds\"}",
+        "amountMin": 1,
+        "amountMax": 1
+      },
+      "weight": 1
     }
   ]
 }
