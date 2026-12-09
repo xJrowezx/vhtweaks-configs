@@ -1322,7 +1322,7 @@ hash = "5d331f4fa1cf036021fa0c91c841c21963ccd0b762b776b1e9574229c8c37d70"
 
 [[files]]
 file = "config/the_vault/alchemy_table.json"
-hash = "caee36e92b1fe2311361c8fb8b29aec39d0d9c1bce935f8ecb157586224b8ab6"
+hash = "9542a277f3594eb5226a2ddee4cf5a06fc072c676f5464d0cd3ccd05157ff87f"
 
 [[files]]
 file = "config/the_vault/ancient_copper_golem.json"
@@ -1666,7 +1666,7 @@ hash = "67466c6b37667a2a8e2b4e871ddc277c4f881fa18abc89553f6100b94266a9ce"
 
 [[files]]
 file = "config/the_vault/gear/gear_roll_type_pools.json"
-hash = "7fbd84378be08125a5ef2333eb03de6f58d2b838670454fbac1f86c167624c30"
+hash = "f990120506d5d69cfac329da2dc46ecd18dadc73d17434d1039d87d3e238694e"
 
 [[files]]
 file = "config/the_vault/gear/gear_tags.json"
@@ -14934,11 +14934,11 @@ hash = "e7354c22e472194e40ad0f6c40db5d2ef5fd294e752a3823911161f4d4f33279"
 
 [[files]]
 file = "config/the_vault/jewel_pouch.json"
-hash = "242ed0baf884eea1024e2c18cf86aa166d916192ee2461dda55d4064d1a4da5e"
+hash = "a0dbd5d2db2356aa98c0240bf2c51f915427c053de673ca945a4fef68da534b4"
 
 [[files]]
 file = "config/the_vault/jewel_size.json"
-hash = "d15b123a61683eebd5bdcb154bb15e402873380fed395e97ba39293a6a9c0d44"
+hash = "33b55f0ab5da04b90cddc897c7cec786b46f827af4f9c3cc269ef017a305d9c7"
 
 [[files]]
 file = "config/the_vault/lang/de_de/abilities_descriptions.json"
@@ -15190,7 +15190,7 @@ hash = "e7354c22e472194e40ad0f6c40db5d2ef5fd294e752a3823911161f4d4f33279"
 
 [[files]]
 file = "config/the_vault/monolith.json"
-hash = "d0c0e992fce993001d0c13dba38b6c7058b345da30f16cf7bbca9c443fce9ac5"
+hash = "db6faa56314b3fec846398becb0bcd80449ef1213b0d4488a946032fc8274659"
 
 [[files]]
 file = "config/the_vault/mystery_box.json"
@@ -15622,7 +15622,7 @@ hash = "937a7d9384ee32a42732e9e8b2d1a320f6b0462a207330145a60342ca3682313"
 
 [[files]]
 file = "config/the_vault/vault_modifier_pools.json"
-hash = "a2cf19b2c7724f20ba957ac8b7d3a1ebd4c4c54e1e59df4639fe898b234512f0"
+hash = "9a859c2e80aceeae6fddafb9a933745d25bbfcacbe497915caa65c335e70ba85"
 
 [[files]]
 file = "config/the_vault/vault_modifiers.json"
@@ -15886,7 +15886,7 @@ hash = "6be6e956e6daa5d6d2b7a2eed01072ef61366eceffd4ade443ab199888a53d8a"
 
 [[files]]
 file = "config/vaultlootbeams.json"
-hash = "21005e02713c80dde1b1127a1a6e304c9358706035c00cb81fff9633318d38d3"
+hash = "4a14e71337f42b77cf94143a9558ada0c108fd91c9dc6d8611c1998879b7344a"
 
 [[files]]
 file = "config/vhapi-client.toml"
@@ -18214,7 +18214,7 @@ hash = "9cbf85e316dfa648baca8facd9d8d87afc23b4ed1b5ae492ef7353afa7e0e523"
 
 [[files]]
 file = "mods/VHTweaks-0.23.2-all.jar"
-hash = "587402dd5119cd0590060f2ebc0d8a441c5b59361fa3fcf14ceff2fa0c326df0"
+hash = "4abcf2973a51272ffd365e44546a9017759fab34a4b8b508bc71895bd73a0310"
 
 [[files]]
 file = "mods/additional-lanterns.pw.toml"
