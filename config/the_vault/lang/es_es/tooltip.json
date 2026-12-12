@@ -601,10 +601,6 @@
       "value": "Inserta en una Maquina Expendedora para comerciar"
     },
     {
-      "item": "the_vault:orb_frame",
-      "value": "Base de fabricacion para Orbes de Habilidad"
-    },
-    {
       "item": "the_vault:skill_shard",
       "value": "Ingrediente de fabricacion para Orbes de Habilidad"
     },

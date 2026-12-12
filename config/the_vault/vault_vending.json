@@ -400,18 +400,6 @@
     {
       "buy": {
         "id": "the_vault:vault_gold",
-        "amount": 48
-      },
-      "sell": {
-        "id": "the_vault:orb_frame",
-        "amount": 1
-      },
-      "max_trades": 1,
-      "times_traded": 0
-    },
-    {
-      "buy": {
-        "id": "the_vault:vault_gold",
         "amount": 4
       },
       "sell": {

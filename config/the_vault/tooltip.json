@@ -673,10 +673,6 @@
       "value": "Insert in to a Vending Machine to trade"
     },
     {
-      "item": "the_vault:orb_frame",
-      "value": "Crafting base for Skill Orbs"
-    },
-    {
       "item": "the_vault:skill_shard",
       "value": "Crafting ingredient for Skill Orbs"
     },
