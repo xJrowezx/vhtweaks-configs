@@ -1366,7 +1366,7 @@ hash = "41246dab547b1ee8e56f7051d73a899d2c85e35bac1c85f8ca9db92a1f1a4954"
 
 [[files]]
 file = "config/the_vault/augment.json"
-hash = "ecd04e50410e3f879e37bfaba93738947648c85578af1d726400f3314b86169f"
+hash = "04f8a45425d1356109ceacaa7b6a3297f31e7edd8bf50bd0a5472e2b3b6b7006"
 
 [[files]]
 file = "config/the_vault/augment_box.json"
@@ -15342,11 +15342,11 @@ hash = "b8481409da66d8e134bc4eafff504923efc3d310f80b6b7a19442e3534c0c9c6"
 
 [[files]]
 file = "config/the_vault/researches.json"
-hash = "60be7e585d6ac6b031ff4d2deee9957b59633ffdf2bf12bced5a2ec0debdeb10"
+hash = "767111853eb4c1b628c628682e68e53f369a000f47ccff3997b6f685cbfe953c"
 
 [[files]]
 file = "config/the_vault/researches_groups.json"
-hash = "fd86f32f4e0cceec25dce264c642ecca359f5ebb7247ad6044523a955ea91342"
+hash = "d311bed3afb53e70c0bcc31a3280763200e1ad19ac30613b4095729b5d279b6d"
 
 [[files]]
 file = "config/the_vault/researches_groups_styles.json"
@@ -15354,7 +15354,7 @@ hash = "ce9a93ff1cd2ffc24f9fbc295719b97ff38d393f94ca8eac0d4a755423ed7696"
 
 [[files]]
 file = "config/the_vault/researches_gui_styles.json"
-hash = "96981aeccab07326a3744481ece59950964f4ce6e28a387d77d3a5350fd9e467"
+hash = "8cb39941d2cc549912d7029b445452e00d97e2fdc074484bda8329ad788e8823"
 
 [[files]]
 file = "config/the_vault/royale_loot.json"
@@ -15406,7 +15406,7 @@ hash = "9c4bfce4394d20d6ff58d706fb4ae4bbcc00cc4d3a888a8521facfe5d6a5d2a9"
 
 [[files]]
 file = "config/the_vault/skill_descriptions.json"
-hash = "0e42d8ac1527541cecf94541169c338d55e27b4f74010081d7030ea830645edd"
+hash = "3ad83f4bdd8347dfb1473092fada187f43f1fbc6b9c7330dfa0846421724d3e6"
 
 [[files]]
 file = "config/the_vault/skill_gates.json"
@@ -15450,7 +15450,7 @@ hash = "64e0e34b9d4bc78a036d8bbbd2dab83786579c4d36ce355a2b65aa37d8beae23"
 
 [[files]]
 file = "config/the_vault/theme_augment_lore.json"
-hash = "2e1fad306b81e51f08e313ebf1972504e6688cd4ac7230bef64c0ef901685ecb"
+hash = "26b587f45aaf6645356093dd71052c56ea046a2672cc08b73c3ea2cb38eba439"
 
 [[files]]
 file = "config/the_vault/tile_groups.json"
