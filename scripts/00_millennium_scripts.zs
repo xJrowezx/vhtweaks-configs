@@ -290,20 +290,6 @@ craftingTable.remove(<item:woldsvaults:crystal_seal_zealot>);
 
 //added recipe
 
-//prisms
-craftingTable.addShaped("wolds_pog_prism", <item:woldsvaults:pog_prism>, [
-        [<item:the_vault:perfect_larimar>, <item:the_vault:perfect_black_opal>, <item:the_vault:perfect_benitoite>],
-        [<item:the_vault:gem_pog>, <item:the_vault:gem_echo>, <item:the_vault:gem_pog>],
-        [<item:the_vault:perfect_painite>, <item:the_vault:perfect_black_opal>, <item:the_vault:perfect_alexandrite>]
-    ]);
-
-craftingTable.addShaped("wolds_extraordinary_pog_prism", <item:woldsvaults:extraordinary_pog_prism>, [
-        [<item:the_vault:extraordinary_larimar>, <item:the_vault:extraordinary_black_opal>, <item:the_vault:extraordinary_benitoite>],
-        [<item:woldsvaults:pog_prism>, <item:the_vault:extraordinary_echo_gem>, <item:woldsvaults:pog_prism>],
-        [<item:the_vault:extraordinary_painite>, <item:the_vault:extraordinary_black_opal>, <item:the_vault:extraordinary_alexandrite>]
-    ]);
-
-
 //seals
 
 craftingTable.addShaped("wold_crystal_seal_spirits_1", <item:woldsvaults:crystal_seal_spirits>, [
