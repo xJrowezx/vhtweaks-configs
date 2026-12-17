@@ -127,6 +127,136 @@
       ]
     },
     {
+      "unlockLevel": 50,
+      "id": "woldsvaults:crystal_seal_alchemy",
+      "output": {
+        "AMOUNT": 1,
+        "ITEM": "woldsvaults:crystal_seal_alchemy",
+        "NBT": "{}"
+      },
+      "inputs": [
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_empty",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 24,
+          "ITEM": "the_vault:gem_alexandrite",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 64,
+          "ITEM": "the_vault:vault_essence",
+          "NBT": "{}"
+        }
+      ]
+    },
+    {
+      "unlockLevel": 50,
+      "id": "woldsvaults:crystal_seal_doomsayer",
+      "output": {
+        "AMOUNT": 1,
+        "ITEM": "woldsvaults:crystal_seal_doomsayer",
+        "NBT": "{}"
+      },
+      "inputs": [
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_prophet",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 24,
+          "ITEM": "the_vault:gem_alexandrite",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 64,
+          "ITEM": "the_vault:vault_essence",
+          "NBT": "{}"
+        }
+      ]
+    },
+    {
+      "unlockLevel": 50,
+      "id": "woldsvaults:crystal_seal_enchanter",
+      "output": {
+        "AMOUNT": 1,
+        "ITEM": "woldsvaults:crystal_seal_enchanter",
+        "NBT": "{}"
+      },
+      "inputs": [
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_sage",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 24,
+          "ITEM": "the_vault:gem_alexandrite",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 64,
+          "ITEM": "the_vault:vault_essence",
+          "NBT": "{}"
+        }
+      ]
+    },
+    {
+      "unlockLevel": 50,
+      "id": "woldsvaults:crystal_seal_spirits",
+      "output": {
+        "AMOUNT": 1,
+        "ITEM": "woldsvaults:crystal_seal_spirits",
+        "NBT": "{}"
+      },
+      "inputs": [
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_scout",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 24,
+          "ITEM": "the_vault:gem_alexandrite",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 64,
+          "ITEM": "the_vault:vault_essence",
+          "NBT": "{}"
+        }
+      ]
+    },
+    {
+      "unlockLevel": 50,
+      "id": "woldsvaults:crystal_seal_unhinged",
+      "output": {
+        "AMOUNT": 1,
+        "ITEM": "woldsvaults:crystal_seal_unhinged",
+        "NBT": "{}"
+      },
+      "inputs": [
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_hunter",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_chaos",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 24,
+          "ITEM": "the_vault:gem_alexandrite",
+          "NBT": "{}"
+        }
+      ]
+    },
+    {
       "unlockLevel": 60,
       "id": "the_vault:crystal_seal_collector",
       "output": {

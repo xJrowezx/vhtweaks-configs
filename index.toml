@@ -15290,7 +15290,7 @@ hash = "e36987595acbfe1877e98509823052a7f8eab4df3f8124d8866fee3bc1456b70"
 
 [[files]]
 file = "config/the_vault/recipes/crystal_seal_recipes.json"
-hash = "6ec46ece5ee8d3edcca4d70bafbdcbcd8dfbbf4d2b9b4f2028d8c012f268d9d5"
+hash = "9882aa8980f638abf7dfb1b20f90867b78b04439944fc516d5b2690b29f18afe"
 
 [[files]]
 file = "config/the_vault/recipes/deck_recipes.json"
@@ -18290,7 +18290,7 @@ hash = "9cbf85e316dfa648baca8facd9d8d87afc23b4ed1b5ae492ef7353afa7e0e523"
 
 [[files]]
 file = "mods/VHTweaks-0.23.2-all.jar"
-hash = "4abcf2973a51272ffd365e44546a9017759fab34a4b8b508bc71895bd73a0310"
+hash = "e40c36c504fb72d3891e8d46eaacf18bfe780300e8cba8756bc94e5a1a745c38"
 
 [[files]]
 file = "mods/additional-lanterns.pw.toml"
