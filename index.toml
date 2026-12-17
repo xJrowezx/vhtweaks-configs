@@ -15402,7 +15402,7 @@ hash = "9c4bfce4394d20d6ff58d706fb4ae4bbcc00cc4d3a888a8521facfe5d6a5d2a9"
 
 [[files]]
 file = "config/the_vault/skill_descriptions.json"
-hash = "3ad83f4bdd8347dfb1473092fada187f43f1fbc6b9c7330dfa0846421724d3e6"
+hash = "5d97cfddf489bfe5e47db4f31f122d5e9b322ff6844792d40991e75dcc488c6f"
 
 [[files]]
 file = "config/the_vault/skill_gates.json"
@@ -15434,7 +15434,7 @@ hash = "674b9af423146c4506ab84664419012f7319e55ff216e0babe5fb003c2c61b49"
 
 [[files]]
 file = "config/the_vault/talents_gui_styles.json"
-hash = "5065faa7320db2819f1978c43df9fb4bdcb061a8c02ace21eb53408dceec5928"
+hash = "b9deaebfb884f1ad0ad8a24a79e278c52d360fd36dc4a578f73cf84122e5ffa4"
 
 [[files]]
 file = "config/the_vault/team_tasks.json"
@@ -18289,6 +18289,10 @@ file = "minecraft/config/the_vault/woldsvaults_portals.json"
 hash = "9cbf85e316dfa648baca8facd9d8d87afc23b4ed1b5ae492ef7353afa7e0e523"
 
 [[files]]
+file = "mods/QOL-Hunters-0.43.1.jar"
+hash = "fbd365d3c629272aa66b3ad63e04f48a469090b286b6bea33bbe38c6da30b5b5"
+
+[[files]]
 file = "mods/VHTweaks-0.23.2-all.jar"
 hash = "0a58bc360a94a3178ff47760b0337d11b9565fb4ac26027bf555ff929507ef56"
 
@@ -19233,11 +19237,6 @@ hash = "e6cbf651a33f49184ccca12f0852d82347b28477a7658d6ccfd2580802dc3019"
 metafile = true
 
 [[files]]
-file = "mods/qol-hunters.pw.toml"
-hash = "28f73b9ad83045d20a3b50afbc4cac2141b717a5a798f33a87ca411bb16e1576"
-metafile = true
-
-[[files]]
 file = "mods/quark.pw.toml"
 hash = "323bf0949b42dbb97a7c35d17f436a7b2c7eb463cc97f46a54469ff3a0bad027"
 metafile = true
@@ -19908,7 +19907,7 @@ hash = "f0ac22c91075799831792da2026b403668f7cc2b568d15a3270111755b2490b3"
 
 [[files]]
 file = "scripts/00_millennium_scripts.zs"
-hash = "87ffa67ed2342a10e4ff9a3bbbff73f158df7c2501c48910dda0e104ede17642"
+hash = "9b47bf566ee9a81d0f898eb4d2e3886bdb901367840557bfccc0db344558dbb5"
 
 [[files]]
 file = "scripts/00_remove_recipes.zs"
