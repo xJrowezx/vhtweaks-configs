@@ -3,8 +3,8 @@ filename = "vhapi-6.1.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha256"
-hash = "3eecd911c0b6573953f00b16a392ba139761cd49a7a58b493e5a6b2b425da827"
+hash-format = "sha1"
+hash = "9ffc07a45fb369e37eff797c281b3815efb16bfa"
 mode = "metadata:curseforge"
 
 [update]
