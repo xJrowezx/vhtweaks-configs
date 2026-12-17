@@ -1113,22 +1113,6 @@
     },
     {
       "itemRestrictions": {
-        "the_vault:vault_harvester": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
-        }
-      },
-      "blockRestrictions": {},
-      "entityRestrictions": {},
-      "name": "Soul Harvester",
-      "cost": 2,
-      "usesKnowledge": true
-    },
-    {
-      "itemRestrictions": {
         "sophisticatedstorage:storage_link": {
           "restricts": {
             "HITTABILITY": true,

@@ -9754,19 +9754,13 @@
         "text":"Unlocks the "
       },
       {
-        "text":"Soul Harvester","color":"yellow"
+        "text":"Vault Salvager","color":"yellow"
       },
       {
         "text":" and the "
       },
       {
-        "text":"Vault Salvager","color":"yellow"
-      },
-      {
-        "text":", two faster ways of breaking items down into "
-      },
-      {
-        "text":"Soul Essence","color":"light_purple"
+        "text":"Soul Harvester","color":"yellow"
       },
       {
         "text":".\n\nThe "
@@ -9775,7 +9769,16 @@
         "text":"Vault Salvager","color":"yellow"
       },
       {
-        "text":" is the upgraded version of the recycler, a much faster way to recycle gear.\n\nBoth automatically pull from an inventory above and push to an inventory below."
+        "text":" is the upgraded version of the recycler, a much faster way to recycle gear"
+      },
+      {
+        "text":".\n\nThe "
+      },
+      {
+        "text":"Soul Harvester","color":"yellow"
+      },
+      {
+        "text":" is the upgraded version of the soul diffuser, a much faster way to recycle vault trash.\n\nBoth automatically pull from an inventory above and push to an inventory below."
       }
     ],
 
