@@ -109,7 +109,7 @@
       "icon": "the_vault:gui/skills/toxic_reaction"
     },
     "Fatal_Strike": {
-      "x": -80,
+      "x": -120,
       "y": 240,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/skills/fatal_strike_damage"
@@ -127,7 +127,7 @@
       "icon": "the_vault:gui/skills/well_fit"
     },
     "Mana_Steal": {
-      "x": -40,
+      "x": -60,
       "y": 240,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/skills/mana_steal"
@@ -139,7 +139,7 @@
       "icon": "the_vault:gui/skills/life_steal"
     },
     "Cleave": {
-      "x": -40,
+      "x": -60,
       "y": 285,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/skills/cleave"
@@ -340,20 +340,14 @@
       "frameType": "RECTANGULAR",
       "icon": "woldsvaults:gui/skills/medic"
     },
-    "Potent_Elixir": {
-      "x": -216,
-      "y": 320,
-      "frameType": "RECTANGULAR",
-      "icon": "woldsvaults:gui/skills/potent_elixir"
-    },
     "Healthy_Elixir": {
-      "x": -168,
+      "x": -192,
       "y": 320,
       "frameType": "RECTANGULAR",
       "icon": "woldsvaults:gui/skills/healthy_elixir"
     },
     "Execution_Strike": {
-      "x": -80,
+      "x": -120,
       "y": 320,
       "frameType": "RECTANGULAR",
       "icon": "woldsvaults:gui/skills/execution_strike"
@@ -365,7 +359,7 @@
       "icon": "woldsvaults:gui/skills/arcane_strike"
     },
     "Fanged_Strike": {
-      "x": -40,
+      "x": -60,
       "y": 320,
       "frameType": "RECTANGULAR",
       "icon": "woldsvaults:gui/skills/fanged_strike"

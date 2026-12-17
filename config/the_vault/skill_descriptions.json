@@ -751,7 +751,7 @@
       },
       {
         "text": "+5.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "2 ",
@@ -759,7 +759,7 @@
       },
       {
         "text": "+10.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "3 ",
@@ -767,7 +767,7 @@
       },
       {
         "text": "+15.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "4 ",
@@ -775,7 +775,7 @@
       },
       {
         "text": "+20.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "5 ",
@@ -783,7 +783,7 @@
       },
       {
         "text": "+25.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "6 ",
@@ -791,7 +791,7 @@
       },
       {
         "text": "+30.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "7 ",
@@ -799,7 +799,7 @@
       },
       {
         "text": "+35.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "8 ",
@@ -807,7 +807,7 @@
       },
       {
         "text": "+40.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "\n\nOverlevels\n",
@@ -827,7 +827,7 @@
       },
       {
         "text": "+45.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "10 ",
@@ -835,7 +835,7 @@
       },
       {
         "text": "+50.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "11 ",
@@ -843,7 +843,7 @@
       },
       {
         "text": "+55.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "12 ",
@@ -851,7 +851,7 @@
       },
       {
         "text": "+60.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "13 ",
@@ -859,7 +859,7 @@
       },
       {
         "text": "+65.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "14 ",
@@ -867,7 +867,7 @@
       },
       {
         "text": "+70.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "15 ",
@@ -875,7 +875,7 @@
       },
       {
         "text": "+75.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "16 ",
@@ -883,7 +883,7 @@
       },
       {
         "text": "+80.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "17 ",
@@ -891,7 +891,7 @@
       },
       {
         "text": "+85.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       },
       {
         "text": "18 ",
@@ -899,7 +899,7 @@
       },
       {
         "text": "+90.0%\n",
-        "color": "#90FF00"
+        "color": "yellow"
       }
     ],
     "Healthy_Elixir": [
@@ -922,25 +922,10 @@
       },
       {
         "text": "max health",
-        "color": "#8EEDD9"
+        "color": "#7DF587"
       },
       {
-        "text": ".\n\nDepending on the tier, the amount restored will be modified: "
-      },
-      {
-        "text": "\nVial: 50% reduction"
-      },
-      {
-        "text": "\nPotion: 25% reduction"
-      },
-      {
-        "text": "\nMixture: 0% reduction"
-      },
-      {
-        "text": "\nBrew: 50% increase"
-      },
-      {
-        "text": ".\n1 "
+        "text": ".\n\n1 "
       },
       {
         "text": "+20%",
