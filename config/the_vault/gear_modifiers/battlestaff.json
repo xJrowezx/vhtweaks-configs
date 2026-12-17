@@ -248,53 +248,6 @@
       {
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
-        "identifier": "the_vault:mod_added_ability_level_manashield",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerManaShield"
-        ],
-        "tiers": [
-          {
-            "minLevel": 25,
-            "maxLevel": -1,
-            "weight": 20,
-            "value": {
-              "abilityKey": "Mana_Shield",
-              "levelChange": 1
-            }
-          },
-          {
-            "minLevel": 50,
-            "maxLevel": -1,
-            "weight": 8,
-            "value": {
-              "abilityKey": "Mana_Shield",
-              "levelChange": 2
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 80,
-            "value": {
-              "abilityKey": "Mana_Shield",
-              "levelChange": 3
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 80,
-            "value": {
-              "abilityKey": "Mana_Shield",
-              "levelChange": 4
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:added_ability_level",
-        "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_nova",
         "tags": [
           "focusAbilityPower",
