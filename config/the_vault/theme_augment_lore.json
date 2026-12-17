@@ -1519,6 +1519,478 @@
                 ]
             }
         ]
+        },
+        "AIdona": {
+        "displayName": "Ancient",
+        "atmosphere": "the_vault:classic_vault_ancient_idona",
+        "colour": 9268548,
+        "flair": { "floor": "minecraft:block/calcite", "wall": "minecraft:block/tuff", "accent": "minecraft:block/gravel", "particle": "minecraft:ash" },
+        "mobPalettes": [ "the_vault:generic/spawners/cave_mobs" ],
+        "description": [
+            {
+                "description": [
+                    { "text": "Perk: ", "color": "gray" },
+                    { "text": "Painite", "color": "$name" },
+                    { "text": " and ", "color": "white" },
+                    { "text": "Black Opal", "color": "$name" },
+                    { "text": " is more common", "color": "white" },
+                    { "text": "\n", "color": "white" }
+                ]
+            },
+            {
+                "description": [
+                    { "text": "Hordes", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\n", "color": "$darkgray" },
+                    { "text": " Rocklings ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "Assassins", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\n", "color": "$darkgray" },
+                    { "text": " Ashen Rogue ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+                    { "text": " Moltfish ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "Tanks", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\u2591\n", "color": "$darkgray" },
+                    { "text": " Rock Hulk ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 5", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \uD83D\uDEE1", "color": "gray" },
+
+                    { "text": "\nDwellers", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591", "color": "$darkgray" }
+                ]
+            }
+        ]
+        },
+        "ATenos": {
+        "displayName": "Ancient",
+        "atmosphere": "the_vault:classic_vault_ancient_tenos",
+        "colour": 10984845,
+        "flair": { "floor": "regions_unexplored:block/chalk", "wall": "quark:block/limestone", "accent": "minecraft:block/gravel", "particle": "minecraft:ash" },
+        "mobPalettes": [ "the_vault:generic/spawners/cave_mobs" ],
+        "description": [
+            {
+                "description": [
+                    { "text": "Perk: ", "color": "gray" },
+                    { "text": "More ", "color": "white" },
+                    { "text": "Coin Piles", "color": "$name" },
+                    { "text": " & they're bigger\n", "color": "white" }
+                ]
+            },
+            {
+                "description": [
+                    { "text": "Hordes", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\u2591\n", "color": "$darkgray" },
+                    { "text": " Drowned ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \uD83C\uDFF9", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "Assassins", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\n", "color": "$darkgray" },
+                    { "text": " Pirateon ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+                    { "text": " Crab ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \uD83D\uDEE1", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "Tanks", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\n", "color": "$darkgray" },
+                    { "text": " Sunken ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \uD83C\uDFF9", "color": "gray" },
+
+                    { "text": "\nDwellers", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591", "color": "$darkgray" }
+                ]
+            }
+        ]
+        },
+        "AVelara": {
+        "displayName": "Ancient",
+        "atmosphere": "the_vault:classic_vault_ancient_velara",
+        "colour": 2767123,
+        "flair": { "floor": "rechiseled:block/dirt_muddy", "wall": "minecraft:block/stone", "accent": "minecraft:block/cobblestone", "particle": "minecraft:ash" },
+        "mobPalettes": [ "the_vault:generic/spawners/cave_mobs" ],
+        "description": [
+            {
+                "description": [
+                    { "text": "Perk: ", "color": "gray" },
+                    { "text": "Diamond Caves", "color": "$name" },
+                    { "text": " can be found.", "color": "white" },
+                    { "text": "\n", "color": "white" }
+                ]
+            },
+            {
+                "description": [
+                    { "text": "Hordes", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591\u2591\u2591", "color": "gray" },
+                    { "text": "\n", "color": "$darkgray" },
+                    { "text": " Overgrown ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "Assassins", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\n", "color": "$darkgray" },
+
+                    { "text": " Spider ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": " Slime ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \u2623", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": " Swamp Zombie ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \u2623", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+
+
+                    { "text": "Tanks", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\u2591\n", "color": "$darkgray" },
+
+                    { "text": " Stonewarden ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 4", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+
+                    { "text": "\nDwellers", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\u2591", "color": "$darkgray" }
+                ]
+            }
+        ]
+        },
+        "AWendarr": {
+        "displayName": "Ancient",
+        "atmosphere": "the_vault:classic_vault_ancient_wendarr",
+        "colour": 15192471,
+        "flair": { "floor": "minecraft:block/sand", "wall": "quark:block/limestone", "accent": "minecraft:block/red_sand", "particle": "minecraft:ash" },
+        "mobPalettes": [ "the_vault:generic/spawners/cave_mobs" ],
+        "description": [
+            {
+                "description": [
+                    { "text": "Perk: ", "color": "gray" },
+                    { "text": "Alexandrite", "color": "$name" },
+                    { "text": " is more common", "color": "white" },
+                    { "text": "\n", "color": "white" }
+                ]
+            },
+            {
+                "description": [
+                    { "text": "Hordes", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\n", "color": "$darkgray" },
+                    { "text": " Husk ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "Assassins", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\n", "color": "$darkgray" },
+                    { "text": " Skeleton ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \uD83C\uDFF9", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": " Creeper ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 0", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \u2738", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "Tanks", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\u2591\n", "color": "$darkgray" },
+                    { "text": " Mummy ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 4", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+
+                    { "text": "\nDwellers", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591", "color": "$darkgray" }
+                ]
+            }
+        ]
+        },
+        "Prismatic": {
+        "displayName": "Prismatic",
+        "atmosphere": "the_vault:classic_vault_prismatic_lumen",
+        "colour": 16447990,
+        "flair": { "floor": "buildscape:block/red_moss_block", "wall": "the_vault:block/polished_vault_stone", "accent": "regions_unexplored:block/chalk", "particle": "minecraft:ash" },
+        "mobPalettes": [ "the_vault:generic/spawners/cave_mobs" ],
+        "description": [        ]
+        },
+        "Cherry": {
+        "displayName": "Cherry",
+        "atmosphere": "the_vault:classic_vault_cherry_grove",
+        "colour": 15426664,
+        "flair": { "floor": "botania:block/golden_grass_top", "wall": "regions_unexplored:block/white_cherry_leaves", "accent": "quark:block/blossom_log", "particle": "minecraft:ash" },
+        "description": []
+        },
+        "Barnyard": {
+        "displayName": "Barnyard",
+        "atmosphere": "the_vault:classic_vault_burger_king",
+        "colour": 8210205,
+        "flair": { "floor": "regions_unexplored:block/alpha_grass_block_top", "wall": "minecraft:block/stripped_oak_log", "accent": "minecraft:block/dirt", "particle": "minecraft:ash" },
+        "description": [
+            {
+                "description": [
+                    { "text": "Perk: ", "color": "gray" },
+                    { "text": "Wooden Chests can be Living instead\n", "color": "white" }
+                ]
+            },
+            {
+                "description": [
+                    { "text": "Hordes", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\n", "color": "$darkgray" },
+
+                    { "text": " Aggressive Chicken ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \u2623", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                     { "text": " Aggressive Pig ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \u2623", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "Assassins", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\n", "color": "$darkgray" },
+
+                    { "text": " Aggressive Sheep ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 3", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "Tanks", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\u2591\n", "color": "$darkgray" },
+                    { "text": " Aggressive Cow ", "color": "white" },
+                    { "text": "\uD83D\uDDE1", "color": "$orange" },
+                    { "text": " 2", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2764", "color": "red" },
+                    { "text": " 5", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u265D", "color": "$speed" },
+                    { "text": " 1", "color": "white" },
+                    { "text": " | ", "color": "gray" },
+                    { "text": "\u2694 \uD83D\uDEE1", "color": "gray" },
+                    { "text": "\n", "color": "gray" },
+
+                    { "text": "\nDwellers", "color": "gray" },
+                    { "text": " | ", "color": "$darkgray" },
+                    { "text": "\u2591", "color": "gray" },
+                    { "text": "\u2591\u2591\u2591", "color": "$darkgray" }
+                ]
+            }
+        ]
         }
     },
     "augments": {
@@ -1618,6 +2090,33 @@
         ],
         "Spooky":[
             "the_vault:classic_vault_gloom"
+        ],
+        "AIdona":[
+            "the_vault:classic_vault_ancient_idona"
+        ],
+        "ATenos":[
+            "the_vault:classic_vault_ancient_tenos"
+        ],
+        "AVelara":[
+            "the_vault:classic_vault_ancient_velara"
+
+        ],
+        "AWendarr":[
+            "the_vault:classic_vault_ancient_wendarr"
+        ],
+        "Prismatic":[
+            "the_vault:classic_vault_prismatic_lumen",
+            "the_vault:classic_vault_prismatic_umbra"
+        ],
+        "Cherry":[
+            "the_vault:classic_vault_autumn_cherry_grove",
+            "the_vault:classic_vault_cherry_grove",
+            "the_vault:classic_vault_cherry_grove_red",
+            "the_vault:classic_vault_cherry_grove_pink"
+        ],
+        "Barnyard":[
+            "the_vault:classic_vault_burger_king",
+            "the_vault:classic_vault_mc_donalds"
         ]
     },
     "retiredThemes": {

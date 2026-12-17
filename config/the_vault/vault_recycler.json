@@ -8,6 +8,34 @@
         "OMEGA": 0.6
     },
     "recyclingOutput": {
+        "the_vault:augment": {
+            "mainOutput": {
+                "chance": 1.0,
+                "stack": {
+                    "item": "the_vault:augment_piece"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            },
+            "extraOutput1": {
+                "conditionalOutputs": {},
+                "chance": 0.0,
+                "stack": {
+                    "item": "minecraft:air"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            },
+            "extraOutput2": {
+                "conditionalOutputs": {},
+                "chance": 0.0,
+                "stack": {
+                    "item": "minecraft:air"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            }
+        },
         "the_vault:inscription": {
             "mainOutput": {
                 "chance": 1.0,

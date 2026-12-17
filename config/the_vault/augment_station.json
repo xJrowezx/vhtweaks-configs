@@ -3,7 +3,7 @@
     "1": {
       "ingredients": [
         {
-          "item": "the_vault:augment",
+          "item": "the_vault:augment_piece",
           "count": 1
         },
         {
@@ -23,7 +23,7 @@
     "2": {
       "ingredients": [
         {
-          "item": "the_vault:augment",
+          "item": "the_vault:augment_piece",
           "count": 1
         },
         {
@@ -43,8 +43,8 @@
     "3": {
       "ingredients": [
         {
-          "item": "the_vault:augment",
-          "count": 1
+          "item": "the_vault:augment_piece",
+          "count": 3
         },
         {
           "item": "the_vault:gem_benitoite",
@@ -57,14 +57,18 @@
         {
           "item": "the_vault:vault_essence",
           "count": 64
+        },
+        {
+          "item": "the_vault:vault_diamond",
+          "count": 64
         }
       ]
     },
     "4": {
       "ingredients": [
         {
-          "item": "the_vault:augment",
-          "count": 1
+          "item": "the_vault:augment_piece",
+          "count": 6
         },
         {
           "item": "the_vault:gem_benitoite",
@@ -81,6 +85,10 @@
         {
           "item": "the_vault:gem_pog",
           "count": 2
+        },
+        {
+          "item": "the_vault:vault_diamond",
+          "count": 64
         }
       ]
     }
@@ -137,6 +145,11 @@
       "craftable": true
     },
     {
+      "augment": "Holidays",
+      "tier": 2,
+      "craftable": true
+    },
+    {
       "augment": "Nether",
       "tier": 3,
       "craftable": true
@@ -144,6 +157,41 @@
     {
       "augment": "Void",
       "tier": 4,
+      "craftable": true
+    },
+    {
+      "augment": "AIdona",
+      "tier": 2,
+      "craftable": true
+    },
+    {
+      "augment": "ATenos",
+      "tier": 2,
+      "craftable": true
+    },
+    {
+      "augment": "AVelara",
+      "tier": 2,
+      "craftable": true
+    },
+    {
+      "augment": "AWendarr",
+      "tier": 2,
+      "craftable": true
+    },
+    {
+      "augment": "Prismatic",
+      "tier": 2,
+      "craftable": true
+    },
+    {
+      "augment": "Cherry",
+      "tier": 2,
+      "craftable": true
+    },
+    {
+      "augment": "Barnyard",
+      "tier": 2,
       "craftable": true
     }
   ]

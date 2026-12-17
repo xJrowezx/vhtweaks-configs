@@ -2,6 +2,48 @@
   "dropChance": 0.2,
   "pieceDropChance": 0.5,
   "drops": {
+    "the_vault:classic_vault_burger_king": {
+      "the_vault:augment{series:\"Barnyard\"}": 1
+    },
+    "the_vault:classic_vault_mc_donalds": {
+      "the_vault:augment{series:\"Barnyard\"}": 1
+    },
+
+
+    "the_vault:classic_vault_cherry_grove_pink": {
+      "the_vault:augment{series:\"Cherry\"}": 1
+    },
+    "the_vault:classic_vault_cherry_grove_red": {
+      "the_vault:augment{series:\"Cherry\"}": 1
+    },
+    "the_vault:classic_vault_cherry_grove": {
+      "the_vault:augment{series:\"Cherry\"}": 1
+    },
+    "the_vault:classic_vault_autumn_cherry_grove": {
+      "the_vault:augment{series:\"Cherry\"}": 1
+    },
+
+    "the_vault:classic_vault_prismatic_umbra": {
+      "the_vault:augment{series:\"Prismatic\"}": 1
+    },
+    "the_vault:classic_vault_prismatic_lumen": {
+      "the_vault:augment{series:\"Prismatic\"}": 1
+    },
+
+    "the_vault:classic_vault_ancient_wendarr": {
+      "the_vault:augment{series:\"AWendarr\"}": 1
+    },
+    "the_vault:classic_vault_ancient_tenos": {
+      "the_vault:augment{series:\"ATenos\"}": 1
+    },
+    "the_vault:classic_vault_ancient_velara": {
+      "the_vault:augment{series:\"AVelara\"}": 1
+    },
+    "the_vault:classic_vault_ancient_idona": {
+      "the_vault:augment{series:\"AIdona\"}": 1
+    },
+
+
     "the_vault:classic_vault_ice": {
       "the_vault:augment{series:\"Snowfell\"}": 1
     },
