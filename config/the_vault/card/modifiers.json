@@ -5777,7 +5777,7 @@
       "name": {
         "text": "Arena Statue Card"
       },
-      "model": "vaultadditions:loot_statue_arena#inventory",
+      "model": "woldsvaults:loot_statue_arena#inventory",
       "groups": [
         "Resource"
       ],
@@ -5785,7 +5785,7 @@
         {
           "weight": 1,
           "item": {
-            "id": "vaultadditions:loot_statue_arena"
+            "id": "woldsvaults:loot_statue_arena"
           }
         }
       ],
@@ -5825,7 +5825,7 @@
       "name": {
         "text": "Mega Gift Statue Card"
       },
-      "model": "vaultadditions:loot_statue_gift_mega#inventory",
+      "model": "woldsvaults:loot_statue_gift_mega#inventory",
       "groups": [
         "Resource"
       ],
@@ -5833,7 +5833,7 @@
         {
           "weight": 1,
           "item": {
-            "id": "vaultadditions:loot_statue_gift_mega"
+            "id": "woldsvaults:loot_statue_gift_mega"
           }
         }
       ],

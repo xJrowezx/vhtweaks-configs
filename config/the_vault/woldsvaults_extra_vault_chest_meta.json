@@ -86,7 +86,7 @@
         "ITEM": "woldsvaults:power_crystal",
         "NBT": "{}"
       },
-      "weight": 0
+      "weight": 1
     }
   ]
 }
