@@ -17633,6 +17633,78 @@ file = "kubejs/data/curios/tags/item/wireless_terminal.json"
 hash = "98753b6056904ffec8c076acd995e9c6673854fc478506856f49537f9796a507"
 
 [[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_cherry_wood.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_cherry_wood_fence.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_cherry_wood_fence_gate.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_cherry_wood_slab.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_cherry_wood_stairs.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_cherry_wood_wall.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_mangrove_wood.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_mangrove_wood_fence.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_mangrove_wood_fence_gate.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_mangrove_wood_slab.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_mangrove_wood_stairs.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_mangrove_wood_wall.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_pale_oak_wood.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_pale_oak_wood_fence.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_pale_oak_wood_fence_gate.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_pale_oak_wood_slab.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_pale_oak_wood_stairs.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
+file = "kubejs/data/prismcraft/recipes/prism_stripped_pale_oak_wood_wall.json"
+hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
+
+[[files]]
 file = "kubejs/data/the_vault/tags/items/vault_lootbox.json"
 hash = "73fa246a9159a2d443503cc5ab04de18d5838038aff67d83194d79ecf8a64ac1"
 
