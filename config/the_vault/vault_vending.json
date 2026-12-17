@@ -159,18 +159,6 @@
     },
     {
       "buy": {
-        "id": "the_vault:bit_500",
-        "amount": 1
-      },
-      "sell": {
-        "id": "the_vault:relic_booster_pack",
-        "amount": 1
-      },
-      "max_trades": 3,
-      "times_traded": 0
-    },
-    {
-      "buy": {
         "id": "the_vault:vault_gold",
         "amount": 8
       },
@@ -392,18 +380,6 @@
       },
       "sell": {
         "id": "the_vault:vault_stew_mystery",
-        "amount": 1
-      },
-      "max_trades": 1,
-      "times_traded": 0
-    },
-    {
-      "buy": {
-        "id": "the_vault:vault_gold",
-        "amount": 48
-      },
-      "sell": {
-        "id": "the_vault:orb_frame",
         "amount": 1
       },
       "max_trades": 1,

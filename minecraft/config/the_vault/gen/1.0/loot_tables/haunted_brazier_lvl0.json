@@ -35,17 +35,6 @@
             {
               "weight": 8,
               "item": {
-                "id": "the_vault:eternal_soul",
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 2
-                }
-              }
-            },
-            {
-              "weight": 8,
-              "item": {
                 "id": "the_vault:silver_scrap",
                 "count": {
                   "type": "uniform",

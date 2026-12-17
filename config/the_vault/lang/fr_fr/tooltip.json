@@ -601,10 +601,6 @@
       "value": "Inserez dans un Distributeur Automatique pour echanger"
     },
     {
-      "item": "the_vault:orb_frame",
-      "value": "Base de fabrication pour les Orbes de Competence"
-    },
-    {
       "item": "the_vault:skill_shard",
       "value": "Ingredient de fabrication pour les Orbes de Competence"
     },

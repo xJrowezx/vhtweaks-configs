@@ -601,10 +601,6 @@
       "value": "Insira em uma Maquina de Vendas para negociar"
     },
     {
-      "item": "the_vault:orb_frame",
-      "value": "Base de fabricacao para Orbes de Habilidade"
-    },
-    {
       "item": "the_vault:skill_shard",
       "value": "Ingrediente de fabricacao para Orbes de Habilidade"
     },

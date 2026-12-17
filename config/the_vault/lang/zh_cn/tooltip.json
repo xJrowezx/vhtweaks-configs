@@ -601,10 +601,6 @@
       "value": "插入贩卖机中进行交易"
     },
     {
-      "item": "the_vault:orb_frame",
-      "value": "技能之球的合成基材"
-    },
-    {
       "item": "the_vault:skill_shard",
       "value": "技能之球的合成材料"
     },

@@ -189,20 +189,6 @@ craftingTable.remove(<item:the_vault:map_marker>);
 
 // recipe additions
 
-craftingTable.addShaped("memory_powder", <item:the_vault:memory_shard> , [
-        [<item:the_vault:memory_powder>, <item:the_vault:memory_powder>, <item:the_vault:memory_powder>],
-        [<item:the_vault:memory_powder>, <item:the_vault:memory_powder>, <item:the_vault:memory_powder>],
-        [<item:the_vault:memory_powder>, <item:the_vault:memory_powder>, <item:the_vault:memory_powder>]
-    ]);
-
-craftingTable.addShaped("memory_crystal", <item:the_vault:memory_crystal> , [
-        [<item:the_vault:memory_shard>, <item:the_vault:memory_shard>, <item:the_vault:memory_shard>],
-        [<item:the_vault:memory_shard>, <item:the_vault:extraordinary_painite>, <item:the_vault:memory_shard>],
-        [<item:the_vault:memory_shard>, <item:the_vault:memory_shard>, <item:the_vault:memory_shard>]
-    ]);
-
-craftingTable.addShapeless("memory_shard_2_crystal", <item:the_vault:memory_powder>*9, [<item:the_vault:memory_shard>]);
-
 craftingTable.addShapeless("fragments_from_catalyst", <item:the_vault:vault_catalyst_fragment>*3, [<item:the_vault:vault_catalyst>]);
 craftingTable.addShapeless("fragments_from_infused_catalyst", <item:the_vault:vault_catalyst_fragment>*3, [<item:the_vault:vault_catalyst_infused>]);
 
@@ -211,12 +197,6 @@ craftingTable.addShaped("vault_altar_conduit", <item:vaultintegrations:altar_con
         [<item:the_vault:black_chromatic_steel_ingot>, <item:the_vault:echo_pog>, <item:the_vault:black_chromatic_steel_ingot>],
         [<item:minecraft:obsidian>, <item:woldsvaults:chromatic_gold_block>, <item:minecraft:obsidian>]
     ]);
-
-craftingTable.addShaped("vault_acceleration_chip", <item:the_vault:acceleration_chip>, [
-    [<item:woldsvaults:compressed_vault_essence>, <item:woldsvaults:pog_prism>, <item:woldsvaults:compressed_vault_essence>],
-    [<item:the_vault:memory_crystal>, <item:the_vault:loot_statue>, <item:the_vault:memory_crystal>],
-    [<item:woldsvaults:compressed_vault_essence>, <item:the_vault:black_chromatic_steel_ingot>, <item:woldsvaults:compressed_vault_essence>]
-]);
 
 craftingTable.addShaped("mod_box", <item:the_vault:mod_box>, [
     [<item:the_vault:vault_diamond>, <item:the_vault:knowledge_star_shard>, <item:the_vault:vault_diamond>],
@@ -290,7 +270,6 @@ craftingTable.addShaped("custom_map_marker", <item:the_vault:map_marker> *8, [
 craftingTable.remove(<item:woldsvaults:gem_box>);
 craftingTable.remove(<item:woldsvaults:inscription_box>);
 craftingTable.remove(<item:woldsvaults:augment_box>);
-craftingTable.remove(<item:woldsvaults:gem_box>);
 craftingTable.remove(<item:woldsvaults:stylish_focus>);
 craftingTable.remove(<item:woldsvaults:mob_barrier_red>);
 craftingTable.remove(<item:woldsvaults:chromatic_steel_angel_ring>);
@@ -298,7 +277,6 @@ craftingTable.remove(<item:woldsvaults:black_chromatic_steel_angel_ring>);
 craftingTable.remove(<item:woldsvaults:prismatic_angel_ring>);
 craftingTable.remove(<item:woldsvaults:chromatic_gold_ingot>);
 
-craftingTable.remove(<item:woldsvaults:lodestone>);
 craftingTable.remove(<item:woldsvaults:crystal_seal_spirits>);
 craftingTable.remove(<item:woldsvaults:crystal_seal_doomsayer>);
 craftingTable.remove(<item:woldsvaults:crystal_seal_unhinged>);
@@ -323,13 +301,6 @@ craftingTable.addShaped("wolds_extraordinary_pog_prism", <item:woldsvaults:extra
         [<item:the_vault:extraordinary_larimar>, <item:the_vault:extraordinary_black_opal>, <item:the_vault:extraordinary_benitoite>],
         [<item:woldsvaults:pog_prism>, <item:the_vault:extraordinary_echo_gem>, <item:woldsvaults:pog_prism>],
         [<item:the_vault:extraordinary_painite>, <item:the_vault:extraordinary_black_opal>, <item:the_vault:extraordinary_alexandrite>]
-    ]);
-
-
-craftingTable.addShaped("wolds_deco_loadstone", <item:woldsvaults:lodestone>, [
-        [<item:minecraft:amethyst_block>, <item:the_vault:gem_alexandrite>, <item:minecraft:amethyst_block>],
-        [<item:the_vault:gem_alexandrite>, <item:woldsvaults:general_decor_scroll>, <item:the_vault:gem_alexandrite>],
-        [<item:minecraft:amethyst_block>, <item:the_vault:gem_alexandrite>, <item:minecraft:amethyst_block>]
     ]);
 
 
