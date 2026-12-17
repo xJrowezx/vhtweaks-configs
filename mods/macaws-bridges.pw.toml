@@ -1,13 +1,13 @@
 name = "Macaw's Bridges"
-filename = "mcw-bridges-2.1.0-mc1.18.2forge.jar"
+filename = "mcw-bridges-3.1.2-mc1.18.2forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "9a10253c200a506d314d694b84121769c1a15a957055c5be88d670fd6362bf06"
+hash = "d4542a38d8eeaa3fc3f745a50001b6461211dcafa30b1afff5ef522151b3256e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4599796
+file-id = 7627944
 project-id = 351725

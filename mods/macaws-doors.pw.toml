@@ -1,13 +1,13 @@
 name = "Macaw's Doors"
-filename = "mcw-doors-1.1.0forge-mc1.18.2.jar"
+filename = "mcw-doors-1.1.5-mc1.18.2forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "81cd63dbc303e75d8388b8de779b2a0fcad8401341cba92cdbd50538493c70d5"
+hash = "9a258ac2821e2a6a3a04de96c437b4672e8180496bb45e4c296974eee6e68203"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4649903
+file-id = 7256178
 project-id = 378646

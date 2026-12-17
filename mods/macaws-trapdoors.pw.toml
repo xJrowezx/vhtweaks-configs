@@ -1,13 +1,13 @@
 name = "Macaw's Trapdoors"
-filename = "mcw-trapdoors-1.1.2-mc1.18.2forge.jar"
+filename = "mcw-trapdoors-1.1.5-mc1.18.2forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "6bfb1d56734f596f74c2a59c1630d65cedd28d59abfa082eb01be52f4c396c81"
+hash = "8169f2e8849f7bd28ffb7da622ef84a52415d5680034c572bd0d5673473d9250"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4841544
+file-id = 7256178
 project-id = 400933

@@ -1,13 +1,13 @@
 name = "Macaw's Furniture"
-filename = "mcw-furniture-3.2.2-mc1.18.2forge.jar"
+filename = "mcw-furniture-3.4.1-mc1.18.2forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "0b438034bdd7b5e70a452440e6b338b25e3da59605375d797ca0780e233834e5"
+hash = "73b381b0429126dccebbcc6897c3601df36e04ffb8622165775c089476eb58ae"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5043339
+file-id = 7255605
 project-id = 359540

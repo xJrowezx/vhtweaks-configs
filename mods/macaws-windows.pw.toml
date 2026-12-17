@@ -1,13 +1,13 @@
 name = "Macaw's Windows"
-filename = "mcw-windows-2.2.1-mc1.18.2forge.jar"
+filename = "mcw-mcwwindows-2.4.2-mc1.18.2forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "6bca432cfed17b4ff91e363c1c1df18fbaf671c1c0f6c16cc62063c7a11eebce"
+hash = "8a90332dd1a1802318796e49a5db97b660f45d818a20ba41d379a24350511348"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4961135
+file-id = 7317704
 project-id = 363569

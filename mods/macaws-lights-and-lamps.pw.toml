@@ -1,13 +1,13 @@
 name = "Macaw's Lights and Lamps"
-filename = "mcw-lights-1.0.6-mc1.18.2forge.jar"
+filename = "mcw-lights-1.1.5-mc1.18.2forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "fca7a35620e82699bf1dc70320928422c4ec64dd516fb5577220522977b09c16"
+hash = "9d5856fbc66bd35eb029d9ae83e5e2745d681fc947fcb587d4e8a52031c5202c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4618176
+file-id = 7304095
 project-id = 502372
