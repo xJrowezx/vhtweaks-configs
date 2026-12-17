@@ -777,10 +777,6 @@
           {
             "value": "Omega",
             "weight": 10
-          },
-          {
-            "value": "Mythic",
-            "weight": 1
           }
         ]
       }
