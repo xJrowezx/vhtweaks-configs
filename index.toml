@@ -18289,6 +18289,10 @@ file = "minecraft/config/the_vault/woldsvaults_portals.json"
 hash = "9cbf85e316dfa648baca8facd9d8d87afc23b4ed1b5ae492ef7353afa7e0e523"
 
 [[files]]
+file = "mods/JustEnoughVH-1.11.1.jar"
+hash = "2acd9232930ec29b1a4a148cfbb7ff3dceeb887f7a66f4e4e291696b26b21294"
+
+[[files]]
 file = "mods/QOL-Hunters-0.43.1.jar"
 hash = "fbd365d3c629272aa66b3ad63e04f48a469090b286b6bea33bbe38c6da30b5b5"
 
@@ -18920,11 +18924,6 @@ metafile = true
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "fd247c7c0e976d77f98afe78b59ae0a152ae5745282ffc761b3b049526d0d96e"
-metafile = true
-
-[[files]]
-file = "mods/just-enough-vh.pw.toml"
-hash = "e6f1d794369fc45065090275c1c8d1e198673020a547f6c16967b1665f33e574"
 metafile = true
 
 [[files]]
