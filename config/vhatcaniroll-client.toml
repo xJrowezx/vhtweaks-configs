@@ -9,7 +9,7 @@ showHoverTooltip = true
 	buttonPositionX = 5
 	#y position of the button (109 default, 130 for QOL Hunters)
 	#Range: > -2147483648
-	buttonPositionY = 130
+	buttonPositionY = 109
 
 [Debug]
 	#QOL Hunters conflict resolution (shouldn't be disabled unless it causes issues)
