@@ -19314,10 +19314,6 @@ hash = "7fcce54d0244c56482e5a116f248d119952b638382e941c2932a67737b05c7d2"
 metafile = true
 
 [[files]]
-file = "mods/scalingbingoseals-1.7.jar"
-hash = "f2ce3b3e674843c0fc5e8d22acc68e814b0b5e45c6a815412c692d09f6bf8564"
-
-[[files]]
 file = "mods/selene.pw.toml"
 hash = "07fdb5d2b1dd4acf090cc7a0db894c74b85fa4c68a2043195dc3ebf7651545cd"
 metafile = true
