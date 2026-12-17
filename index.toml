@@ -1442,7 +1442,7 @@ hash = "54167afc727fb247a0a5d264d0ba513e072d37f7d6049463b3b082705bcb55f4"
 
 [[files]]
 file = "config/the_vault/card/modifiers.json"
-hash = "1e8f4ebe384d44e2b63e9228921340eab99dec489f0dac3ff37a4e2fd6ccb6b4"
+hash = "cbb41c0bebb54ec1b57a58e6efbd4d3e62f00f60982a2f7576951141a0acd443"
 
 [[files]]
 file = "config/the_vault/card/scalers.json"
@@ -14918,7 +14918,7 @@ hash = "e36987595acbfe1877e98509823052a7f8eab4df3f8124d8866fee3bc1456b70"
 
 [[files]]
 file = "config/the_vault/recipes/deck_recipes.json"
-hash = "c35277e45b15454ee4a8d6f5d7bd417d61b29b5e3d228e1ef7f08c6ddc6914b0"
+hash = "b8546741bd4d933552986c3942a0e65f444e68d493c7f81c67aea7681f6028de"
 
 [[files]]
 file = "config/the_vault/recipes/gear_recipes.json"
