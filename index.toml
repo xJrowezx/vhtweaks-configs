@@ -14894,7 +14894,7 @@ hash = "aeb18ed0ef40dc03f2fecbf6cb9a5be87fecc894aa553f012e8a243315c7bf36"
 
 [[files]]
 file = "config/the_vault/haunted_braziers.json"
-hash = "fc603a9a7ff0eb5baa635f2465ce4f71b3575dcdf1786527707a7117afac141a"
+hash = "110e9728d02870679532ef8d1d76eeede0c714014eb622da0d330260f00fbd82"
 
 [[files]]
 file = "config/the_vault/haunted_objective.json"
@@ -18290,7 +18290,7 @@ hash = "9cbf85e316dfa648baca8facd9d8d87afc23b4ed1b5ae492ef7353afa7e0e523"
 
 [[files]]
 file = "mods/VHTweaks-0.23.2-all.jar"
-hash = "bf3c85715887d892b096b30578f6bf3e2abb309910f9ae00a0c0df21d9e14a9c"
+hash = "0a58bc360a94a3178ff47760b0337d11b9565fb4ac26027bf555ff929507ef56"
 
 [[files]]
 file = "mods/additional-lanterns.pw.toml"
