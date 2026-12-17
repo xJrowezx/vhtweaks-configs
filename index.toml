@@ -1566,7 +1566,7 @@ hash = "165604830e1b1ca6b9b259b1fae3a781fc7aafa680f63cd6a2eff31c9c6bc417"
 
 [[files]]
 file = "config/the_vault/customisation_discovery.json"
-hash = "21d35945bf60f0cafc4500246231e12825666865df063ad6d30c25e12b75aef8"
+hash = "8b93d06dbe9250c3758bf05c6130b12722cd5690eadf995b3258c35b4850ddaa"
 
 [[files]]
 file = "config/the_vault/divine_paradox.json"
@@ -14866,7 +14866,7 @@ hash = "61ed713a40a2aa30587a578fbe33c8f7575055cd90e0712789adac87f15f6b8b"
 
 [[files]]
 file = "config/the_vault/greed/greed_tree.json"
-hash = "639226e165afdf8d02b7c5a3827b08395821d273769ff35faa2caf4da0a59cf9"
+hash = "dc8aaddfb84af86bad78013ee62fb571efeaa1d69c40f5c7f3b0d2a1562c1b66"
 
 [[files]]
 file = "config/the_vault/greed/greed_vaults.json"
@@ -15258,11 +15258,11 @@ hash = "bbd8195b8aba8f14eb41a8b2dda0d23d2dd29c69beee7c44cf44ce63dbb9fd66"
 
 [[files]]
 file = "config/the_vault/prestige_powers.json"
-hash = "fdb38a61f9d324e713885560e636cf9ca8b641dbf71dcdb30817cc4548ed8777"
+hash = "b7b679bf5cb683fafeea1a3d88304911eae5c141339b479174434b5489c42717"
 
 [[files]]
 file = "config/the_vault/prestige_powers_gui_styles.json"
-hash = "fbe1b20fc1e0effbf18e10196407aacead2bb912546b86eb61ded029cc223c29"
+hash = "b3dabf80942fa7329bb897a781ec88b664d81192d9ad80c8a14006f0a202f946"
 
 [[files]]
 file = "config/the_vault/pvp_damage.json"
@@ -15554,7 +15554,7 @@ hash = "c8175986d3c2786091a83a8c2e79ff5dbcddd98fbf7441ee1289465342e3d261"
 
 [[files]]
 file = "config/the_vault/vault_crystal.json"
-hash = "e89fbfff6bce8247335c2e891f0eee1d8ef16142e727c00e120346c77f7d5eda"
+hash = "bed308a3cffc44b8937a3a3d50bc56a23ed2db9e742f45c77550ca7912afef12"
 
 [[files]]
 file = "config/the_vault/vault_crystal_catalyst_modifiers.json"
@@ -15898,7 +15898,7 @@ hash = "645b62b5ba6d4d0280cacd915399b9f8ce7730b4b61d06842e9d63712620f9e2"
 
 [[files]]
 file = "config/vhatcaniroll-client.toml"
-hash = "897e61a477c3fcf804da5cccabf47cdf288a7060762f1093038520d6b77859bd"
+hash = "97d05107e2d7690406a3383c4ee5b4dec0d0ce1de9f7b47ddd6e695a423c4ba1"
 
 [[files]]
 file = "config/voicechat-client.toml"
@@ -18445,6 +18445,10 @@ hash = "d3cd6f93b19c37b289baf05a0ef004ca0bf5887da3d0342a09ab3edf9919114c"
 metafile = true
 
 [[files]]
+file = "mods/black_market_tweaks-1.8.jar"
+hash = "2eddba223869cb17a10268cddf19768beab52bb25e939c84d27a4e2c70da3fd7"
+
+[[files]]
 file = "mods/bocchud.pw.toml"
 hash = "1bf19b53d040ba279507ae45db91d00eb0cbec41f1ef3e28de7aa6fc1ad520eb"
 metafile = true
@@ -18916,7 +18920,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-vh.pw.toml"
-hash = "d3f6748d378401d428ab5323bdfa3696981667075e15c901102b58745e5ea922"
+hash = "e6f1d794369fc45065090275c1c8d1e198673020a547f6c16967b1665f33e574"
 metafile = true
 
 [[files]]
@@ -19230,7 +19234,7 @@ metafile = true
 
 [[files]]
 file = "mods/qol-hunters.pw.toml"
-hash = "4e06a8d729dd30f77f1ad6114c859a162e1af597c2f37d89e8d62872ed71ed4f"
+hash = "28f73b9ad83045d20a3b50afbc4cac2141b717a5a798f33a87ca411bb16e1576"
 metafile = true
 
 [[files]]

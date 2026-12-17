@@ -1,13 +1,13 @@
 name = "QOL Hunters"
-filename = "QOL-Hunters-0.43.0.jar"
+filename = "QOL-Hunters-0.43.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "88317597aad7f802822595ca22d34283eece04ce"
+hash-format = "sha256"
+hash = "fbd365d3c629272aa66b3ad63e04f48a469090b286b6bea33bbe38c6da30b5b5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9735477
+file-id = 10118010
 project-id = 1093452

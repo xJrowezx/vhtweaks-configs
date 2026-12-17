@@ -1,13 +1,13 @@
 name = "Just Enough VH"
-filename = "JustEnoughVH-1.8.jar"
+filename = "just_enough_vh-1.11.jar"
 side = "client"
 
 [download]
 hash-format = "sha256"
-hash = "d46e262db51beb36a6cffe9c1a3cc402e8c920a4657582e5f6f848fa27395c49"
+hash = "8dd061a004fc4badd9e603f44cba77f8ff6fe5a923a5a96d93d59d7f19073d2d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7498078
+file-id = 10119831
 project-id = 1035310
