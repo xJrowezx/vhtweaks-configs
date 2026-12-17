@@ -19509,11 +19509,6 @@ hash = "a87eddc81c59f27c1c23acd2e26c5021506fe2d690304c987167329fc0e4f9d3"
 metafile = true
 
 [[files]]
-file = "mods/vault-hunters-api.pw.toml"
-hash = "b4e0d08bb1654229e8fc902a2b110b67a3b47e3e80cb2e1934c7a1ad7c2cd400"
-metafile = true
-
-[[files]]
 file = "mods/vault-hunters-official-mod.pw.toml"
 hash = "aaba4e7509f8f39b5af10b5227857bc4e79f6e53ebb3146af96b6419a440b017"
 metafile = true
@@ -19527,6 +19522,10 @@ metafile = true
 file = "mods/vaultlootbeams.pw.toml"
 hash = "411f0297f228c957b63ae0d717524fb341c69010466cc5f8c44e2457f105b61d"
 metafile = true
+
+[[files]]
+file = "mods/vhapi-6.1.1.jar"
+hash = "3eecd911c0b6573953f00b16a392ba139761cd49a7a58b493e5a6b2b425da827"
 
 [[files]]
 file = "mods/vhat-can-i-roll-vault-hunters-3-addon.pw.toml"
