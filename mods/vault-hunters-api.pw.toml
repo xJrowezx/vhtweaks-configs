@@ -1,13 +1,13 @@
 name = "Vault Hunters API"
-filename = "vhapi-6.0.0.jar"
+filename = "vhapi-6.1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "5b70cdb31a703418105572a15c5bf6eb7eaaee0b0024bf8ee055585e21962152"
+hash = "3eecd911c0b6573953f00b16a392ba139761cd49a7a58b493e5a6b2b425da827"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9722865
+file-id = 10224959
 project-id = 1118899

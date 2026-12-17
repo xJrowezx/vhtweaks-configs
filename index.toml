@@ -19510,7 +19510,7 @@ metafile = true
 
 [[files]]
 file = "mods/vault-hunters-api.pw.toml"
-hash = "5fb4fca98934342d7442c2586a6d9c9970acc52ab8fe948ee2eadff16f6791de"
+hash = "71dd4ee37ae67cbc37134c949096aa269fd5bc1065a00d3f7356eb5bdf00d94a"
 metafile = true
 
 [[files]]
