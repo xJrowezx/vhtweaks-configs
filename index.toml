@@ -1390,55 +1390,15 @@ hash = "b2e1de2749bf5801077b6c64d9e02f5d76ee3c331902bd61125572da4c2595ac"
 
 [[files]]
 file = "config/the_vault/bounty/board.json"
-hash = "3b81b9130034c2a846fd3029d7257f0725889c52034065b2d5a6cf070c5c8c0d"
+hash = "492c41803ea0cd6c437d51e13415a8a8e0bb3b7747e782619ce48f6d002fe895"
 
 [[files]]
 file = "config/the_vault/bounty/board_rewards.json"
-hash = "7160eb8cee080d05fb2b8cb47c4e9a9c748ecf672aab83818bf558395aea4409"
+hash = "87fd67166b4ef3cc8440086ff14dac11728e76db40b53f0b9a0cc77647883730"
 
 [[files]]
 file = "config/the_vault/bounty/board_tasks.json"
-hash = "ce221bc3d0c993beed08c8fa96eaddde1d0ac35954602d4af199ab246aa6147f"
-
-[[files]]
-file = "config/the_vault/bounty/bounties.json"
-hash = "db01cb3baceef203c87aeb87bcb0dca9f43a8463706c845bd31fd5582bc93e74"
-
-[[files]]
-file = "config/the_vault/bounty/entities.json"
-hash = "ae2721560cac7669df130d83528e414953996f99f11b9fd04321b22c916284cf"
-
-[[files]]
-file = "config/the_vault/bounty/ores.json"
-hash = "ba78db849e67738c3041e26a2a3e2a8b32b8d8e22e7e29e91224392578315819"
-
-[[files]]
-file = "config/the_vault/bounty/rewards.json"
-hash = "be2b66aee756769d3c8c6e19c5f2c7ecbb7c35aaf77b51d7f7bc82bba0e2279c"
-
-[[files]]
-file = "config/the_vault/bounty/task/completion.json"
-hash = "dbc6df811fcf094c42b3efe3c99dc2c6f8eb42a454ff7251fa3e914a971bd3dc"
-
-[[files]]
-file = "config/the_vault/bounty/task/damage_entity.json"
-hash = "7c73ca9fd8fd0af8eea6809d7064c8005ffe16c041cfc9e21e1a15c98ff2fdb8"
-
-[[files]]
-file = "config/the_vault/bounty/task/item_discovery.json"
-hash = "39de6c590b18a8b2a4659b08abe37e2ed6e6ac3546527c401b6a085827edd13a"
-
-[[files]]
-file = "config/the_vault/bounty/task/item_submission.json"
-hash = "c3990f939fbad94f244659dafc4cb0d3b912fb461c0f76064af14bf90d8f0911"
-
-[[files]]
-file = "config/the_vault/bounty/task/kill_entity.json"
-hash = "46387efd4667478f7964e734043fde5b1223b7cdcbce22719253d844f28a31f9"
-
-[[files]]
-file = "config/the_vault/bounty/task/mining.json"
-hash = "8afdef0d4d66e2cb5e7f60b1310afcd30b75969a5f3b123579e84afb2ed1e27d"
+hash = "4ad9f01fe3c23f968fe3d60f2715e45a5e07e9799fad74daa6ebf53d7ac311a6"
 
 [[files]]
 file = "config/the_vault/card/binder.json"
@@ -1626,11 +1586,11 @@ hash = "737c74f66be6d81da841827533a27eeb8f37cf6687f88d25b747027a79589d42"
 
 [[files]]
 file = "config/the_vault/expertises.json"
-hash = "a9f16a80551afaa8472cc2c799d4ed97178fc5559a608ed4d0a7943eab99d4f5"
+hash = "c5a03c882ee5ea7d422ecc77e914a2b0b3f99ccc5605b3d5c6a6f1a7b9ac80cf"
 
 [[files]]
 file = "config/the_vault/expertises_gui_styles.json"
-hash = "30619ab084a158a8f94e2974e384d4224ac982bd6f9efb7406624d8ed60307e4"
+hash = "e5fb8a0e5d2e56947260d70a9532b98f653f5bc5df77a3c6ef87786113bfefdb"
 
 [[files]]
 file = "config/the_vault/eyesore.json"
@@ -1674,7 +1634,7 @@ hash = "8556f8781d244f1968c0767ce3a68886c21152586a9361fc1dde39cf9a2d45cb"
 
 [[files]]
 file = "config/the_vault/gear_enchantment.json"
-hash = "800b43d520f4acab9d8e8d9cb3bc6beb5c0f155a74f68696134bb49cb3b5f4e7"
+hash = "2a0e423e2b543e1e19bbc63426ced5c7472d84147053ab2d61443e7dbc112c44"
 
 [[files]]
 file = "config/the_vault/gear_model_roll_rarities.json"
@@ -15410,7 +15370,7 @@ hash = "9c4bfce4394d20d6ff58d706fb4ae4bbcc00cc4d3a888a8521facfe5d6a5d2a9"
 
 [[files]]
 file = "config/the_vault/skill_descriptions.json"
-hash = "fe1712a550649f87d1f3134c21645ff571ffccedec82fef32c9105093061c3ab"
+hash = "2b3edddb9d81ef63d422bfe6270ef325226d4cbd94eefd23e9d4346bb50786da"
 
 [[files]]
 file = "config/the_vault/skill_gates.json"
@@ -15466,7 +15426,7 @@ hash = "f7207cdf0ee519eaa368d8b9d9571bd04713984af029607d5bc4822c3c84f51b"
 
 [[files]]
 file = "config/the_vault/tooltip.json"
-hash = "b87800b8b3ead2dcfe706f30266b7712ddc28714eb27591977fbdac294f15a14"
+hash = "f37b6400261687c98e24c64d76c5f0982d4ebaf689c5ea35ec8018c9c8f5ab78"
 
 [[files]]
 file = "config/the_vault/trader_exclusions.json"
@@ -16262,7 +16222,7 @@ hash = "a12c8145a36e0ef200ac584731097789df96fc16ecad4e0aecd7bccfb671c2c8"
 
 [[files]]
 file = "kubejs/assets/the_vault/lang/en_us.json"
-hash = "3ff9a53298a6c49746c4b8d774e0525824973b153b3f095620878eed5f946b58"
+hash = "7df3d0ee08206f7ad4ac7e102c5a181c33005edd45da39eea168e4ccf3cf1574"
 
 [[files]]
 file = "kubejs/assets/the_vault/models/block/treasure_sand.json"
@@ -20182,7 +20142,7 @@ hash = "551a392a60325e2393c3d2073ef464e09117ec270208bff02613cfd32d995c6e"
 
 [[files]]
 file = "scripts/ae2addons.zs"
-hash = "f8fb0c039191d5f5527b2454b40154c2942a464b03da6a13440306fec56001fa"
+hash = "42971f5b3e5d03054c0267918d69092fe898edd03f20eeb852a084207c4aa17a"
 
 [[files]]
 file = "scripts/alexsmobs.zs"
