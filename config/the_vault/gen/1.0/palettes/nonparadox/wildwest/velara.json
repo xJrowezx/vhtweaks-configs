@@ -11,7 +11,7 @@
       "type": "weighted_target",
       "target": "auxiliaryblocks:dirty_sand",
       "output": {
-        "minecraft:velara_concrete_powder": 1
+        "minecraft:lime_concrete_powder": 1
       }
     },
     {
