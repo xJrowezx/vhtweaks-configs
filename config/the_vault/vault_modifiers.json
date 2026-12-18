@@ -115,12 +115,12 @@
     "the_vault:modifier_type/chance_catalyst": {
       "the_vault:prismatic": {
         "properties": {
-          "chance": 0.25
+          "chance": 0.33
         },
         "display": {
           "name": "Prismatic",
           "color": "#FC00E3",
-          "description": "+25% Catalyst Fragments",
+          "description": "+33% Catalyst Fragments",
           "descriptionFormatted": "+%d%% Catalyst Fragments",
           "icon": "the_vault:gui/modifiers/more_catalyst"
         }
