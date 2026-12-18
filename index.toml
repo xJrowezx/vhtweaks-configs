@@ -20082,7 +20082,7 @@ hash = "551a392a60325e2393c3d2073ef464e09117ec270208bff02613cfd32d995c6e"
 
 [[files]]
 file = "scripts/ae2addons.zs"
-hash = "9fc0d07b0b5b7a17f3cc4b8749ae34e35225b30786055bd88da95c240fd0e9a7"
+hash = "0432cc178ec082d258ca0c1d4eb5d8860dd042961da5ef0d1183c1ed4f561a47"
 
 [[files]]
 file = "scripts/alexsmobs.zs"
