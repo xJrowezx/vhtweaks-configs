@@ -3,7 +3,7 @@
     "protection": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -12,7 +12,7 @@
     "fire_protection": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -21,7 +21,7 @@
     "feather_falling": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -30,7 +30,7 @@
     "blast_protection": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -39,7 +39,7 @@
     "projectile_protection": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -48,7 +48,7 @@
     "respiration": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -57,7 +57,7 @@
     "aqua_affinity": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -66,7 +66,7 @@
     "thorns": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -75,7 +75,7 @@
     "depth_strider": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -84,7 +84,7 @@
     "frost_walker": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -93,7 +93,7 @@
     "binding_curse": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -102,7 +102,7 @@
     "soul_speed": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -111,7 +111,7 @@
     "sharpness": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -120,7 +120,7 @@
     "smite": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -129,7 +129,7 @@
     "bane_of_arthropods": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -138,7 +138,7 @@
     "knockback": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -147,7 +147,7 @@
     "fire_aspect": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -156,7 +156,7 @@
     "looting": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -165,7 +165,7 @@
     "sweeping": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -174,7 +174,7 @@
     "efficiency": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -183,7 +183,7 @@
     "silk_touch": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -192,7 +192,7 @@
     "unbreaking": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -201,7 +201,7 @@
     "fortune": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -210,7 +210,7 @@
     "power": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -219,7 +219,7 @@
     "punch": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -228,7 +228,7 @@
     "flame": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -237,7 +237,7 @@
     "infinity": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -246,7 +246,7 @@
     "luck_of_the_sea": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -255,7 +255,7 @@
     "lure": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -264,7 +264,7 @@
     "loyalty": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -273,7 +273,7 @@
     "impaling": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -282,7 +282,7 @@
     "riptide": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -291,7 +291,7 @@
     "channeling": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -300,7 +300,7 @@
     "multishot": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -309,7 +309,7 @@
     "quick_charge": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -318,7 +318,7 @@
     "piercing": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -327,7 +327,7 @@
     "mending": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -336,7 +336,7 @@
     "vanishing_curse": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -345,7 +345,7 @@
     "supplementaries:stasis": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -354,7 +354,7 @@
     "cofh_core:holding": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -363,7 +363,7 @@
     "create:potato_recovery": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
@@ -372,7 +372,7 @@
     "create:capacity": {
       "items": [
         {
-          "id": "emerald",
+          "id": "the_vault:vault_essence",
           "count": 5
         }
       ],
