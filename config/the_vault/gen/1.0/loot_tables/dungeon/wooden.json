@@ -34,7 +34,7 @@
             {
               "weight": 2,
               "item": {
-              "id": "the_vault:vault_catalyst_fragments",
+              "id": "the_vault:vault_catalyst_fragment",
               "count": {
                 "type": "uniform",
                 "min": 1,
