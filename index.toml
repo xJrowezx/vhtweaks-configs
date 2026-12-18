@@ -18406,11 +18406,7 @@ hash = "9cbf85e316dfa648baca8facd9d8d87afc23b4ed1b5ae492ef7353afa7e0e523"
 
 [[files]]
 file = "mods/AdvancedAE-1.18.2-0.1.0-alpha.jar"
-hash = "6c7afeb4a3f9effa827a389b454cc137224d551c16147ce27d8850b4616bf12c"
-
-[[files]]
-file = "mods/ExtendedAE-1.18-0.3.4-forge.jar"
-hash = "34207f4304c3b9126fc92bd8301a73403494b844d090753efeefce11ed904816"
+hash = "9bc3cc04ae43d8631557a755381321845834bf272f452489f8a68a3715012ff9"
 
 [[files]]
 file = "mods/ExtendedAE-1.18.2-0.2.2-backport.jar"
@@ -18441,10 +18437,6 @@ hash = "f6799b0fd77bf9a7e82f4984d34b9c826ced49508a482441fcaad48a1f7abeca"
 file = "mods/addonslib.pw.toml"
 hash = "340fe46d7ab1d9b4a7d53ffc076b720418ddf939da1485c175f41f1dd735b6e3"
 metafile = true
-
-[[files]]
-file = "mods/advanced_ae-1.0.5-1.18.2.jar"
-hash = "6f7fed6397462be1c066f68c56411a357a99448a1d7d10985f8e6fb692500f04"
 
 [[files]]
 file = "mods/ae2-qol-recipes.pw.toml"
