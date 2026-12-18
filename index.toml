@@ -1490,7 +1490,7 @@ hash = "dbcf6db863a467d7c9262ec40a7b17d05c1fdeed0076353dd361113be62b3dc1"
 
 [[files]]
 file = "config/the_vault/challenge/actions.json"
-hash = "cdb321e818e4718e37c7b7e2ad472fa49032e6eea87a8f0731dee0cc21c7b4a7"
+hash = "832dc029cc10bb5c76588edf17fd0acf2d0c1ec1719b39c2ec2b57874d10baf8"
 
 [[files]]
 file = "config/the_vault/challenge/curses.json"
@@ -2353,6 +2353,10 @@ file = "config/the_vault/gen/1.0/loot_tables/dungeon/ornate_50.json"
 hash = "62b1badb2ab426069e7dd27d5b64326a49a3f11a15ed106af2610b68af0c975a"
 
 [[files]]
+file = "config/the_vault/gen/1.0/loot_tables/dungeon/wooden.json"
+hash = "6c89a700a9f8baa0f9b40f177a1c9b18c562423cfaaabff3fe736dfeef648489"
+
+[[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon_boss_20_easy.json"
 hash = "441d63e0d7ea54531caacb3d22ea7a8a97f84bd36ab49a8a647387e4bfd2a84d"
 
@@ -3170,7 +3174,7 @@ hash = "1f6710c76750678acbc2be866cf13ae68c7b4f81c9156c729d72824a6ebf79bc"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/dungeon_rooms/gilded_chest_placeholder.json"
-hash = "c62afc982752f6d136797e84aea3f1d6a9957d7e5539aacfb860c97d1cd2117b"
+hash = "d39038dafefe37ee87fecbadaaf222f3695d3469e5166c59c6c3449361c7bc0c"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/dungeon_rooms/hard.json"
@@ -3906,7 +3910,7 @@ hash = "85713ced2934965f89f58df2eddf5c47b7e279fdd829b67bae355bf0772d0d32"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/nonparadox/wildwest/velara.json"
-hash = "a9b8065c098a0147df9d7882f2174907c24b11a3a19a3f31f504085a3a160bd5"
+hash = "a4219f21a5c29ca2f86a05a62a0985198b211e35d9da5651ccf27438b4a069ec"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/nonparadox/wildwest/wendarr.json"
@@ -14798,7 +14802,7 @@ hash = "b0a5aa8a79f3bb56b94bad34ccebf0adc102f7fcc658f1f3c23badac1e4b4ba5"
 
 [[files]]
 file = "config/the_vault/gen/loot_tables.json"
-hash = "dd7e8358af4cda3378d77497e85dd2cf14c7cc07933f12185cff32837b452fa6"
+hash = "8132fe8926f8519f9b1616f0080708d9a6ff94a1d96db644c512c0cfeba30ce7"
 
 [[files]]
 file = "config/the_vault/gen/palettes.json"
@@ -15462,7 +15466,7 @@ hash = "f7207cdf0ee519eaa368d8b9d9571bd04713984af029607d5bc4822c3c84f51b"
 
 [[files]]
 file = "config/the_vault/tooltip.json"
-hash = "80786838388f9d7bb173916698ef444e3c18257a0e64dbb929ee36189626f296"
+hash = "b87800b8b3ead2dcfe706f30266b7712ddc28714eb27591977fbdac294f15a14"
 
 [[files]]
 file = "config/the_vault/trader_exclusions.json"
@@ -20066,7 +20070,7 @@ hash = "e9ebbae73c509d2beb23a3868704ffd8a4179a993bdc5ac4e855e4ce192256ac"
 
 [[files]]
 file = "scripts/ae2.zs"
-hash = "a1c9d511ab27d3c985f9993f57888c6f9eb7e4cfb11a6371955e478ff701ff36"
+hash = "551a392a60325e2393c3d2073ef464e09117ec270208bff02613cfd32d995c6e"
 
 [[files]]
 file = "scripts/alexsmobs.zs"
