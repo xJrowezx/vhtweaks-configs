@@ -838,6 +838,18 @@
           "descriptionFormatted": "Increases the reward crate tier once per modifier",
           "icon": "the_vault:gui/modifiers/crate_item_quantity"
         }
+      },
+      "the_vault:crate_quantity": {
+        "properties": {
+          "percentage": 0.01
+        },
+        "display": {
+          "name": "Crate Quantity",
+          "color": "#38C9C0",
+          "description": "+1% Crate Quantity",
+          "descriptionFormatted": "+%d%% Crate Quantity",
+          "icon": "the_vault:gui/modifiers/opulent"
+        }
       }
     },
     "the_vault:modifier_type/cast_on_kill": {

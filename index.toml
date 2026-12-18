@@ -15314,7 +15314,7 @@ hash = "12592ad0fcf008e14f17be34a913d5ad394e0c8a579db06997259f23508888a7"
 
 [[files]]
 file = "config/the_vault/recipes/inscription_recipes.json"
-hash = "ff0f7d6261a8eeeaecfa431887744638c624d51bc39b1646ce3beb9ae95fbf6d"
+hash = "dedf1c36aba41340f552ae2ab9ec4a1c61e51b04f683950e33260be284f449ef"
 
 [[files]]
 file = "config/the_vault/recipes/jewel_crafting_recipes.json"
@@ -15630,7 +15630,7 @@ hash = "9a859c2e80aceeae6fddafb9a933745d25bbfcacbe497915caa65c335e70ba85"
 
 [[files]]
 file = "config/the_vault/vault_modifiers.json"
-hash = "6901be101bc24c3752df31d50f4ef902faedb19badb1aec5783a142a6eb69259"
+hash = "bd377b8d4fb2d539adf8564726bc3818a45fe8a83a8a39d42774d02915e49687"
 
 [[files]]
 file = "config/the_vault/vault_necklace.json"
