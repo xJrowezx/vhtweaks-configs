@@ -223,10 +223,6 @@
       "the_vault:t2_creeper",
       "the_vault:t3_creeper",
 
-      "the_vault:mummy_t0",
-      "the_vault:mummy_t1",
-      "the_vault:mummy_t2",
-
       "minecraft:enderman",
       "the_vault:t1_enderman",
       "the_vault:t2_enderman",
@@ -309,7 +305,10 @@
       "the_vault:plastic_villager_tank",
       "the_vault:craftenstein",
       "the_vault:yeti",
-      "the_vault:aggressive_cow"
+      "the_vault:aggressive_cow",
+      "the_vault:mummy_t0",
+      "the_vault:mummy_t1",
+      "the_vault:mummy_t2"
     ],
     "the_vault:winterwalker": [
       "the_vault:winterwalker_t0",
