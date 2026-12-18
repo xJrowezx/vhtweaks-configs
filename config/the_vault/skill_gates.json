@@ -556,10 +556,6 @@
           {
             "type": "constant",
             "id": "Augment Station"
-          },
-          {
-            "type": "constant",
-            "id": "Soul Harvester"
           }
         ],
         "ignoreArrow": true,
