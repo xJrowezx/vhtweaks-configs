@@ -18378,7 +18378,7 @@ hash = "fbd365d3c629272aa66b3ad63e04f48a469090b286b6bea33bbe38c6da30b5b5"
 
 [[files]]
 file = "mods/VHTweaks-0.23.2-all.jar"
-hash = "b1a71aac4fd11ea099fe82f29b415cfd3d588290d04da98a6ab9d50d4851bba0"
+hash = "83dbb9658b161eed54bfea0316745e4efe648f8cebcab09ce9ff703646aaeb55"
 
 [[files]]
 file = "mods/additional-lanterns.pw.toml"
@@ -20142,7 +20142,7 @@ hash = "551a392a60325e2393c3d2073ef464e09117ec270208bff02613cfd32d995c6e"
 
 [[files]]
 file = "scripts/ae2addons.zs"
-hash = "f8fb0c039191d5f5527b2454b40154c2942a464b03da6a13440306fec56001fa"
+hash = "0432cc178ec082d258ca0c1d4eb5d8860dd042961da5ef0d1183c1ed4f561a47"
 
 [[files]]
 file = "scripts/alexsmobs.zs"
