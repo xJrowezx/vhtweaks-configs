@@ -18297,8 +18297,16 @@ file = "minecraft/config/the_vault/woldsvaults_portals.json"
 hash = "9cbf85e316dfa648baca8facd9d8d87afc23b4ed1b5ae492ef7353afa7e0e523"
 
 [[files]]
+file = "mods/AdvancedAE-1.18.2-0.1.0-alpha.jar"
+hash = "6c7afeb4a3f9effa827a389b454cc137224d551c16147ce27d8850b4616bf12c"
+
+[[files]]
 file = "mods/ExtendedAE-1.18-0.3.4-forge.jar"
 hash = "34207f4304c3b9126fc92bd8301a73403494b844d090753efeefce11ed904816"
+
+[[files]]
+file = "mods/ExtendedAE-1.18.2-0.2.2-backport.jar"
+hash = "18d984d91a312624a237907800d11c0c69bb9bb246e84175d73beef2c6ed5986"
 
 [[files]]
 file = "mods/JustEnoughVH-1.11.1.jar"
@@ -20071,6 +20079,10 @@ hash = "e9ebbae73c509d2beb23a3868704ffd8a4179a993bdc5ac4e855e4ce192256ac"
 [[files]]
 file = "scripts/ae2.zs"
 hash = "551a392a60325e2393c3d2073ef464e09117ec270208bff02613cfd32d995c6e"
+
+[[files]]
+file = "scripts/ae2addons.zs"
+hash = "dca044e91017295672c77aab9124150318440e77b18d3bbf33d854570a2d1ac6"
 
 [[files]]
 file = "scripts/alexsmobs.zs"
