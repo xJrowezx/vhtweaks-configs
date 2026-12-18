@@ -1326,7 +1326,7 @@ hash = "93a99bcffe6f07c5d88b98a8f3d8e35772a187c33b39c1b33a2de4570687a4b6"
 
 [[files]]
 file = "config/the_vault/antiques.json"
-hash = "367d091de65157721dff71034d46e27099abcebe72669594e895357e75683e68"
+hash = "31a3473a8880c235d8b41e9f0f4d0237b5ab42e29139c3329adbf6eca08d9b5f"
 
 [[files]]
 file = "config/the_vault/archetype_descriptions.json"
@@ -2118,7 +2118,7 @@ hash = "33d58f740a39f6b70906330001cebe64d03545f8ade0cc719b3a4835dba449d1"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/brazier_lvl50.json"
-hash = "a7c7d948564addb19767f679f551dd5ae7a7f17db0646f2018f8dcc31fa10337"
+hash = "74c4e22b297fdb98a2a1fa2078a17762518bb16d94496e85791cca5a90e1882c"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/bronze_table.json"
@@ -2142,15 +2142,15 @@ hash = "400fa9ca9b9459edd314a0d030a4ae822df913403a3a21ca8fe0c78cc3a0cc9f"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/champion_loot_lvl0.json"
-hash = "4508a8f8fdcae045a03f6f4f8856147ba25816ece3a5fe3f851f362c60df3912"
+hash = "313c53652629ca459cb61c8773ed69cb825f5d60e4ac418ac7b087375c4e32aa"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/champion_loot_lvl20.json"
-hash = "f1769c0f967bdf716fe644437ace7298ed14b3cb875e2d1a07a2957c82f7757b"
+hash = "682ef59207f4b458e5bc7a048abee2f6de3de9107210c1d504180ad65ae45c15"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/champion_loot_lvl50.json"
-hash = "3db9fa9aee44a5c91fe5e6903fd581a7ce49db4e9e79e88e3d3bb8c83960587c"
+hash = "e8af073741ab65191ee58b9c34ba9c0c7d52543cbefdb43da514c551939819ee"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/coin_pile_0.json"
@@ -2246,11 +2246,11 @@ hash = "08719e8a9e5c023a0a2c57c40ac6d0ec268882d36eed943a66160d5bf1ceb75f"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/digsite_sand_0.json"
-hash = "39f05cdccddb1592a9c6cf254d8efc48859e2b726d77eb1c604f146d022692b9"
+hash = "f229f014d84cebd1c22bed1cba3a9aed27e01857f48c34cd940ca96eb79c3145"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/digsite_sand_50.json"
-hash = "9d5018cc05fe88d9e4990a6962aa8a6d285d4a4013a98bd0e2e847be2e965d03"
+hash = "45cc07b45aa2ab314cb6f919a80bc5c6014665e8ed131d90a0b6eacbd8a99ee4"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dragon_goblins/cards.json"
@@ -2318,27 +2318,27 @@ hash = "76abb8ccc5adc6c30ddbc619744ea646a2d09a9b55408da269dbd8dafd03473e"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon_boss_20_easy.json"
-hash = "441d63e0d7ea54531caacb3d22ea7a8a97f84bd36ab49a8a647387e4bfd2a84d"
+hash = "40e62d9b5eec10b8ed70d4f4640ddde46bb2cb8749980530a0c4e8979b958677"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon_boss_20_hard.json"
-hash = "909d92e629fff745450bbb28ffdfea127575b51c54f14f76531e5394e1deae02"
+hash = "0dbfb8d312602eefd37ca8416b2be8c28d116a3fd07245f85a14d4ac29e465f0"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon_boss_20_medium.json"
-hash = "0c075060b81006d2d7ec032098a10e4e4bff896ffb0a6f319b7dd9b5cc939809"
+hash = "a973775c1e03c006e798d47285ed0ef9da02b6608da03095bae85cb2f239cdc6"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon_boss_50_easy.json"
-hash = "1a6e74552e7ce99b89ea0eae76cd09701ef37fd46ac10caedd6c44fdd6213c6f"
+hash = "0b6773ade7fc8da552bd5a5e087f2f4070b35416f317930b92818683d9cbe0ca"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon_boss_50_hard.json"
-hash = "094cfb7d8b99d70d0926e52c18f2a5b6632f04a84b9d4cd3d9ca192020cdf1a3"
+hash = "6ddfdc6c2f06b6367358abb88a84b93b3bab558fdc0cc77a76859513f1e1f74c"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon_boss_50_medium.json"
-hash = "c94bd550b1dcf743c8d1810687530bee71c942b31f413b542453115432857001"
+hash = "882d5810c4561415927fedd1790cd30f112573a501cc187e3fc5cf525dc5fe15"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/empty.json"
@@ -2418,11 +2418,11 @@ hash = "7321bae07d4c9766adc042165b076a85c74e97ee50ddb31a05e8001733118f14"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/idona_sand_100.json"
-hash = "3419a97ed7973f6977120e517c7bdb5d81863dbb9947d6d684077b496f13db73"
+hash = "fea9b00aa99f3a28cb1e10b8c6e6163a61a02b6da73f20bd25853e6c5bd146c7"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/idona_sand_50.json"
-hash = "ba999309769b2ab1c4691761acaf905c13e32689fd8b28360c9e9412dc26c077"
+hash = "b62f8c41bfd42e5111f9f2204adfef637191c1b0cbe6b418ac7f28c1e636be3b"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/living_chest_0.json"
@@ -2554,11 +2554,11 @@ hash = "cd54a241bdee89cd93fad49790a0fd6eca5e8f68c7a619be1c48f0b3e0c4febd"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/tenos_sand_100.json"
-hash = "2fd42d706fec64080b21e8774b0b8038f5c7cd4fca9d2279d21086f11f96fa79"
+hash = "47e31079b859d18adfe679fd8b85cfa6abf1fa98ccfde9e675a43377129f709d"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/tenos_sand_50.json"
-hash = "939073db009144430695ce27b64974dea5f3ee39f0811c557e3a2e5edadbcca9"
+hash = "07025fad12aefa27a34823d02a2224bd31de6770adf29e035221204fa6be4e1d"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/test_table.json"
@@ -2570,11 +2570,11 @@ hash = "710590558aae11628635f9827fe7b878e2a9404da04b2e2ca41b233d6ff3c4b6"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/treasure_chest_50.json"
-hash = "46fe1167cd5dc78a3a36190ed52f8cff790e88f9327e6c45fef63f007e881792"
+hash = "8728c5ec35998c4df7b78d4ab979b5026491169459d7fc316742f41f1e79e17f"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/treasure_goblin.json"
-hash = "b7a2264f898d1360fbdb6fe06524763a8b59ce8ad81071a89a4516c429c942d2"
+hash = "0a806e53b92abe22e6b120ce749b117a170b536a64fc0c8e902439ee46689d60"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/treasure_pillar.json"
@@ -2582,7 +2582,7 @@ hash = "f0f023b1c3b9a65669e85ebf4ae7145de48510ab56561186d1a1524689c3bf49"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/treasure_sand_0.json"
-hash = "5d0caa366645050f802b61f92bcc489312c2cff0ad02f2a7ad805c4f4093f053"
+hash = "3400a283cdf2bbb0c4ac2abf4db58cfed7d54589af3c536f3e093028b29bd268"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/treasure_sand_0_withgear.json"
@@ -2618,31 +2618,31 @@ hash = "0a91f589f07f650d26165477bdf6f5c512188d65b2fa785e5827718eea12f2bf"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/velara_sand_100.json"
-hash = "2fd42d706fec64080b21e8774b0b8038f5c7cd4fca9d2279d21086f11f96fa79"
+hash = "47e31079b859d18adfe679fd8b85cfa6abf1fa98ccfde9e675a43377129f709d"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/velara_sand_50.json"
-hash = "8cb306be122c2925b50abdbab72631e1060493826d9afd2a7ee5bb55aa38ac76"
+hash = "b0402c4258cc209223db547ea4e478e8c0e7c7cdf3b2c6ed668b3b9bea709046"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/wendarr_sand_100.json"
-hash = "2fd42d706fec64080b21e8774b0b8038f5c7cd4fca9d2279d21086f11f96fa79"
+hash = "47e31079b859d18adfe679fd8b85cfa6abf1fa98ccfde9e675a43377129f709d"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/wendarr_sand_50.json"
-hash = "de8db87e1e7575ae33c441f306ff891975e026b6813d0a8792195df85d1626ce"
+hash = "067f22798552effd4a7b1d1d4b7809761ca609b279353144f6415b83808d829a"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/wooden_chest_0.json"
-hash = "e56091f06c50110a4b2c529ee76497d42f15b327162ac9c3c9dcc3cc8174b3e6"
+hash = "fba0fb2ab47fb86987091c6ce56148aa8ee50ee22778b87dbccbc1b024cc1a19"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/wooden_chest_20.json"
-hash = "6c0a60ab24d45ca14d57ce81ea1c3ca47b0dede33003034a84567fb247b43205"
+hash = "2341472db18ffba5592d92132708a871f004e9d3e62dd53a539a658860cfc420"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/wooden_chest_30.json"
-hash = "a16a9449a0bcd38aef8bef987f2b0ce3cb80f4f5aa9759579fd1c763f4d38386"
+hash = "40d16e646320447db39e5dc522ceddaf507f10e04aa10c64e19f65523e891505"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/wooden_chest_raw.json"
@@ -15178,7 +15178,7 @@ hash = "385c09a6547c11b84f5cd36963a21b0b24c22560965b2276d654b56247670520"
 
 [[files]]
 file = "config/the_vault/omega_soul_shard.json"
-hash = "b4cc32ad00e016b21c21df46f12dfc5fdc13ff51b320745a319aa8336d3a40d8"
+hash = "339c1ab3a63a568ccf20dcb02ca32b05b355c7f5efa58d94c43404d388debed4"
 
 [[files]]
 file = "config/the_vault/overlevel_enchant.json"
@@ -15274,7 +15274,7 @@ hash = "12592ad0fcf008e14f17be34a913d5ad394e0c8a579db06997259f23508888a7"
 
 [[files]]
 file = "config/the_vault/recipes/inscription_recipes.json"
-hash = "dedf1c36aba41340f552ae2ab9ec4a1c61e51b04f683950e33260be284f449ef"
+hash = "5eeacd39119a0d4d29401a5ac0b0fd07562434fe83cd492a6e940987eb049b43"
 
 [[files]]
 file = "config/the_vault/recipes/jewel_crafting_recipes.json"
@@ -15338,7 +15338,7 @@ hash = "bd3b7946c86fb1a4e7c48d716628ccb8465afbf4cc7b330a2099312b9f5b73aa"
 
 [[files]]
 file = "config/the_vault/shop_pedestal.json"
-hash = "b0bc56127b4fdc29f65a708cf1b28613b91325a7028de7a9f4d15ad1785c402c"
+hash = "ee662caf8d6f95a003fe494a9c757ded30b1b3db4688e35b4d125710601a972f"
 
 [[files]]
 file = "config/the_vault/sigils/adept.json"
@@ -15374,7 +15374,7 @@ hash = "2b3edddb9d81ef63d422bfe6270ef325226d4cbd94eefd23e9d4346bb50786da"
 
 [[files]]
 file = "config/the_vault/skill_gates.json"
-hash = "17fd7bf5beb9e8df049d99b859b7c3fc19ecaf38b302bb5722df7a84979bf6c2"
+hash = "5602e9efb2efc6edbf9991fff00d050263d744fbf0508ee6b7e4d6770815d33c"
 
 [[files]]
 file = "config/the_vault/skill_scrolls.json"
@@ -15382,7 +15382,7 @@ hash = "4eb21663dc48c084dd5afc0f1662b799332c36b2e8060e562bbbca41305ca680"
 
 [[files]]
 file = "config/the_vault/soul_shard.json"
-hash = "5efc08834ce6a5914eb9a7e11bf4a72fa8ba85a4c644f4cbcd593d725b093333"
+hash = "8b54655646d9a4ee5587d9727ba331ea1ef8ee03b0e679a9aca1049c3f574ded"
 
 [[files]]
 file = "config/the_vault/spirit.json"
@@ -16222,7 +16222,7 @@ hash = "a12c8145a36e0ef200ac584731097789df96fc16ecad4e0aecd7bccfb671c2c8"
 
 [[files]]
 file = "kubejs/assets/the_vault/lang/en_us.json"
-hash = "7df3d0ee08206f7ad4ac7e102c5a181c33005edd45da39eea168e4ccf3cf1574"
+hash = "ec64e19849b61e4a3a82eebc442dd90bd37cd8b01897207358ee1dc75e1c2ce4"
 
 [[files]]
 file = "kubejs/assets/the_vault/models/block/treasure_sand.json"
@@ -17697,6 +17697,382 @@ file = "kubejs/config/common.properties"
 hash = "7b2945c03e9199d50ffa42e76005cdccbac13ba41882c90bd0f879335e86b56a"
 
 [[files]]
+file = "kubejs/data/advanced_ae/recipes/flight_drift_card.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/advanced_ae/recipes/largeappupgrade.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/advanced_ae/recipes/quantum_processor_print_eae.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/advanced_ae/recipes/reach_card.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/advanced_ae/recipes/smallappupgrade.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/angelring/recipes/energetic_angel_ring.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/angelring/recipes/hardened_angel_ring.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/angelring/recipes/itemdiamondring.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/angelring/recipes/itemring.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/angelring/recipes/leadstone_angel_ring.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/angelring/recipes/reinforced_angel_ring.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/angelring/recipes/resonant_angel_ring.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/architects_palette/recipes/vertslabs/stonecutting/mushy_myonite_brick_vslab_from_mushy_myonite_bricks_stonecutting.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/botanypotstiers/recipes/minecraft/crop/brain_coral_fan.json"
+hash = "f1f6333d67b83592723edbad1696cd4494c7078e2e773fe020b2468ca72493a4"
+
+[[files]]
+file = "kubejs/data/botanypotstiers/recipes/minecraft/trees/mangrove.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/alpha_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/ashen_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/ashen_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/blue_bioshroom_hyphae.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/blue_bioshroom_stem.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/brimwood_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/brimwood_log_magma.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/brimwood_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/cobalt_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/cobalt_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/green_bioshroom_hyphae.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/green_bioshroom_stem.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/kapok_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/kapok_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/magnolia_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/magnolia_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/pink_bioshroom_hyphae.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/pink_bioshroom_stem.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/silver_birch_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/silver_birch_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/socotra_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/socotra_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_blue_bioshroom_hyphae.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_blue_bioshroom_stem.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_brimwood_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_brimwood_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_cobalt_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_cobalt_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_green_bioshroom_hyphae.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_green_bioshroom_stem.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_kapok_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_kapok_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_magnolia_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_magnolia_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_pink_bioshroom_hyphae.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_pink_bioshroom_stem.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_socotra_log.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_socotra_wood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_yellow_bioshroom_hyphae.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/stripped_yellow_bioshroom_stem.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/yellow_bioshroom_hyphae.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/cutting/compat/regions_unexplored/yellow_bioshroom_stem.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/filling/compat/regions_unexplored/peat_grass_block.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/filling/compat/regions_unexplored/silt_grass_block.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/aster.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/black_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/bleeding_heart.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/blue_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/brown_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/cyan_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/day_lily.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/glistering_bloom.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/gray_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/green_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/hibiscus.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/light_blue_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/light_gray_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/lime_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/magenta_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/mallow.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/orange_coneflower.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/orange_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/pink_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/purple_coneflower.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/purple_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/red_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/salmon_poppy_bush.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/white_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/compat/regions_unexplored/yellow_snowbelle.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/white_trilium.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/milling/wilting_trilium.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/mixing/compat/regions_unexplored/peat_mud.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/mixing/compat/regions_unexplored/silt_mud.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/mixing/forest_mud_by_mixing.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/mixing/plains_mud_by_mixing.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/pressing/peat_dirt_path.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/pressing/peat_dirt_path_from_grass.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/pressing/silt_dirt_path.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/create/recipes/pressing/silt_dirt_path_from_grass.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
 file = "kubejs/data/createaddition/tags/items/spools.json"
 hash = "645e35ba40a5ab8985c0f223c769f22c6c64dab741156a714ac55aa99309f38d"
 
@@ -17707,6 +18083,30 @@ hash = "8f1fd77d801b120be82d92ba34dd8405f7821f9502014ce42eb1ad3d3ac9d56a"
 [[files]]
 file = "kubejs/data/curios/tags/item/wireless_terminal.json"
 hash = "98753b6056904ffec8c076acd995e9c6673854fc478506856f49537f9796a507"
+
+[[files]]
+file = "kubejs/data/irongenerators/recipes/diamond_upgrade_rcp.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/irongenerators/recipes/emerald_upgrade_rcp.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/irongenerators/recipes/flint_upgrade_rcp.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/irongenerators/recipes/netherstar_upgrade_rcp.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/irongenerators/recipes/skystone_generator_rcp.json"
+hash = "6a351793969569a7dda7c35d124e9559ea1970a077a3bdf7c1759232e80390ae"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/recipes/pneumaticcraft_fuels/cofh_biofuel.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
 
 [[files]]
 file = "kubejs/data/prismcraft/recipes/prism_stripped_cherry_wood.json"
@@ -17781,8 +18181,244 @@ file = "kubejs/data/prismcraft/recipes/prism_stripped_pale_oak_wood_wall.json"
 hash = "c833e11d7061be43c2a542b097c379b5321dc12b0c0e76ef228148dd741c06b0"
 
 [[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_cherry.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_dead.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_fir.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_hellbark.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_jacaranda.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_magic.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_mahogany.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_palm.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_redwood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_umbran.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_biomesoplenty_willow.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_blue_skies_bluebright.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_blue_skies_cherry.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_blue_skies_dusk.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_blue_skies_frostbright.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_blue_skies_lunar.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_blue_skies_maple.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_blue_skies_starlit.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_aspen.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_baobab.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_blue_enchanted.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_bulbis.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_cherry.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_cika.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_cypress.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_ebony.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_embur.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_ether.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_fir.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_green_enchanted.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_holly.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_imparius.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_jacaranda.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_lament.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_mahogany.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_maple.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_nightshade.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_palm.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_pine.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_rainbow_eucalyptus.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_redwood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_skyris.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_sythian.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_white_mangrove.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_willow.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_witch_hazel.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_byg_zelkova.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_hexcasting_edified.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_twilightforest_canopy.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_twilightforest_darkwood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_twilightforest_mangrove.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_twilightforest_minewood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_twilightforest_sortingwood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_twilightforest_timewood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_twilightforest_transwood.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/railways/recipes/sequenced_assembly/track_twilightforest_twilight_oak.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/sophisticatedvaultstorage/recipes/sophisticatedstorage/diffuser_upgrade_advanced.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
+file = "kubejs/data/sophisticatedvaultstorage/recipes/sophisticatedvaultupgrades/debagnetizer.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
+
+[[files]]
 file = "kubejs/data/the_vault/tags/items/vault_lootbox.json"
 hash = "73fa246a9159a2d443503cc5ab04de18d5838038aff67d83194d79ecf8a64ac1"
+
+[[files]]
+file = "kubejs/data/twigs/recipes/misc/bone_meal_from_sea_shell.json"
+hash = "8c499694e2c327491490c3f76ec58e65549db7ff7448a5ca94e7a8a6f792871e"
 
 [[files]]
 file = "kubejs/exported/tags/activity.txt"
@@ -18117,254 +18753,6 @@ file = "kubejs/startup_scripts/script.js"
 hash = "6d3511013cd0cf6023b5695d64bf34a336ffbb24248aebae33ed367308281f51"
 
 [[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_100.json"
-hash = "16ca6220007ace2641dc9d4edea8f38fc85fb4031701d42ef29f8b62ad9feacd"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_1_0.json"
-hash = "40c20aa59133c6a0c1212d80f18274b351b4dd316d3ba87386d29154d0cc4f99"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_1_100.json"
-hash = "6fa5b96280bda33b71f52095cd405a8296c83b5270b3260691c29f0759dbcd7c"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_1_20.json"
-hash = "39b176e1dce9d5e6357388c8bc0d3a5275c127bd8c189c297184c5f7c823be5d"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_1_50.json"
-hash = "4c5043989e20e8d80040f69d16911373e26df964709debb0a7be44db51d1950a"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_2_100.json"
-hash = "4b5d74ae645bc299f7f5bf4abff29f40d1a86a9f62421f817060fda5bf214731"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_3_100.json"
-hash = "9aaa6f970090e48f71e6d6a6649beeea1b732f86826dbe06166e639b806e95fa"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_3_20.json"
-hash = "6e3471a879c73b464b5070e9dca937945ec0b151652b118236cddbb4dc9880b2"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_0.json"
-hash = "599a847729e7aa79f9e8622cfc0c69c492529d11e3204a5c58215e7b5052188b"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_100.json"
-hash = "3d9b9afa1254282c3a0fda7d0f22cad59db9d84cd58786c2b5b062098a3f4295"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_1_0.json"
-hash = "9bd29e6e29b1dd2d08d1bbd3c55b872ad51d3e6542dfe30a2512e0f3e988a87e"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_1_100.json"
-hash = "41f5690caf6c4f5e1642c3b9b6e48c56506403c1c07d841d12e07790fc4452fd"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_1_20.json"
-hash = "1120cceb6a3d2ef59f04c2f46776237df120eefa2bc7527b0f9419ac8a890ba6"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_1_50.json"
-hash = "24f1e9c1a4555f43af9bf11e3578a179330131367d9e58c48269b579555413a9"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_20.json"
-hash = "c2b24ad1b726865453a1a8284821f911718c3733d017d169f810295c98815cf1"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_2_100.json"
-hash = "81f755f16dc08237474ae47f84c76a90a0bb5a461185b0072ffd7aed157dee93"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_2_20.json"
-hash = "376c638fdbf6bb94fdaf22664211ad0926c033188c3881741bd0c269abac0c34"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_2_50.json"
-hash = "ebeb9f9f987d52be01c87a00d387fa90fd2f44cfac1b71a6933c2067ba5c64cd"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_3_100.json"
-hash = "49bde969b613fa6921b1455212750c2489afe2c7a6425f789ccccc36b7a05caa"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_3_20.json"
-hash = "77d6e8409969c006443d479e6615467907cd51d13686bf3e6aacb5ca6c76c526"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_3_50.json"
-hash = "b1715cb53643db10836d03e55b75fdb7e7ee01ea3a33e5a36de2ad7db35399d8"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/base_crate_cursed_50.json"
-hash = "2ddfea37cee72bb83dfae36959695881ed6484f37969f7577ed4017769f13385"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/bingo_full_crate_cursed.json"
-hash = "607460d9654758b246bf92818bc62fddcaad7ba41eba537e10d252372b53ef19"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/blue_cardboard_box.json"
-hash = "f8147ad19786fb929ce8d1a8621ea1127f519db08cee9a8653416367f7d05b6f"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/dungeon_boss_20_easy.json"
-hash = "441d63e0d7ea54531caacb3d22ea7a8a97f84bd36ab49a8a647387e4bfd2a84d"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/dungeon_boss_20_hard.json"
-hash = "909d92e629fff745450bbb28ffdfea127575b51c54f14f76531e5394e1deae02"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/dungeon_boss_20_medium.json"
-hash = "0c075060b81006d2d7ec032098a10e4e4bff896ffb0a6f319b7dd9b5cc939809"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/dungeon_boss_50_easy.json"
-hash = "1a6e74552e7ce99b89ea0eae76cd09701ef37fd46ac10caedd6c44fdd6213c6f"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/dungeon_boss_50_hard.json"
-hash = "094cfb7d8b99d70d0926e52c18f2a5b6632f04a84b9d4cd3d9ca192020cdf1a3"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/dungeon_boss_50_medium.json"
-hash = "c94bd550b1dcf743c8d1810687530bee71c942b31f413b542453115432857001"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/green_cardboard_box.json"
-hash = "939c40bb323dde2fe4f99dc64f6411badb9bc106aa47db0a5a9dd7061174f373"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/haunted_brazier_lvl0.json"
-hash = "5dc035488d1c14a5bd3e5845b4c76015d82fb1db8f9c3d88275ea833f1a73377"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/haunted_brazier_lvl20.json"
-hash = "c469f33f7752d443bcdb3eee7f7bd800cec89583102903d79724cc11f3f22943"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/haunted_brazier_lvl50.json"
-hash = "2e0176fafde2374e17e55b7d072ccaf61aacb9f0e3b92b9c4ffd502f395f6673"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/haunted_braziers_crate_0.json"
-hash = "de26455af2de912b9b5b7874cd321f46bb88494c1f294d9a9f11f07f53287ebc"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/haunted_braziers_crate_100.json"
-hash = "7d7374cd8126deeb17384b0767d5d62863b7632b4c10646a87548cb2b3d7f680"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/haunted_braziers_crate_20.json"
-hash = "59afde7e458e1ca6a8e5964aec6cb9477e02c3e60bd199264891c906e3b5b074"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/haunted_braziers_crate_50.json"
-hash = "7321bae07d4c9766adc042165b076a85c74e97ee50ddb31a05e8001733118f14"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/idona_sand_50.json"
-hash = "b9d3249283f22ad6cba31cd7e7eb0d85eb9253c048dcc4520047fd5b38b40e9a"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/red_cardboard_box.json"
-hash = "117a40410e133eb18b968ea3dfd5cd4fb2905ca931000629e987890510ee2a63"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/tenos_sand_50.json"
-hash = "0b171e1398606cdf9fea079f2e60ffdd4141488b0dc6260f57eac1492e3e4add"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/velara_sand_50.json"
-hash = "4c2b0aba7ba0714b3e542250292b3831e7aded18c4ad542e45c07e7b1b054f3f"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/wendarr_sand_50.json"
-hash = "442cf30c135df92728849db5c2bde280a0b77a064972b2b6e09394dffdf6cad2"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/yellow_cardboard_box.json"
-hash = "f377c869a8cd060239e5ae11f4b413cf5d74c76a579a12647c5aa84d06dc8aca"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/zealot_crate_100.json"
-hash = "42ecb7745ff5edbb517a15d4adc0099f499d345e79902c5aab35cba94127dace"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/loot_tables/zealot_crate_50.json"
-hash = "42ecb7745ff5edbb517a15d4adc0099f499d345e79902c5aab35cba94127dace"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_ancient_idona.json"
-hash = "c183aa06394cda16c3244a9dad11fd32c394121f701a9cdd35eec87ee67dcd95"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_ancient_tenos.json"
-hash = "4a100a7db34f10c0ea80598979ab6b56811e2503d778ca2f9146818e9f7f6310"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_ancient_velara.json"
-hash = "8d8ffa85893d9d328df3df297012dca8456c99eccc0391a7573de4e02794917a"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_ancient_wendarr.json"
-hash = "13392d80f0a684a7f2e830f0796e2918eb483bbe2ab4adf6289605484e185949"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_autumn_cherry_grove.json"
-hash = "31dc09058684c926032710b099d6aa6d2fee2cce93137b22ac053f229145668c"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_burger_king.json"
-hash = "519946538bea27ce6eb5998a893f0262e97a0d204d9e19ed97254fdc036604dd"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_cherry_grove.json"
-hash = "0e1506be82f04437008c6954068d0bd6e2cba9109b603ab2e260c94e3aca3b47"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_cherry_grove_pink.json"
-hash = "3e8dd5bb9638bfa5c57b2c78485cab0a6646f376fd38c6d47f988dabaf3a3a33"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_cherry_grove_red.json"
-hash = "36ccddc83feaeaf474a1dff1057cfebc958c802a614578cc66183d31f80e0ee8"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_mc_donalds.json"
-hash = "f742b0d8b3c14cc406df1246c9215c7d414920897db5138c4f4a5c6711d9c0c6"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_prismatic_lumen.json"
-hash = "78c743f2328359ae5619ae1e229dd869b8e15be9076f18b8750df51e22480be3"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/universal_prismatic_umbra.json"
-hash = "969c3c5a49ebd21e91d89934589e24ca447377dbeeaa621427e7d0ff13c9a5b6"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/palettes/warehouse/base.json"
-hash = "e478d40dd67ee13ad0dcf3bbd6fd80d6a3b597abf1e58e4f2cabdf0cce6876a7"
-
-[[files]]
-file = "minecraft/config/the_vault/gen/1.0/structures/vault/rooms/omega/warehouse.nbt"
-hash = "261014eb1d6c41ca132f8033c8cdec841300b75cbda2e76324945ac319102689"
-
-[[files]]
-file = "minecraft/config/the_vault/woldsvaults_extra_vault_time_contributions.json"
-hash = "8e3659d75a3d2fce8f80ab099d099da8c8a60e868be4587b684034666e9b7272"
-
-[[files]]
-file = "minecraft/config/the_vault/woldsvaults_portals.json"
-hash = "9cbf85e316dfa648baca8facd9d8d87afc23b4ed1b5ae492ef7353afa7e0e523"
-
-[[files]]
 file = "mods/AdvancedAE-1.18.2-0.1.0-alpha.jar"
 hash = "9bc3cc04ae43d8631557a755381321845834bf272f452489f8a68a3715012ff9"
 
@@ -18373,8 +18761,8 @@ file = "mods/ExtendedAE-1.18.2-0.2.2-backport.jar"
 hash = "18d984d91a312624a237907800d11c0c69bb9bb246e84175d73beef2c6ed5986"
 
 [[files]]
-file = "mods/JustEnoughVH-1.11.1.jar"
-hash = "2acd9232930ec29b1a4a148cfbb7ff3dceeb887f7a66f4e4e291696b26b21294"
+file = "mods/JustEnoughVH-1.11.2.jar"
+hash = "5373fbc72aad17afcea7c4d7bce68760682c1f4f0ae7f1fde49d3d4c1f06c1e4"
 
 [[files]]
 file = "mods/QOL-Hunters-0.43.1.jar"
@@ -18672,7 +19060,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "e4d2d558f3a44c059788554b6394c126d2993be30c8649da92fabb8fd2e4623f"
+hash = "36217218d7336e59ae18b3b8e0acb37c9d4a432d889a1808840012b7c9d92a42"
 metafile = true
 
 [[files]]
@@ -18737,7 +19125,7 @@ metafile = true
 
 [[files]]
 file = "mods/ctm.pw.toml"
-hash = "aaeab662940679b8ef5074189d480bd04934334bc32d29931538c8bf2d7050cd"
+hash = "038e5127cabdd1b7d2523cde4ae5e3101e8d7ca4a884cc56c5462f93dc1d39d2"
 metafile = true
 
 [[files]]
@@ -18887,7 +19275,7 @@ metafile = true
 
 [[files]]
 file = "mods/fastload.pw.toml"
-hash = "18e115dc1bca2f3f14d65f26e03a9f6d396d03b2b24a7bbd9bb0fc7dd7b7560f"
+hash = "e40055e24f6d35e747b1dc1cc50082dbf7a232188e10f53ea27fb25b5b5b2b73"
 metafile = true
 
 [[files]]
@@ -18917,7 +19305,7 @@ metafile = true
 
 [[files]]
 file = "mods/full-brightness-toggle.pw.toml"
-hash = "0f5aa9426f5e6fb6a5ec61bf181f9e688a7ab9ec5c65e6e02c1c2072e8e640b9"
+hash = "98034764f01fae661660e907b28b76d0d587f9991ad64309d6fdc00301eaa43c"
 metafile = true
 
 [[files]]
@@ -19431,7 +19819,7 @@ metafile = true
 
 [[files]]
 file = "mods/shutup-experimental-settings.pw.toml"
-hash = "97fecd322567a954ea537e61feb6e0f848f307790d2e8a155af427c5910a4a4d"
+hash = "89339174b49429b991f3da08eb26ed26511ce1486f8b856f1704e0bdcf12ec13"
 metafile = true
 
 [[files]]
@@ -19491,7 +19879,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark-1-18-client-profiling-fix.pw.toml"
-hash = "894f1a6d9786b617b95023df59b3468893cdecdbfe87ecf51b9278ff5b623b90"
+hash = "d00eef18321049f0af75141f211e5614f0a0e9078f18d89b5dee57d0bc4e5034"
 metafile = true
 
 [[files]]
@@ -19536,7 +19924,7 @@ metafile = true
 
 [[files]]
 file = "mods/textrues-embeddium-options.pw.toml"
-hash = "4fd8faa0c91cb400b87da014d17d0190062346bd54b9148ad707ac482988c998"
+hash = "f258fd494d275fd23ca2315749927be1b626e7092d886a69dda943ba9da3b1a6"
 metafile = true
 
 [[files]]
