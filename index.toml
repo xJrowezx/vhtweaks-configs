@@ -1666,7 +1666,7 @@ hash = "e590de89e82c1a93a59fefac5c8bcc49c67fbe8db311eedc0ef3af95a9da5e29"
 
 [[files]]
 file = "config/the_vault/gear/gear_tags.json"
-hash = "6968728b8935c37bf143835674163b821c1bc1328a5b732e32c7d194628e1033"
+hash = "cd47327dcf394975b50ad19468f8d07ccecd80215160ec36fd1a3c9e907ab82f"
 
 [[files]]
 file = "config/the_vault/gear/modifier_tooltips.json"
@@ -2354,7 +2354,7 @@ hash = "62b1badb2ab426069e7dd27d5b64326a49a3f11a15ed106af2610b68af0c975a"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon/wooden.json"
-hash = "6c89a700a9f8baa0f9b40f177a1c9b18c562423cfaaabff3fe736dfeef648489"
+hash = "76abb8ccc5adc6c30ddbc619744ea646a2d09a9b55408da269dbd8dafd03473e"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon_boss_20_easy.json"
@@ -16402,11 +16402,23 @@ hash = "0593a5e31671732e9ac3eec0a84be53b75147234790c340448a7287436126bed"
 
 [[files]]
 file = "kubejs/assets/the_vault/models/item/faceted_focus.json"
-hash = "eada868464debdb98d5b655b3048c0912df51dee439674af2d73b9a04d9c3bdc"
+hash = "9019cd0ae47f0bd085fd563faa3392d0fcd64a3d79ebb4af75ca307d4d889976"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/apex_predator.json"
+hash = "14c3fd212ce55d89047705582a7673c651544a1bab242be5bdcd63fbb8a655dc"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/bladefrenzy.json"
+hash = "0ff731da7d95f2615e3d93f05b51e44dae3b647319073e9288196bd59857ee0f"
 
 [[files]]
 file = "kubejs/assets/the_vault/models/item/ff/channeling.json"
 hash = "511578745a90b7197a586c9c80742ea92c5d073abb2a6081b1b5bfd6bab32bb7"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/colossus.json"
+hash = "12e3013ec22452dd78fb74122a1fe1cc1fd1259cd65b2ca88443ebba8e783fce"
 
 [[files]]
 file = "kubejs/assets/the_vault/models/item/ff/dura_reduce.json"
@@ -16423,6 +16435,10 @@ hash = "1211284947df682cec05915f94aba25cf46d28d2a7a4dea14db3d577dd9ca158"
 [[files]]
 file = "kubejs/assets/the_vault/models/item/ff/mana_reduce.json"
 hash = "61e583f75f223b0296e81cd28550f0a9ed61ef96b1498df3419046667202b2cd"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/mana_veil.json"
+hash = "6f4184fb80ad6cf9a99361b8921bd09c2cdd4f899316ccd39d9faa8e012eb3d0"
 
 [[files]]
 file = "kubejs/assets/the_vault/models/item/ff/piercing.json"
@@ -16445,8 +16461,16 @@ file = "kubejs/assets/the_vault/models/item/ff/ricochet.json"
 hash = "b866c1e8e0d7cbf7d5af2ce010808f5b10de2043519fdeaf7db5d333b64e14b1"
 
 [[files]]
+file = "kubejs/assets/the_vault/models/item/ff/shield_wall.json"
+hash = "80ba92d9732b8652e9aa11d5fa26a1f7c77e430d97e72f336d213b3f66919118"
+
+[[files]]
 file = "kubejs/assets/the_vault/models/item/ff/speed.json"
 hash = "0d27b10104b715d62003d264282763913ba1f579d2cb60cc21fe8b5770209c7f"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/wall_of_fangs.json"
+hash = "3522370a633c0f52f8fa689eccf611d50daeb8a0e95ff2c42f311dd80b2e3da8"
 
 [[files]]
 file = "kubejs/assets/the_vault/models/item/ff/windup.json"
@@ -17157,8 +17181,20 @@ file = "kubejs/assets/the_vault/textures/item/dragon_scale.png"
 hash = "28f54fae962b84e90950ae47e260f9ffcfc5475c2b4be528204097d955a79026"
 
 [[files]]
+file = "kubejs/assets/the_vault/textures/item/ff/apex_predator.png"
+hash = "d6863dab8fe190a60f3f7d0ecbf5ffe2524304f64bf2043005ed780c74993cf8"
+
+[[files]]
+file = "kubejs/assets/the_vault/textures/item/ff/bladefrenzy.png"
+hash = "78e713b73ae9142ca6449ebfb8874403fc2809049102f3e380127f3fe848672d"
+
+[[files]]
 file = "kubejs/assets/the_vault/textures/item/ff/channeling.png"
 hash = "a6c6f83ee1b3e89d22f2278ac5de596bd8c172b2b434aa8c818c84d9a1b74a9d"
+
+[[files]]
+file = "kubejs/assets/the_vault/textures/item/ff/colossus.png"
+hash = "d58b407c281ae2c3ea13ab8a77247c98f1bd590e6fcb1c4165593e38b779f469"
 
 [[files]]
 file = "kubejs/assets/the_vault/textures/item/ff/duraReduce.png"
@@ -17181,6 +17217,10 @@ file = "kubejs/assets/the_vault/textures/item/ff/mana_reduce.png"
 hash = "6dc6d2c918af7755a49b95eb0d1349c54a23eeade3ed5979972fe65a58690f3d"
 
 [[files]]
+file = "kubejs/assets/the_vault/textures/item/ff/mana_veil.png"
+hash = "71df2c3169f3c6edadb78a5dbf88c2d2818d21f4a7c0f1a7dc3d754bf0df7a08"
+
+[[files]]
 file = "kubejs/assets/the_vault/textures/item/ff/piercing.png"
 hash = "f114fc162fea1b8330a497c74e08d26e91805f4098002c85b6fc416a1f326526"
 
@@ -17201,8 +17241,16 @@ file = "kubejs/assets/the_vault/textures/item/ff/ricochet.png"
 hash = "89124bc8d848cdac5751dc9c8e814d8a54884e2e0b1029bbeac0bf20a1154504"
 
 [[files]]
+file = "kubejs/assets/the_vault/textures/item/ff/shield_wall.png"
+hash = "1764327da0c3be7aa762d331290aa193481de333b26b5fd6a042a260662af55d"
+
+[[files]]
 file = "kubejs/assets/the_vault/textures/item/ff/speed.png"
 hash = "1f8224aa4adf8af74a7ec36a843784951d4ca3a209748ba0f57154c29c4b722e"
+
+[[files]]
+file = "kubejs/assets/the_vault/textures/item/ff/wall_of_fangs.png"
+hash = "eed232d72141d1a175fbf357326a57dd7e81e8d265d610d08eb95352205ec469"
 
 [[files]]
 file = "kubejs/assets/the_vault/textures/item/ff/windup.png"
@@ -19990,7 +20038,7 @@ hash = "f0ac22c91075799831792da2026b403668f7cc2b568d15a3270111755b2490b3"
 
 [[files]]
 file = "scripts/00_millennium_scripts.zs"
-hash = "9b47bf566ee9a81d0f898eb4d2e3886bdb901367840557bfccc0db344558dbb5"
+hash = "ef0f14d788d8ed0b5d2e091f120e49292fe4b0fc78b136f46cbef8bbe65e9363"
 
 [[files]]
 file = "scripts/00_remove_recipes.zs"

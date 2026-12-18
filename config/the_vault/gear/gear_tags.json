@@ -589,7 +589,7 @@
       "weight": 10,
       "affixType": ["SUFFIX"]
     },
-    "AbilityLevelHeal": {
+     "AbilityLevelHeal": {
       "tags": ["focusAbilityLevelHeal"],
       "display": "Heal, Group Heal and Cleanse Levels",
       "color": 14076214,
@@ -661,7 +661,7 @@
     },
     "AbilityLevelMana_Shield": {
       "tags": ["focusAbilityLevelMana_Shield"],
-      "display": "Mana Shield and Mana Barrier Levels",
+      "display": "Mana Shield, Mana Barrier, and Mana Veil Levels",
       "color": 14076214,
       "weight": 10,
       "affixType": ["PREFIX"]
@@ -774,6 +774,41 @@
     "AbilityLevelGrenade": {
       "tags": ["focusAbilityLevelGrenade"],
       "display": "Chaos Cube, Sticky Cube and Toxic Vial Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "AbilityLevelApexPredator": {
+      "tags": ["focusAbilityPowerApexPredator"],
+      "display": "Apex Predator Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "AbilityLevelBladeFrenzy": {
+      "tags": ["focusAbilityPowerBladeFrenzy"],
+      "display": "Blade Frenzy Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "AbilityLevelColossus": {
+      "tags": ["focusAbilityPowerColossus"],
+      "display": "Collosus and Sneaky Getaway Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "AbilityLevelShieldWall": {
+      "tags": ["focusAbilityPowerShieldWall"],
+      "display": "Shield Wall Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX"]
+    },
+    "AbilityLevelWallofFangs": {
+      "tags": ["focusAbilityPowerFangs"],
+      "display": "Wall of Fangs and Hungry Maw Levels",
       "color": 14076214,
       "weight": 10,
       "affixType": ["PREFIX"]

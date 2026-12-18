@@ -81,7 +81,7 @@
     {"predicate": {"the_vault:tag": 74}, "model": "the_vault:item/faceted_focus/ability_level_empower"},
     {"predicate": {"the_vault:tag": 75}, "model": "the_vault:item/faceted_focus/ability_level_vein_miner"},
     {"predicate": {"the_vault:tag": 76}, "model": "the_vault:item/faceted_focus/ability_level_hunter"},
-    {"predicate": {"the_vault:tag": 77}, "model": "the_vault:item/faceted_focus/ability_level_mana_shield"},
+    {"predicate": {"the_vault:tag": 77}, "model": "the_vault:item/ff/mana_veil"},
     {"predicate": {"the_vault:tag": 78}, "model": "the_vault:item/faceted_focus/ability_level_retribution"},
     {"predicate": {"the_vault:tag": 79}, "model": "the_vault:item/faceted_focus/ability_level_implode"},
     {"predicate": {"the_vault:tag": 80}, "model": "the_vault:item/faceted_focus/ability_level_taunt"},
@@ -98,6 +98,11 @@
     {"predicate": {"the_vault:tag": 91}, "model": "the_vault:item/faceted_focus/ability_level_chain_lightning"},
     {"predicate": {"the_vault:tag": 92}, "model": "the_vault:item/faceted_focus/ability_level_necromancy"},
     {"predicate": {"the_vault:tag": 93}, "model": "the_vault:item/faceted_focus/ability_level_grenade"},
-    {"predicate": {"the_vault:tag": 94}, "model": "the_vault:item/ff/plain"}
+    {"predicate": {"the_vault:tag": 94}, "model": "the_vault:item/ff/apex_predator"},
+    {"predicate": {"the_vault:tag": 95}, "model": "the_vault:item/ff/bladefrenzy"},
+    {"predicate": {"the_vault:tag": 96}, "model": "the_vault:item/ff/colossus"},
+    {"predicate": {"the_vault:tag": 97}, "model": "the_vault:item/ff/shield_wall"},
+    {"predicate": {"the_vault:tag": 98}, "model": "the_vault:item/ff/wall_of_fangs"},
+    {"predicate": {"the_vault:tag": 99}, "model": "the_vault:item/ff/plain"}
   ]
 }
