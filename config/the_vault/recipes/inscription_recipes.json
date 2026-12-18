@@ -398,7 +398,7 @@
         },
         {
           "AMOUNT": 4,
-          "ITEM": "the_vault:gem_echo",
+          "ITEM": "the_vault:vault_bedrock",
           "NBT": "{}"
         },
         {
