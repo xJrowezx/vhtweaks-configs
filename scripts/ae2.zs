@@ -255,7 +255,7 @@ craftingTable.addShaped("ae2_wireless_crafting_terminal", <item:ae2:wireless_cra
 ]);
 
 craftingTable.addShapeless("ae2_shapeless_wireless_crafting_terminal", <item:ae2:wireless_crafting_terminal>, [
-<item:ae2:wireless_terminal>, <item:ae2:calculation_processor>, <item:the_vault:echo_pog>, <item:minecraft:crafting_table>
+<item:ae2:wireless_terminal>, <item:ae2:calculation_processor>, <item:woldsvaults:pog_prism>, <item:minecraft:crafting_table>
 ]);
 
 craftingTable.addShaped("ae2_energy_acceptor", <item:ae2:energy_acceptor>, [
