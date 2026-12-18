@@ -12,6 +12,11 @@
           "AMOUNT": 5000,
           "ITEM": "the_vault:vault_scrap",
           "NBT": "{}"
+        },
+        {
+          "AMOUNT": 2,
+          "ITEM": "the_vault:unique_shard",
+          "NBT": "{}"
         }
       ]
     },
@@ -24,7 +29,7 @@
       },
       "inputs": [
         {
-          "AMOUNT": 4000,
+          "AMOUNT": 2000,
           "ITEM": "the_vault:vault_scrap",
           "NBT": "{}"
         }
@@ -57,6 +62,11 @@
           "AMOUNT": 3000,
           "ITEM": "the_vault:vault_scrap",
           "NBT": "{}"
+        },
+        {
+          "AMOUNT": 3,
+          "ITEM": "the_vault:chaotic_focus",
+          "NBT": "{}"
         }
       ]
     },
@@ -72,6 +82,11 @@
           "AMOUNT": 3000,
           "ITEM": "the_vault:vault_scrap",
           "NBT": "{}"
+        },
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:unique_shard",
+          "NBT": "{}"
         }
       ]
     },
@@ -84,8 +99,13 @@
       },
       "inputs": [
         {
-          "AMOUNT": 1500,
+          "AMOUNT": 2500,
           "ITEM": "the_vault:vault_scrap",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 2,
+          "ITEM": "the_vault:resilient_focus",
           "NBT": "{}"
         }
       ]

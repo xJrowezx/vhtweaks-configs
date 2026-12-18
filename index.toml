@@ -15306,7 +15306,7 @@ hash = "b8546741bd4d933552986c3942a0e65f444e68d493c7f81c67aea7681f6028de"
 
 [[files]]
 file = "config/the_vault/recipes/forged_foci_recipes.json"
-hash = "71681f12cd6cb827fcb77e86b45135fd8ece3ab76819ebc1479cf0434342e815"
+hash = "18b271076fc9950ab0d2d427d5c909e0a8ab2178979594897d0bc53408f8d894"
 
 [[files]]
 file = "config/the_vault/recipes/gear_recipes.json"
