@@ -43,9 +43,10 @@
     "pyretic_focus": {
       "type": "floating_item_reward",
       "textColor": "0xFFffb400",
+      "name": "Pyretic Focus",
       "item": {
         "id": "the_vault:pyretic_focus",
-        "count": 1
+        "count": 2
       },
       "color1": "0xFFffc600",
       "color2": "0xFFa8150a"
@@ -53,16 +54,7 @@
     "cryonic_focus": {
       "type": "floating_item_reward",
       "textColor": "0xFFffb400",
-      "item": {
-        "id": "the_vault:cryonic_focus",
-        "count": 1
-      },
-      "color1": "0xFF8cfff0",
-      "color2": "0xFF12aa96"
-    },
-    "cryonic_focus_big": {
-      "type": "floating_item_reward",
-      "textColor": "0xFFffb400",
+      "name": "Cryonic Focus",
       "item": {
         "id": "the_vault:cryonic_focus",
         "count": 2
@@ -73,12 +65,68 @@
     "empowered_chaotic_focus": {
       "type": "floating_item_reward",
       "textColor": "0xFFffb400",
+      "name": "Empowered Chaotic Focus",
       "item": {
         "id": "the_vault:empowered_chaotic_focus",
-        "count": 1
+        "count": 2
       },
       "color1": "0xFFc93a00",
       "color2": "0xFFa4a3a3"
+    },
+    "vorpal_focus": {
+      "type": "floating_item_reward",
+      "textColor": "0xFFffb400",
+      "name": "Ascendant Mark",
+      "item": {
+        "id": "the_vault:vorpal_focus",
+        "count": 2
+      },
+      "color1": "0xFF510000",
+      "color2": "0xFFc50000"
+    },
+    "opportunistic_focus": {
+      "type": "floating_item_reward",
+      "textColor": "0xFFffb400",
+      "name": "Opportunistic Focus",
+      "item": {
+        "id": "the_vault:opportunistic_focus",
+        "count": 2
+      },
+      "color1": "0xFF510000",
+      "color2": "0xFFc50000"
+    },
+    "blazing_focus": {
+      "type": "floating_item_reward",
+      "textColor": "0xFFffb400",
+      "name": "Blazing Focus",
+      "item": {
+        "id": "the_vault:blazing_focus",
+        "count": 2
+      },
+      "color1": "0xFF510000",
+      "color2": "0xFFc50000"
+    },
+    "eccentric_focus": {
+      "type": "floating_item_reward",
+      "textColor": "0xFFffb400",
+      "name": "Eccentric Focus",
+      "item": {
+        "id": "woldsvaults:eccentric_focus",
+        "count": 2
+      },
+      "color1": "0xFF510000",
+      "color2": "0xFFc50000"
+    },
+    "empowered_fundamental_focus": {
+      "type": "floating_item_reward",
+      "textColor": "0xFFffb400",
+      "name": "Empowered Fundamental Focus",
+      "item": {
+        "id": "woldsvaults:empowered_fundamental_focus",
+        "count": 2
+      },
+      "color1": "0xFF510000",
+      "color2": "0xFFc50000"
     },
     "trinket": {
       "type": "floating_item_reward",
@@ -388,16 +436,6 @@
       },
       "color1": "0xFFabc839",
       "color2": "0xFFab763f"
-    },
-    "vorpal_focus": {
-      "type": "floating_item_reward",
-      "textColor": "0xFFffb400",
-      "item": {
-        "id": "the_vault:vorpal_focus",
-        "count": 1
-      },
-      "color1": "0xFF510000",
-      "color2": "0xFFc50000"
     },
     "treasure_key": {
       "type": "floating_item_reward",
@@ -836,6 +874,28 @@
       "name": "Raid Rock",
       "item": {
         "id": "the_vault:crystal_seal_raid",
+        "count": 1
+      },
+      "color1": "0xFFff381d",
+      "color2": "0xFFb51500"
+    },
+    "skill_orb": {
+      "type": "floating_item_reward",
+      "textColor": "0xFFffb400",
+      "name": "Skill Shard",
+      "item": {
+        "id": "woldsvaults:skill_shard",
+        "count": 1
+      },
+      "color1": "0xFFff381d",
+      "color2": "0xFFb51500"
+    },
+    "expertise_orb": {
+      "type": "floating_item_reward",
+      "textColor": "0xFFffb400",
+      "name": "Arcane Shard",
+      "item": {
+        "id": "woldsvaults:arcane_shard",
         "count": 1
       },
       "color1": "0xFFff381d",
