@@ -1,21 +1,6 @@
 {
   "introduction": {
     "index": {
-      "SWORD": [
-        "the_vault:iskallibur",
-        "the_vault:inflated_justice",
-        "the_vault:honey_stick",
-        "the_vault:crystal_blade",
-        "the_vault:everfrost",
-        "the_vault:everflame",
-        "the_vault:dragons_breath",
-        "the_vault:hexblade",
-        "the_vault:mineral_greatsword",
-        "the_vault:grass_blade",
-        "the_vault:aurora_scissors",
-        "the_vault:young_kitsune"
-
-      ],
       "AXE": [
         "the_vault:butcher_axe",
         "the_vault:starforge",
@@ -30,6 +15,22 @@
         "the_vault:gladiator_buckler",
         "the_vault:frostwarden",
         "the_vault:broodmother"
+      ],
+      "SWORD": [
+        "the_vault:iskallibur",
+        "the_vault:inflated_justice",
+        "the_vault:honey_stick",
+        "the_vault:tempest_blade",
+        "the_vault:crystal_blade",
+        "the_vault:everfrost",
+        "the_vault:everflame",
+        "the_vault:dragons_breath",
+        "the_vault:hexblade",
+        "the_vault:mineral_greatsword",
+        "the_vault:grass_blade",
+        "the_vault:aurora_scissors",
+        "the_vault:young_kitsune"
+
       ],
       "HEAD": [
         "the_vault:jester",
@@ -65,14 +66,13 @@
          "the_vault:pistol"
       ],
       "JEWEL": [
-        "the_vault:kaleidoscope",
         "the_vault:manabloom",
-        "the_vault:pax",
         "the_vault:frozen_heart",
         "the_vault:eternal_stella",
         "the_vault:piggybank",
-        "the_vault:swiss_army",
-        "the_vault:breaching_jewel"
+        "the_vault:breaching_jewel",
+        "the_vault:geode",
+        "the_vault:seekers_eye"
       ],
       "MAGNET": [
         "the_vault:quickstone",
@@ -84,354 +84,6 @@
     }
   },
   "pages": [
-    {
-      "title": {
-        "description": {
-          "text": "Iskallibur",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Wielding ",
-            "color": "$text"
-          },
-          {
-            "text": "Iskallibur",
-            "color": "#7D520E"
-          },
-          {
-            "text": " makes you stronger while fighting.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "X-Mark Room",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:iskallibur"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Inflated Justice",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Tired of the little ones? ",
-            "color": "$text"
-          },
-          {
-            "text": "Inflated Justice",
-            "color": "#7D520E"
-          },
-          {
-            "text": " will be your best friend with its area attacks and increased ",
-            "color": "$text"
-          },
-          {
-            "text": "toddler",
-            "color": "#7D520E"
-          },
-          {
-            "text": " damage.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Raid Vaults",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:inflated_justice"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Honey Stick",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Keep the mobs away from you with ease by ",
-            "color": "$text"
-          },
-          {
-            "text": "shocking",
-            "color": "$shocking"
-          },
-          {
-            "text": " them with most strikes.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Villages",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:honey_stick"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Crystal Blade",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Carved from singing crystal, this blade hums with every swing. At times it rings in perfect resonance, and the ",
-            "color": "$text"
-          },
-          {
-            "text": "echo ",
-            "color": "$shocking"
-          },
-          {
-            "text": "strikes again where the first blow landed.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nFound in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Cities",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:crystal_blade"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Everfrost",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "This blade freezes all it touches. Foes caught in its chill stand helpless, and those locked in ice rarely survive the next blow...They shatter",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDropped By: ",
-            "color": "$text"
-          },
-          {
-            "text": "Dragon Goblins",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:everfrost",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Everflame",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Born of a fire that has never dimmed, this blade burns hotter than any forge. When its flame is called upon, it sometimes answers twice",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDropped By: ",
-            "color": "$text"
-          },
-          {
-            "text": "Dragon Goblins",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:everflame",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Dragon's Breath",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Tempered in a wyrm's fire, this blade spreads flame to all nearby and grants its wielder a spark of the dragon's might",
-            "color": "$text"
-          },
-          {
-            "text": "\n\n ",
-            "color": "$text"
-          },
-          {
-            "text": "Not Obtainable",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:dragons_breath"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Hexblade",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Etched with ancient curses, this blade leaves a hex that slowly drains its victims. The cut heals. The curse does not",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nFound in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Laboratory Rooms",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:hexblade",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Mineral Greatsword",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Hewn from the mountain itself, this blade stuns all it strikes. At times its weight shakes the ground beneath every foe nearby",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nFound in: ",
-            "color": "$text"
-          },
-          {
-            "text": "Raid Rooms",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:mineral_greatsword",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Grass Blade",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Grown, not forged, this living blade draws strength from its wielder's thorns. What protects you also cuts for you",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDropped by: ",
-            "color": "$text"
-          },
-          {
-            "text": "Swamp Zombies",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:grass_blade",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Aurora Scissors",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Woven from dawn light, these shears turn magic into a cutting edge. The greater the wielder's power, the deeper they bite",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nFound in: ",
-            "color": "$text"
-          },
-          {
-            "text": "X-Mark Rooms",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:aurora_scissors",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Young Kitsune",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Slender as a fox's tail and just as cunning, this blade senses weakness. The closer a foe is to falling, the deeper it cuts",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDropped by: ",
-            "color": "$text"
-          },
-          {
-            "text": "Treasure Goblins",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:young_kitsune",
-      "isNewInUpdate": true
-    },
-
     {
       "title": {
         "description": {
@@ -749,6 +401,387 @@
         ]
       },
       "uniqueId": "the_vault:broodmother"
+    },
+
+    {
+      "title": {
+        "description": {
+          "text": "Iskallibur",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Wielding ",
+            "color": "$text"
+          },
+          {
+            "text": "Iskallibur",
+            "color": "#7D520E"
+          },
+          {
+            "text": " makes you stronger while fighting.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "X-Mark Room",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:iskallibur"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Inflated Justice",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Tired of the little ones? ",
+            "color": "$text"
+          },
+          {
+            "text": "Inflated Justice",
+            "color": "#7D520E"
+          },
+          {
+            "text": " will be your best friend with its area attacks and increased ",
+            "color": "$text"
+          },
+          {
+            "text": "toddler",
+            "color": "#7D520E"
+          },
+          {
+            "text": " damage.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Raid Vaults",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:inflated_justice"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Honey Stick",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Keep the mobs away from you with ease by ",
+            "color": "$text"
+          },
+          {
+            "text": "shocking",
+            "color": "$shocking"
+          },
+          {
+            "text": " them with most strikes.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Villages",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:honey_stick"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Tempest Blade",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "The ",
+            "color": "$text"
+          },
+          {
+            "text": "Tempest Blade",
+            "color": "#7D520E"
+          },
+          {
+            "text": " can stir up all three clouds: Healing, Poison and Chilling. Standing inside any of them restores your mana.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "The Laboratory",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:tempest_blade"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Crystal Blade",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Carved from singing crystal, this blade hums with every swing. At times it rings in perfect resonance, and the ",
+            "color": "$text"
+          },
+          {
+            "text": "echo ",
+            "color": "$shocking"
+          },
+          {
+            "text": "strikes again where the first blow landed.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nFound in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Cities",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:crystal_blade"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Everfrost",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "This blade freezes all it touches. Foes caught in its chill stand helpless, and those locked in ice rarely survive the next blow...They shatter",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDropped By: ",
+            "color": "$text"
+          },
+          {
+            "text": "Dragon Goblins",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:everfrost",
+      "isNewInUpdate": true
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Everflame",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Born of a fire that has never dimmed, this blade burns hotter than any forge. When its flame is called upon, it sometimes answers twice",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDropped By: ",
+            "color": "$text"
+          },
+          {
+            "text": "Dragon Goblins",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:everflame",
+      "isNewInUpdate": true
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Dragon's Breath",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Tempered in a wyrm's fire, this blade spreads flame to all nearby and grants its wielder a spark of the dragon's might",
+            "color": "$text"
+          },
+          {
+            "text": "\n\n ",
+            "color": "$text"
+          },
+          {
+            "text": "Not Obtainable",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:dragons_breath"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Hexblade",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Etched with ancient curses, this blade leaves a hex that slowly drains its victims. The cut heals. The curse does not",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nFound in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Laboratory Rooms",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:hexblade",
+      "isNewInUpdate": true
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Mineral Greatsword",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Hewn from the mountain itself, this blade stuns all it strikes. At times its weight shakes the ground beneath every foe nearby",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nFound in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Raid Rooms",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:mineral_greatsword",
+      "isNewInUpdate": true
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Grass Blade",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Grown, not forged, this living blade draws strength from its wielder's thorns. What protects you also cuts for you",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDropped by: ",
+            "color": "$text"
+          },
+          {
+            "text": "Swamp Zombies",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:grass_blade",
+      "isNewInUpdate": true
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Aurora Scissors",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Woven from dawn light, these shears turn magic into a cutting edge. The greater the wielder's power, the deeper they bite",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nFound in: ",
+            "color": "$text"
+          },
+          {
+            "text": "X-Mark Rooms",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:aurora_scissors",
+      "isNewInUpdate": true
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Young Kitsune",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Slender as a fox's tail and just as cunning, this blade senses weakness. The closer a foe is to falling, the deeper it cuts",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDropped by: ",
+            "color": "$text"
+          },
+          {
+            "text": "Treasure Goblins",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:young_kitsune",
+      "isNewInUpdate": true
     },
 
     {
@@ -1396,39 +1429,7 @@
       "uniqueId": "the_vault:chroma_brew"
     },
 
-    {
-      "title": {
-        "description": {
-          "text": "Kaleidoscope",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "This unique ",
-            "color": "$text"
-          },
-          {
-            "text": "jewel",
-            "color": "#7D520E"
-          },
-          {
-            "text": " has prismatic properties, giving your tool multiple functions all in one.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops from: ",
-            "color": "$text"
-          },
-          {
-            "text": "Vault Ores",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:kaleidoscope"
-    },
+
     {
       "title": {
         "description": {
@@ -1461,39 +1462,6 @@
         ]
       },
       "uniqueId": "the_vault:manabloom"
-    },
-    {
-      "title": {
-        "description": {
-          "text": "Pax",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "Make your tool multi-purpose with just this one unique ",
-            "color": "$text"
-          },
-          {
-            "text": "jewel",
-            "color": "#7D520E"
-          },
-          {
-            "text": ".",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops from: ",
-            "color": "$text"
-          },
-          {
-            "text": "Vault Ores",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:pax"
     },
     {
       "title": {
@@ -1550,40 +1518,6 @@
     {
       "title": {
         "description": {
-          "text": "Omni-Prax",
-          "color": "#7D520E"
-        }
-      },
-      "description": {
-        "description": [
-          {
-            "text": "A jack of all trades and master of all. This ",
-            "color": "$text"
-          },
-          {
-            "text": "jewel ",
-            "color": "#7D520E"
-          },
-          {
-            "text": "allows for the ultimate block breaking tool.",
-            "color": "$text"
-          },
-          {
-            "text": "\n\nDrops from: ",
-            "color": "$text"
-          },
-          {
-            "text": "Vault Ores",
-            "color": "#7D520E"
-          }
-        ]
-      },
-      "uniqueId": "the_vault:swiss_army",
-      "isNewInUpdate": true
-    },
-    {
-      "title": {
-        "description": {
           "text": "Insecabilis ",
           "color": "#7D520E"
         }
@@ -1617,6 +1551,64 @@
         ]
       },
       "uniqueId": "the_vault:shattering_jewel"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Geode",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Hollow and crystalline, this ",
+            "color": "$text"
+          },
+          {
+            "text": "Geode",
+            "color": "#7D520E"
+          },
+          {
+            "text": " hums when near a tool. Infusing them makes room for more jewels. \n\nFound in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Vault Ores",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:geode"
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Seekers Eye",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "An unblinking eye that never rests. Infusing ",
+            "color": "$text"
+          },
+          {
+            "text": "Seekers Eye",
+            "color": "#7D520E"
+          },
+          {
+            "text": " onto a tool grants a chance for hidden treasures to reveal themselves.\n\nFound in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Vault Ores",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:seekers_eye"
     },
 
     {

@@ -41,6 +41,14 @@
         {
           "value": "the_vault:gear/sword/honey_wand",
           "weight": 1
+        },
+        {
+          "value": "the_vault:gear/sword/honey_wand_dark",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/sword/honey_wand_no_bee",
+          "weight": 1
         }
       ],
       "modifierIdentifiers": {
@@ -54,12 +62,12 @@
           "the_vault:base_sweeping_hit_damage"
         ],
         "PREFIX": [
-          "the_vault:mod_attack_speed_percent"
+          "the_vault:u_sticky_honey"
         ],
         "SUFFIX": [
-          "the_vault:u_shocking_hit",
-          "the_vault:u_stun_hit"
-
+          "the_vault:mod_attack_damage",
+          "the_vault:u_lucky_hit_chance",
+          "the_vault:mod_attack_speed_percent"
         ]
       },
       "modifierTags": [],
@@ -117,6 +125,10 @@
         {
           "value": "the_vault:gear/sword/pinkskallibur",
           "weight": 1
+        },
+        {
+          "value": "the_vault:gear/sword/iskallibur_broad",
+          "weight": 1
         }
       ],
       "modifierIdentifiers": {
@@ -140,6 +152,46 @@
       },
       "modifierTags": [],
       "lore": "A blade that grows sharper with every swing, feeding on the rhythm of battle. Its edge strikes faster and harder, compounding strength until even legends must yield.",
+      "weight": 1
+    },
+    "the_vault:tempest_blade": {
+      "name": "Tempest Blade",
+      "item": "the_vault:sword",
+      "models": [
+        {
+          "value": "the_vault:gear/sword/tempest_blade",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/sword/tempest_blade_thundering",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/sword/tempest_blade_dark",
+          "weight": 1
+        }
+      ],
+      "modifierIdentifiers": {
+        "BASE_ATTRIBUTE": [
+          "the_vault:base_durability"
+        ],
+        "IMPLICIT": [
+          "the_vault:base_attack_damage",
+          "the_vault:base_attack_speed",
+          "the_vault:base_sweeping_hit_damage"
+        ],
+        "PREFIX": [
+          "the_vault:mod_attack_damage"
+        ],
+        "SUFFIX": [
+          "the_vault:u_healing_cloud_chance",
+          "the_vault:u_poison_cloud_chance",
+          "the_vault:u_chilling_cloud_chance",
+          "the_vault:u_cloud_mana"
+        ]
+      },
+      "modifierTags": [],
+      "lore": "Forged in the eye of a storm, it leaves the weather behind wherever it strikes. Those who fight inside its clouds never run dry.",
       "weight": 1
     },
 
@@ -570,7 +622,9 @@
         ],
         "SUFFIX": [
           "the_vault:u_item_rarity",
-          "the_vault:jester_lucky_hit_percentile"
+          "the_vault:jester_lucky_hit_percentile",
+          "the_vault:mod_cooldown_reduction",
+          "the_vault:mod_mana_regen"
         ]
       },
       "modifierTags": [],
@@ -583,6 +637,14 @@
       "models": [
         {
           "value": "the_vault:gear/armor/stormcrown/helmet",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/armor/thundercrown_silver/helmet",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/armor/thundercrown_gold/helmet",
           "weight": 1
         }
       ],
@@ -634,11 +696,13 @@
         ],
         "PREFIX": [
           "the_vault:mod_jav_scatter",
-          "the_vault:mod_damage_increase"
+          "the_vault:mod_damage_increase",
+          "the_vault:u_mod_armor"
         ],
         "SUFFIX": [
           "the_vault:mod_cooldown_reduction",
-          "the_vault:mod_mana_regen"
+          "the_vault:mod_mana_regen",
+          "the_vault:u_war_mark"
         ]
       },
       "modifierTags": [],
@@ -715,7 +779,8 @@
           "the_vault:mod_resistance"
         ],
         "SUFFIX": [
-          "the_vault:u_knockback_resistance"
+          "the_vault:u_castle_knockback_resistance",
+          "the_vault:u_castle_bastion"
         ]
       },
       "modifierTags": [],
@@ -745,16 +810,17 @@
           "the_vault:base_soulbound"
         ],
         "IMPLICIT": [
-          "the_vault:u_all_skills",
+          "the_vault:base_armor",
           "the_vault:base_ap"
         ],
         "PREFIX": [
-          "the_vault:mod_ap"
-
+          "the_vault:u_all_skills",
+          "the_vault:mod_ability_increase"
         ],
         "SUFFIX": [
           "the_vault:mod_mana_regen",
-          "the_vault:mod_area_of_effect"
+          "the_vault:mod_area_of_effect",
+          "the_vault:mod_cooldown_reduction"
         ]
       },
       "modifierTags": [],
@@ -788,10 +854,12 @@
           "the_vault:u_base_crit_hit"
         ],
         "PREFIX": [
-          "the_vault:unique_added_ability_level_frostnova"
+          "the_vault:unique_added_ability_level_frostnova",
+          "the_vault:mod_resistance"
         ],
         "SUFFIX": [
-          "the_vault:u_frost_nova_on_damage"
+          "the_vault:u_frost_nova_on_damage",
+          "the_vault:mod_cooldown_reduction"
         ]
       },
       "modifierTags": [],
@@ -813,13 +881,17 @@
           "the_vault:base_soulbound"
         ],
         "IMPLICIT": [
-          "the_vault:base_health"
+          "the_vault:base_health",
+          "the_vault:base_armor"
         ],
         "PREFIX": [
+          "the_vault:u_mod_armor",
           "the_vault:mod_health",
-          "the_vault:mod_health"
+          "the_vault:mod_resistance"
         ],
         "SUFFIX": [
+          "the_vault:u_overflowing_heart",
+          "the_vault:mod_mana_regen"
         ]
       },
       "modifierTags": [],
@@ -910,6 +982,14 @@
         {
           "value": "the_vault:gear/armor/bee_knight/leggings",
           "weight": 1
+        },
+        {
+          "value": "the_vault:gear/armor/swarmwalkers_comb/leggings",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/armor/swarmwalker_fly/leggings",
+          "weight": 1
         }
       ],
       "modifierIdentifiers": {
@@ -921,14 +1001,13 @@
           "the_vault:base_armor"
         ],
         "PREFIX": [
-
-          "the_vault:u_movement",
+          "the_vault:u_pox",
           "the_vault:u_knockback_resistance"
         ],
         "SUFFIX": [
+          "the_vault:u_movement",
           "the_vault:u_effect_avoidance",
           "the_vault:mod_mana_regen"
-
         ]
       },
       "modifierTags": [],
@@ -943,6 +1022,14 @@
       "models": [
         {
           "value": "the_vault:gear/armor/frost_guard/boots",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/armor/frost_guard_snowy/boots",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/armor/frost_guard_black_ice/boots",
           "weight": 1
         }
       ],
@@ -989,10 +1076,12 @@
           "the_vault:base_soulbound"
         ],
         "IMPLICIT": [
+          "the_vault:base_armor",
           "the_vault:u_pacifist_movement"
         ],
         "PREFIX": [
-          "the_vault:u_knockback_resistance"
+          "the_vault:u_knockback_resistance",
+          "the_vault:u_pacifist"
         ],
         "SUFFIX": [
           "the_vault:u_entropic_bind"
@@ -1061,7 +1150,9 @@
           "the_vault:u_base_block"
         ],
         "PREFIX": [
-          "the_vault:mod_attack_speed_percent"
+          "the_vault:mod_attack_speed_percent",
+          "the_vault:mod_attack_damage",
+          "the_vault:mod_resistance"
         ],
         "SUFFIX": [
           "the_vault:u_third_attack"
@@ -1078,6 +1169,14 @@
         {
           "value": "the_vault:gear/shield/grim",
           "weight": 1
+        },
+        {
+          "value": "the_vault:gear/shield/grimshield_overgrown",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/shield/grimshield_demon",
+          "weight": 1
         }
       ],
       "modifierIdentifiers": {
@@ -1086,9 +1185,12 @@
           "the_vault:base_soulbound"
         ],
         "IMPLICIT": [
+          "the_vault:u_base_block"
         ],
         "PREFIX": [
-          "the_vault:mod_fear"
+          "the_vault:mod_fear",
+          "the_vault:mod_resistance",
+          "the_vault:mod_health"
         ],
         "SUFFIX": [
           "the_vault:fear_effect_increase"
@@ -1108,6 +1210,14 @@
         },
         {
           "value": "the_vault:gear/shield/rose_thorn_ivy_wither",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/shield/rose_thorn_ivy_fall",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/shield/rose_thorn_ivy_poison",
           "weight": 1
         }
       ],
@@ -1175,6 +1285,14 @@
         {
           "value": "the_vault:gear/shield/frostwarden",
           "weight": 1
+        },
+        {
+          "value": "the_vault:gear/shield/frostwarden_black_ice",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/shield/frostwarden_snowy",
+          "weight": 1
         }
       ],
       "modifierIdentifiers": {
@@ -1186,11 +1304,12 @@
           "the_vault:u_base_block"
         ],
         "PREFIX": [
-          "the_vault:unique_ice_bolt_level"
+          "the_vault:unique_ice_bolt_level",
+          "the_vault:mod_resistance",
+          "the_vault:mod_health"
         ],
         "SUFFIX": [
           "the_vault:u_block_glacial_prison"
-
         ]
       },
       "modifierTags": [],
@@ -1274,6 +1393,14 @@
       "models": [
         {
           "value": "the_vault:gear/focus/frozenorb",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/focus/frozenorb_black_ice",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/focus/frozenorb_snowy",
           "weight": 1
         }
       ],
@@ -1401,6 +1528,14 @@
         {
           "value": "the_vault:gear/wand/chaining_wand",
           "weight": 1
+        },
+        {
+          "value": "the_vault:gear/wand/chainlash_gold",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/wand/chainlash_rust",
+          "weight": 1
         }
       ],
       "modifierIdentifiers": {
@@ -1412,9 +1547,11 @@
           "the_vault:u_chaining"
         ],
         "PREFIX": [
-          "the_vault:u_chaining_damage"
+          "the_vault:u_chaining_damage",
+          "the_vault:u_shackles"
         ],
         "SUFFIX": [
+          "the_vault:mod_mana_regen",
           "the_vault:unique_area_of_effect"
         ]
       },
@@ -1427,6 +1564,14 @@
       "models": [
         {
           "value": "the_vault:gear/wand/infernos_reach",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/wand/infernos_reach_soul",
+          "weight": 1
+        },
+        {
+          "value": "the_vault:gear/wand/infernos_reach_diorite",
           "weight": 1
         }
       ],
@@ -1579,6 +1724,48 @@
         ]
       },
       "modifierTags": [],
+      "weight": 1
+    },
+    "the_vault:geode": {
+      "name": "Geode",
+      "item": "the_vault:jewel",
+      "models": [
+        {
+          "value": "the_vault:gear/jewel/pax",
+          "weight": 1
+        }
+      ],
+      "modifierIdentifiers": {
+        "IMPLICIT": [
+          "the_vault:u_jewel_size_geode"
+        ],
+        "PREFIX": [],
+        "SUFFIX": []
+      },
+      "modifierTags": [],
+      "lore": "Plain stone outside, hollow inside. Set into a tool, it makes room for more.",
+      "weight": 1
+    },
+    "the_vault:seekers_eye": {
+      "name": "Seeker's Eye",
+      "item": "the_vault:jewel",
+      "models": [
+        {
+          "value": "the_vault:gear/jewel/kaleidoscope",
+          "weight": 1
+        }
+      ],
+      "modifierIdentifiers": {
+        "IMPLICIT": [
+          "the_vault:u_jewel_size_seekers_eye"
+        ],
+        "PREFIX": [],
+        "SUFFIX": [
+          "the_vault:u_seekers_eye_hunter"
+        ]
+      },
+      "modifierTags": [],
+      "lore": "It never blinks. Open a treasure's heart and it shows you where the next ones hide.",
       "weight": 1
     },
 
@@ -2113,6 +2300,9 @@
     "the_vault:crystal_blade": {
       "the_vault:crystal_blade": 1
     },
+    "the_vault:tempest_blade": {
+      "the_vault:tempest_blade": 1
+    },
 
     "the_vault:everfrost": {
       "the_vault:everfrost": 1
@@ -2150,7 +2340,8 @@
       "the_vault:mineral_greatsword": 1,
       "the_vault:grass_blade": 1,
       "the_vault:aurora_scissors": 1,
-      "the_vault:kitsune": 1
+      "the_vault:kitsune": 1,
+      "the_vault:tempest_blade": 1
     },
 
 
@@ -2337,15 +2528,23 @@
     "the_vault:shattering_jewel": {
       "the_vault:shattering_jewel": 1
     },
+    "the_vault:geode": {
+      "the_vault:geode": 1
+    },
+    "the_vault:seekers_eye": {
+      "the_vault:seekers_eye": 1
+    },
     "the_vault:jewel": {
-      "the_vault:kaleidoscope": 1,
+      "the_vault:kaleidoscope": 0,
       "the_vault:manabloom": 1,
-      "the_vault:pax": 1,
+      "the_vault:pax": 0,
       "the_vault:frozen_heart": 1,
       "the_vault:eternal_stella": 1,
       "the_vault:piggybank": 1,
-      "the_vault:swiss_army": 1,
-      "the_vault:shattering_jewel": 1
+      "the_vault:swiss_army": 0,
+      "the_vault:shattering_jewel": 1,
+      "the_vault:geode": 1,
+      "the_vault:seekers_eye": 1
     },
 
     "the_vault:quickstone": {

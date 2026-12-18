@@ -817,7 +817,18 @@
       "color1": "0xFFED7B24",
       "color2": "0xFFe2a631"
     },
-
+    "tempest_blade": {
+      "type": "floating_item_reward",
+      "textColor": -1213660,
+      "name": "Tempest Blade",
+      "item": {
+        "id": "the_vault:sword",
+        "nbt": "{\"the_vault:gear_unique_pool\":\"the_vault:tempest_blade\",\"the_vault:gear_roll_type\":\"Unique\"}",
+        "count": 1
+      },
+      "color1": "0xFFED7B24",
+      "color2": "0xFFe2a631"
+    },
 
     "raid_rock": {
       "type": "floating_item_reward",
@@ -1414,7 +1425,8 @@
           { "value": "baguette", "weight": 4 },
           { "value": "hexblade", "weight": 4 },
           { "value": "chroma_brew", "weight": 4 },
-          { "value": "bamboo_fightstick", "weight": 4 }
+          { "value": "bamboo_fightstick", "weight": 4 },
+          { "value": "tempest_blade", "weight": 4 }
           ]
         }
       ]
