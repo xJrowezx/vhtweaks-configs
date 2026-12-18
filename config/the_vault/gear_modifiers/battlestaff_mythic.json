@@ -1687,7 +1687,7 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 1,
             "value": {
@@ -1707,7 +1707,7 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 1,
             "value": {
@@ -1727,7 +1727,7 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 1,
             "value": {
@@ -1747,7 +1747,7 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 1,
             "value": {
@@ -1764,11 +1764,21 @@
         "identifier": "the_vault:thorns_scaling_damage_grass_sword",
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 1,
             "value": {
               "min": 0.15,
+              "max": 0.3,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 40,
+            "maxLevel": -1,
+            "weight": 1,
+            "value": {
+              "min": 0.31,
               "max": 0.5,
               "step": 0.01
             }
@@ -1782,11 +1792,41 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
+            "maxLevel": 40,
+            "weight": 1,
+            "value": {
+              "min": 0.06,
+              "max": 0.12,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 25,
+            "maxLevel": 65,
+            "weight": 1,
+            "value": {
+              "min": 0.12,
+              "max": 0.14,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 50,
             "maxLevel": -1,
             "weight": 1,
             "value": {
-              "min": 0.05,
+              "min": 0.14,
+              "max": 0.16,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 75,
+            "maxLevel": -1,
+            "weight": 1,
+            "value": {
+              "min": 0.16,
               "max": 0.2,
               "step": 0.01
             }
@@ -1799,11 +1839,21 @@
         "identifier": "the_vault:ap_scaling_damage_scissors",
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 1,
             "value": {
-              "min": 0.25,
+              "min": 0.2,
+              "max": 0.4,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 40,
+            "maxLevel": -1,
+            "weight": 1,
+            "value": {
+              "min": 0.4,
               "max": 0.5,
               "step": 0.01
             }
@@ -1816,7 +1866,7 @@
         "identifier": "the_vault:mod_hemorrhaging",
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 1,
             "value": {
@@ -1834,7 +1884,7 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 1,
             "value": {
@@ -1859,17 +1909,67 @@
       },
       {
         "attribute": "the_vault:chaining_damage",
-        "group": "ModOnHitType",
+        "group": "ModChainDamage",
         "identifier": "the_vault:u_chaining_damage",
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
+            "maxLevel": 45,
+            "weight": 1,
+            "value": {
+              "min": 0.1,
+              "max": 0.25,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 15,
+            "maxLevel": 65,
+            "weight": 1,
+            "value": {
+              "min": 0.15,
+              "max": 0.3,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 40,
+            "maxLevel": 85,
+            "weight": 1,
+            "value": {
+              "min": 0.25,
+              "max": 0.5,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 50,
             "maxLevel": -1,
             "weight": 1,
             "value": {
-              "min": 0.40,
-              "max": 0.80,
+              "min": 0.51,
+              "max": 0.69,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 75,
+            "maxLevel": -1,
+            "weight": 1,
+            "value": {
+              "min": 0.7,
+              "max": 0.9,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 97,
+            "maxLevel": -1,
+            "weight": 1,
+            "value": {
+              "min": 0.91,
+              "max": 1.0,
               "step": 0.01
             }
           }
@@ -1884,13 +1984,92 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 1,
             "value": {
               "min": 0.5,
               "max": 1,
               "step": 0.01
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:sticky_honey",
+        "group": "ModStickyHoney",
+        "identifier": "the_vault:u_sticky_honey",
+        "tags": [
+          "noImbuement",
+          "noLegendary"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "flag": true
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:war_mark",
+        "group": "ModWarMark",
+        "identifier": "the_vault:u_war_mark",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 1,
+              "max": 3,
+              "step": 1
+            }
+          },
+          {
+            "minLevel": 101,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 4,
+              "max": 5,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:shackles",
+        "group": "ModShackles",
+        "identifier": "the_vault:u_shackles",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 1,
+              "max": 4,
+              "step": 1
+            }
+          },
+          {
+            "minLevel": 101,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 5,
+              "max": 5,
+              "step": 1
             }
           }
         ]

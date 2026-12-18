@@ -1184,7 +1184,7 @@
     "CRAFTED_PREFIX": [],
     "CRAFTED_SUFFIX": [],
     "ABILITY_ENHANCEMENT": [],
-   "CORRUPTED_IMPLICIT": [
+    "CORRUPTED_IMPLICIT": [
       {
         "attribute": "the_vault:lucky_thorns",
         "group": "ModLuckyThorns",
@@ -1194,9 +1194,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "flag": true
             }
@@ -1212,9 +1212,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "min": 0.08,
               "max": 0.16,
@@ -1230,9 +1230,9 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "flag": true
             }
@@ -1246,9 +1246,23 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 250,
+            "value": {
+              "specialModificationKey": "the_vault:entropic_bind_poison",
+              "abilityKey": "Empower_Slowness_Aura",
+              "textColor": 14076214,
+              "highlightColor": 6082075,
+              "min": 1,
+              "max": 6,
+              "step": 1
+            }
+          },
+          {
+            "minLevel": 50,
+            "maxLevel": -1,
+            "weight": 250,
             "value": {
               "specialModificationKey": "the_vault:entropic_bind_poison",
               "abilityKey": "Empower_Slowness_Aura",
@@ -1268,9 +1282,9 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "effectId": "the_vault:chilled",
               "durationTicks": {
@@ -1289,9 +1303,9 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 250,
             "value": {
               "min": 0.1,
               "max": 0.25,
@@ -1299,9 +1313,9 @@
             }
           },
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 250,
             "value": {
               "min": 0.25,
               "max": 0.5,
@@ -1317,9 +1331,9 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "tileEntityGroupId": "the_vault:chest",
               "displayName": "Chest",
@@ -1346,9 +1360,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "min": 0.4,
               "max": 1.2,
@@ -1366,9 +1380,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "abilityId": "Nova_Slow",
               "chance": {
@@ -1394,9 +1408,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 100,
             "value": {
               "chance": {
                 "min": 0.05,
@@ -1421,9 +1435,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 100,
             "value": {
               "hitsRequired": {
                 "min": 6,
@@ -1454,9 +1468,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 100,
             "value": {
               "chance": {
                 "min": 0.2,
@@ -1482,9 +1496,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 100,
             "value": {
               "min": 0.2,
               "max": 0.5,
@@ -1503,9 +1517,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 100,
             "value": {
               "min": 0.05,
               "max": 0.2,
@@ -1523,9 +1537,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 100,
             "value": {
               "abilityId": "Nova_Slow",
               "tileEntityGroupId": "the_vault:chest",
@@ -1553,9 +1567,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 100,
             "value": {
               "min": 0.2,
               "max": 0.5,
@@ -1571,9 +1585,20 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 250,
+            "value": {
+              "min": 0.1,
+              "max": 0.24,
+              "step": 0.01,
+              "abilityKey": "Fireball_Base"
+            }
+          },
+          {
+            "minLevel": 64,
+            "maxLevel": -1,
+            "weight": 250,
             "value": {
               "min": 0.25,
               "max": 0.5,
@@ -1590,9 +1615,9 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "min": -0.8,
               "max": -0.6,
@@ -1609,11 +1634,33 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 166,
             "value": {
-              "min": 0.5,
+              "min": 0.2,
+              "max": 0.4,
+              "step": 0.01,
+              "abilityKey": "Taunt_Repel"
+            }
+          },
+          {
+            "minLevel": 60,
+            "maxLevel": -1,
+            "weight": 166,
+            "value": {
+              "min": 0.41,
+              "max": 0.6,
+              "step": 0.01,
+              "abilityKey": "Taunt_Repel"
+            }
+          },
+          {
+            "minLevel": 80,
+            "maxLevel": -1,
+            "weight": 166,
+            "value": {
+              "min": 0.61,
               "max": 1,
               "step": 0.01,
               "abilityKey": "Taunt_Repel"
@@ -1628,15 +1675,43 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 166,
+            "value": {
+              "specialModificationKey": "the_vault:frost_nova_vulnerability",
+              "abilityKey": "Nova_Slow",
+              "textColor": 14076214,
+              "highlightColor": 6082075,
+              "min": 1,
+              "max": 2,
+              "step": 1
+            }
+          },
+          {
+            "minLevel": 50,
+            "maxLevel": -1,
+            "weight": 166,
             "value": {
               "specialModificationKey": "the_vault:frost_nova_vulnerability",
               "abilityKey": "Nova_Slow",
               "textColor": 14076214,
               "highlightColor": 6082075,
               "min": 3,
+              "max": 4,
+              "step": 1
+            }
+          },
+          {
+            "minLevel": 80,
+            "maxLevel": -1,
+            "weight": 166,
+            "value": {
+              "specialModificationKey": "the_vault:frost_nova_vulnerability",
+              "abilityKey": "Nova_Slow",
+              "textColor": 14076214,
+              "highlightColor": 6082075,
+              "min": 5,
               "max": 6,
               "step": 1
             }
@@ -1650,9 +1725,9 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "min": -0.75,
               "max": -0.5,
@@ -1669,9 +1744,9 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "min": -0.75,
               "max": -0.25,
@@ -1688,11 +1763,22 @@
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
+            "minLevel": 0,
+            "maxLevel": 49,
+            "weight": 250,
             "value": {
               "min": -0.1,
+              "max": -0.25,
+              "step": 0.01,
+              "abilityKey": "Dash_Warp"
+            }
+          },
+          {
+            "minLevel": 50,
+            "maxLevel": -1,
+            "weight": 250,
+            "value": {
+              "min": -0.26,
               "max": -0.5,
               "step": 0.01,
               "abilityKey": "Dash_Warp"
@@ -1709,215 +1795,13 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "min": 1,
               "max": 1,
               "step": 1
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:added_ability_level",
-        "group": "ModAbility",
-        "identifier": "the_vault:u_all_skills",
-        "tags": [],
-        "tiers": [
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 1,
-              "abilityKey": "all_abilities"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 2,
-              "abilityKey": "all_abilities"
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:added_ability_level",
-        "group": "ModAbility",
-        "identifier": "the_vault:seal_offensive_skills",
-        "tags": [],
-        "tiers": [
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 1,
-              "abilityKey": "OFFENSIVE"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 2,
-              "abilityKey": "OFFENSIVE"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 3,
-              "abilityKey": "OFFENSIVE"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 4,
-              "abilityKey": "OFFENSIVE"
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:added_ability_level",
-        "group": "ModAbility",
-        "identifier": "the_vault:seal_utility_skills",
-        "tags": [],
-        "tiers": [
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 1,
-              "abilityKey": "UTILITY"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 2,
-              "abilityKey": "UTILITY"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 3,
-              "abilityKey": "UTILITY"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 4,
-              "abilityKey": "UTILITY"
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:added_ability_level",
-        "group": "ModAbility",
-        "identifier": "the_vault:seal_powerup_skills",
-        "tags": [],
-        "tiers": [
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 1,
-              "abilityKey": "POWERUP"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 2,
-              "abilityKey": "POWERUP"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 3,
-              "abilityKey": "POWERUP"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 4,
-              "abilityKey": "POWERUP"
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:added_ability_level",
-        "group": "ModAbility",
-        "identifier": "the_vault:seal_ultimate_skills",
-        "tags": [],
-        "tiers": [
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 1,
-              "abilityKey": "ULTIMATE"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 2,
-              "abilityKey": "ULTIMATE"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 3,
-              "abilityKey": "ULTIMATE"
-            }
-          },
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "levelChange": 4,
-              "abilityKey": "ULTIMATE"
             }
           }
         ]
@@ -1931,9 +1815,9 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
               "min": 1,
               "max": 3,
@@ -1943,36 +1827,48 @@
         ]
       },
       {
-        "attribute": "the_vault:added_ability_level",
-        "group": "ModAbility",
-        "identifier": "the_vault:mod_jav_scatter",
+        "attribute": "the_vault:lucky_hit_chance",
+        "group": "BaseBonusPool",
+        "identifier": "the_vault:jester_lucky_hit",
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 250,
             "value": {
-              "abilityKey": "Javelin_Scatter",
-              "levelChange": 1
+              "min": 0.05,
+              "max": 0.1,
+              "step": 0.01
             }
           },
           {
-            "minLevel": 100,
+            "minLevel": 50,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 250,
             "value": {
-              "abilityKey": "Javelin_Scatter",
-              "levelChange": 2
+              "min": 0.06,
+              "max": 0.15,
+              "step": 0.01
             }
-          },
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:effect",
+        "group": "uSaturation",
+        "identifier": "the_vault:u_saturation",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 500,
             "value": {
-              "abilityKey": "Javelin_Scatter",
-              "levelChange": 3
+              "effectKey": "minecraft:saturation",
+              "amplifier": 1
             }
           }
         ]
@@ -1987,9 +1883,26 @@
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 250,
+            "value": {
+              "chance": {
+                "min": 0.2,
+                "max": 0.7,
+                "step": 0.05
+              },
+              "percentAttackDamage": {
+                "min": 0.2,
+                "max": 0.6,
+                "step": 0.05
+              }
+            }
+          },
+          {
+            "minLevel": 65,
+            "maxLevel": -1,
+            "weight": 250,
             "value": {
               "chance": {
                 "min": 0.2,
@@ -2006,51 +1919,27 @@
         ]
       },
       {
-        "attribute": "the_vault:thorns_scaling_damage",
-        "group": "thornsScalingDamage",
-        "identifier": "the_vault:thorns_scaling_damage_grass_sword",
-        "tiers": [
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "min": 0.25,
-              "max": 0.5,
-              "step": 0.01
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:burning_hit_chance",
-        "group": "ModBurningHit",
-        "identifier": "the_vault:mod_burning_hit_lava_chicken",
+        "attribute": "the_vault:critical_hit_mitigation",
+        "group": "uCritHitImplicit",
+        "identifier": "the_vault:u_critical_hit_mitigation",
         "tags": [],
         "tiers": [
           {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
+            "minLevel": 0,
+            "maxLevel": 39,
+            "weight": 250,
             "value": {
-              "min": 0.14,
+              "min": 0.05,
               "max": 0.2,
               "step": 0.01
             }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:ap_scaling_damage",
-        "group": "apScalingDamage",
-        "identifier": "the_vault:ap_scaling_damage_scissors",
-        "tiers": [
+          },
           {
-            "minLevel": 100,
+            "minLevel": 40,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 250,
             "value": {
-              "min": 0.25,
+              "min": 0.21,
               "max": 0.5,
               "step": 0.01
             }
@@ -2058,59 +1947,236 @@
         ]
       },
       {
-        "attribute": "the_vault:hemorrhaging",
-        "group": "ModBleed",
-        "identifier": "the_vault:mod_hemorrhaging",
-        "tiers": [
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "flag": true
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:chaining_damage",
-        "group": "ModOnHitType",
-        "identifier": "the_vault:u_chaining_damage",
-        "tags": [],
-        "tiers": [
-          {
-            "minLevel": 100,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "min": 0.4,
-              "max": 0.8,
-              "step": 0.01
-            }
-          }
-        ]
-      },
-      {
-        "attribute": "the_vault:jester_lucky_hit_chance_percentile",
-        "group": "UniqueLuckyHit",
-        "identifier": "the_vault:jester_lucky_hit_percentile",
+        "attribute": "the_vault:cloud_mana",
+        "group": "ModCloudMana",
+        "identifier": "the_vault:u_cloud_mana",
         "tags": [
-          "focusLuckyHitChance"
+          "noImbuement"
         ],
         "tiers": [
           {
-            "minLevel": 100,
+            "minLevel": 0,
             "maxLevel": -1,
-            "weight": 1,
+            "weight": 20,
             "value": {
-              "min": 0.5,
-              "max": 1,
+              "min": 1,
+              "max": 4,
+              "step": 1
+            }
+          },
+          {
+            "minLevel": 101,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 5,
+              "max": 6,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:castle_bastion",
+        "group": "UniqueCastleBastion",
+        "identifier": "the_vault:u_castle_bastion",
+        "tags": [
+          "noLegendary",
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 100,
+            "value": {
+              "min": 0.06,
+              "max": 0.1,
               "step": 0.01
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:war_mark",
+        "group": "ModWarMark",
+        "identifier": "the_vault:u_war_mark",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 1,
+              "max": 3,
+              "step": 1
+            }
+          },
+          {
+            "minLevel": 101,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 4,
+              "max": 5,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:overflowing_heart",
+        "group": "ModOverflowingHeart",
+        "identifier": "the_vault:u_overflowing_heart",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 0.15,
+              "max": 0.25,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 101,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 0.26,
+              "max": 0.35,
+              "step": 0.01
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:pox",
+        "group": "ModPox",
+        "identifier": "the_vault:u_pox",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 4,
+              "max": 8,
+              "step": 1
+            }
+          },
+          {
+            "minLevel": 101,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 9,
+              "max": 12,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:pacifist",
+        "group": "ModPacifist",
+        "identifier": "the_vault:u_pacifist",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 0.15,
+              "max": 0.3,
+              "step": 0.01
+            }
+          },
+          {
+            "minLevel": 101,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 0.31,
+              "max": 0.4,
+              "step": 0.01
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:shackles",
+        "group": "ModShackles",
+        "identifier": "the_vault:u_shackles",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 1,
+              "max": 4,
+              "step": 1
+            }
+          },
+          {
+            "minLevel": 101,
+            "maxLevel": -1,
+            "weight": 20,
+            "value": {
+              "min": 5,
+              "max": 5,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:ability_cast_on_loot",
+        "group": "ModSeekersEye",
+        "identifier": "the_vault:u_seekers_eye_hunter",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 100,
+            "value": {
+              "abilityId": "Hunter_Base",
+              "tileEntityGroupId": "the_vault:chest",
+              "displayName": "Omega Chest",
+              "chance": {
+                "min": 0.2,
+                "max": 0.4,
+                "step": 0.05
+              },
+              "level": {
+                "min": 1,
+                "max": 1,
+                "step": 1
+              }
             }
           }
         ]
       }
-
     ]
   }
 }
