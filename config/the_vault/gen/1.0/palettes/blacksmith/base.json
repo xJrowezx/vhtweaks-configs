@@ -9,6 +9,14 @@
       }
     },
     {
+      "type": "weighted_target",
+      "target": "minecraft:purple_glazed_terracotta",
+      "output": {
+        "the_vault:ornate_strongbox{LootTable:\"the_vault:forged_strongbox\"}": 1,
+        "minecraft:air": 1
+      }
+    },
+    {
       "type": "reference",
       "id": "the_vault:generic/room_base"
     }
