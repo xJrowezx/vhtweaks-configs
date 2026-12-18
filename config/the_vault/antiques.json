@@ -226,7 +226,7 @@
     "the_vault:ship_in_a_bottle": {
       "info": {
         "name": "Ship in a Bottle",
-        "rewardDescription": "Lost Bounty",
+        "rewardDescription": "1 Cove Inscription",
         "subtext": "The spirit of adventure\nIn a bottle",
         "requiredCount": 3
       },
@@ -234,7 +234,9 @@
         "results": [
           {
             "item": {
-              "item": "the_vault:lost_bounty"
+              "item": "the_vault:inscription",
+              "amount": 1,
+              "nbt": "{pool:\"the_vault:cove\", data:{color:7012096,model:4}, display:{Name:'{\"text\":\"Cove Inscription\",\"color\":\"#6AFF00\"}' }}"
             },
             "weight": 1.0
           }
