@@ -9352,82 +9352,18 @@
     ],
     "Bounty_Hunter": [
       {
-        "text": "Become a master at Bounty Hunting.\n\n1: Reduce the "
-      },
-      {
-        "text": "bounty wait period",
-        "color": "#FCF5C5"
-      },
-      {
-        "text": " to"
-      },
-      {
-        "text": " 30 minutes",
-        "color": "#CBE6FE"
-      },
-      {
-        "text": ".\n2: Reduce the "
-      },
-      {
-        "text": "abandon penalty",
-        "color": "#FCF5C5"
-      },
-      {
-        "text": " to"
-      },
-      {
-        "text": " 30 minutes",
-        "color": "#CBE6FE"
-      },
-      {
-        "text": ".\n3: Have "
+        "text": "Gain an extra Active bounty per level.  All active bounties can be finished within the same vault.\n\n1 "
       },
       {
         "text": "2 active bounties",
         "color": "#FFEB07"
       },
       {
-        "text": " at any given time.\n4: Reduce the "
-      },
-      {
-        "text": "bounty wait period",
-        "color": "#FCF5C5"
-      },
-      {
-        "text": " to"
-      },
-      {
-        "text": " 15 minutes",
-        "color": "#CBE6FE"
-      },
-      {
-        "text": ".\n5: Reduce the "
-      },
-      {
-        "text": "abandon penalty",
-        "color": "#FCF5C5"
-      },
-      {
-        "text": " to"
-      },
-      {
-        "text": " 15 minutes",
-        "color": "#CBE6FE"
-      },
-      {
-        "text": ".\n6: Have "
+        "text": "\n2 "
       },
       {
         "text": "3 active bounties",
         "color": "#FFEB07"
-      },
-      {
-        "text": " at any given time.\n\n"
-      },
-      {
-        "text": "Note: each level includes the perks of the previous levels.",
-        "italic": true,
-        "color": "#FFF4CF"
       }
     ],
     "Unbreakable": [
