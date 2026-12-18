@@ -41,18 +41,6 @@
                 {
                     "value": {
                         "item": {
-                            "ITEM": "the_vault:bounty_pearl",
-                            "AMOUNT": 32,
-                            "NBT": "{}"
-                        },
-                        "minPrice": 1000,
-                        "maxPrice": 1800
-                    },
-                    "weight": 250
-                },
-                {
-                    "value": {
-                        "item": {
                             "ITEM": "the_vault:bitter_lemon",
                             "AMOUNT": 1,
                             "NBT": "{}"
