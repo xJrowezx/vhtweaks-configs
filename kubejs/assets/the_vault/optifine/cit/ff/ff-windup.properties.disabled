@@ -1,5 +1,5 @@
 type=item
 items=the_vault:faceted_focus
-texture=assets/the_vault/textures/item/ff/windup.png
+texture=the_vault:item/ff/windup.png
 nbt.modTag=Wind Up Reduction
 

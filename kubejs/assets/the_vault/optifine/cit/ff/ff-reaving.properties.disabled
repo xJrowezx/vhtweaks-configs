@@ -1,5 +1,5 @@
 type=item
 items=the_vault:faceted_focus
-texture=assets/the_vault/textures/item/ff/reaving.png
+texture=the_vault:item/ff/reaving.png
 nbt.modTag=Reaving Damage
 

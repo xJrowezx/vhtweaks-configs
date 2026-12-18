@@ -2983,10 +2983,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:u_coldsnap",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerStonefall"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerStonefall","focusAbilityLevelStonefall"],
         "tiers": [
           {
             "minLevel": 0,
@@ -3030,7 +3027,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_fear",
-        "tags": [],
+        "tags": ["focusAbilityLevelTaunt"],
         "tiers": [
           {
             "minLevel": 25,
@@ -3083,7 +3080,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:u_entropic_bind",
-        "tags": [],
+        "tags": ["focusAbilityLevelEmpower"],
         "tiers": [
           {
             "minLevel": 25,
@@ -3196,7 +3193,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_jav_scatter",
-        "tags": [],
+        "tags": ["focusAbilityLevelJavelin"],
         "tiers": [
           {
             "minLevel": 0,
@@ -3644,10 +3641,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:mod_added_ability_level_fireball",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerFireball"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerFireball","focusAbilityLevelFireball"],
         "tiers": [
           {
             "minLevel": 0,
@@ -3691,10 +3685,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:mod_added_ability_level_heal",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerHeal"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerHeal","focusAbilityLevelHeal"],
         "tiers": [
           {
             "minLevel": 0,
@@ -3729,10 +3720,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:mod_added_ability_level_groupheal",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerGroupHeal"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerGroupHeal","focusAbilityLevelHeal"],
         "tiers": [
           {
             "minLevel": 0,
@@ -3803,10 +3791,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_dashwarp",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerDashWarp"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerDashWarp","focusAbilityLevelDash"],
         "tiers": [
           {
             "minLevel": 0,
@@ -3941,10 +3926,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:unique_storm_arrow_level",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerStormArrow"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerStormArrow","focusAbilityLevelStorm_Arrow"],
         "tiers": [
           {
             "minLevel": 25,
@@ -3970,10 +3952,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModLvlDefensive",
         "identifier": "the_vault:unique_added_ability_level_frostnova",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerNova","focusAbilityLevelNova"],
         "tiers": [
           {
             "minLevel": 0,
@@ -4062,10 +4041,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:unique_rampage_level",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerRampage"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerRampage","focusAbilityLevelRampage"],
         "tiers": [
           {
             "minLevel": 25,
@@ -4091,10 +4067,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:unique_rampage_bloodlust_level",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerRampage"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerRampage","focusAbilityLevelRampage"],
         "tiers": [
           {
             "minLevel": 25,
@@ -4120,10 +4093,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:unique_rampage_berserker_level",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerRampage"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerRampage","focusAbilityLevelRampage"],
         "tiers": [
           {
             "minLevel": 25,
@@ -4149,10 +4119,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:unique_rampage_instinct_level",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerRampage"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerRampage","focusAbilityLevelRampage"],
         "tiers": [
           {
             "minLevel": 25,
@@ -4178,10 +4145,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:unique_ice_bolt_level",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerIceBolt"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerIceBolt","focusAbilityLevelIce_Bolt"],
         "tiers": [
           {
             "minLevel": 25,
@@ -4234,10 +4198,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAPLvl",
         "identifier": "the_vault:unique_dash_level",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerDash"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerDash","focusAbilityLevelDash"],
         "tiers": [
           {
             "minLevel": 25,
@@ -5260,7 +5221,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModEmpowerLevel",
         "identifier": "the_vault:mod_empower_level",
-        "tags": [],
+        "tags": ["focusAbilityLevelEmpower"],
         "tiers": [
           {
             "minLevel": 0,
@@ -5286,7 +5247,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModNovaLevel",
         "identifier": "the_vault:mod_nova_level",
-        "tags": [],
+        "tags": ["focusAbilityLevelNova"],
         "tiers": [
           {
             "minLevel": 0,
@@ -5376,7 +5337,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_everfrost_blast",
-        "tags": [],
+        "tags": ["focusAbilityLevelIce_Bolt"],
         "tiers": [
           {
             "minLevel": 0,
@@ -5411,7 +5372,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_everflame_fireball",
-        "tags": [],
+        "tags": ["focusAbilityLevelFireball"],
         "tiers": [
           {
             "minLevel": 0,
@@ -7434,7 +7395,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModJavelinLevel",
         "identifier": "the_vault:mod_javelin_base_level",
-        "tags": [],
+        "tags": ["focusAbilityLevelJavelin"],
         "tiers": [
           {
             "minLevel": 0,
@@ -7460,7 +7421,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModImplodeLevel",
         "identifier": "the_vault:mod_implode_level",
-        "tags": [],
+        "tags": ["focusAbilityLevelImplode"],
         "tiers": [
           {
             "minLevel": 0,

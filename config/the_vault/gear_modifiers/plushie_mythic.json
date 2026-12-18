@@ -346,9 +346,7 @@
         "attribute": "the_vault:movement_speed",
         "group": "BaseBonusPool",
         "identifier": "the_vault:base_movement",
-        "tags": [
-          "noLegendary"
-        ],
+        "tags": ["noLegendary", "focusMovementSpeed"],
         "tiers": [
           {
             "minLevel": 100,

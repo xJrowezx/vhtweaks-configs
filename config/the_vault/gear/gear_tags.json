@@ -497,6 +497,286 @@
       "color": 16570215,
       "weight": 10,
       "affixType": ["PREFIX"]
+    },
+    "DurabilityReduction": {
+      "tags": ["focusDurabilityReduction"],
+      "display": "Durability Damage Reduction",
+      "color": 6869901,
+      "weight": 0,
+      "affixType": ["PREFIX"]
+    },
+    "Channeling Chance": {
+      "tags": ["focusChannelingChance"],
+      "display": "Channeling Chance",
+      "color": 12925893,
+      "weight": 5,
+      "affixType": ["PREFIX"]
+    },
+    "Wind Up Reduction": {
+      "tags": ["focusWindUp"],
+      "display": "Wind Up Reduction",
+      "color": 12925717,
+      "weight": 5,
+      "affixType": ["PREFIX"]
+    },
+    "Returning Damage": {
+      "tags": ["focusReturnDamage"],
+      "display": "Returning Damage",
+      "color": 8702044,
+      "weight": 5,
+      "affixType": ["PREFIX"]
+    },
+    "Piercing": {
+      "tags": ["focusPiercing"],
+      "display": "Piercing",
+      "color": 8715516,
+      "weight": 5,
+      "affixType": ["PREFIX"]
+    },
+    "Reaving Damage": {
+      "tags": ["focusReavingDamage"],
+      "display": "Bonus Reaving Damage",
+      "color": 12417954,
+      "weight": 5,
+      "affixType": ["PREFIX"]
+    },
+    "Echoing Chance": {
+      "tags": ["focusEchoingChance"],
+      "display": "Echoing Chance",
+      "color": 6886199,
+      "weight": 5,
+      "affixType": ["PREFIX"]
+    },
+    "Echoing Damage": {
+      "tags": ["focusEchoingDamage"],
+      "display": "Echoing Damage",
+      "color": 6886199,
+      "weight": 5,
+      "affixType": ["SUFFIX"]
+    },
+    "Mana Cost Reduction": {
+      "tags": ["focusManaCostReduction"],
+      "display": "Mana Cost Reduction",
+      "color": 20220,
+      "weight": 5,
+      "affixType": ["SUFFIX"]
+    },
+    "Ricochet": {
+      "tags": ["focusRicochet"],
+      "display": "Ricochet",
+      "color": 8715516,
+      "weight": 5,
+      "affixType": ["PREFIX"]
+    },
+    "Speed": {
+      "tags": ["focusMovementSpeed"],
+      "display": "Movement Speed",
+      "color": 8706047,
+      "weight": 5,
+      "affixType": ["PREFIX"]
+    },
+    "EffectDuration": {
+      "tags": ["focusDuration"],
+      "display": "Effect Duration",
+      "color": 11389439,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "AttackRange": {
+      "tags": ["focusAttackRange"],
+      "display": "Attack Range",
+      "color": 8706047,
+      "weight": 10,
+      "affixType": ["SUFFIX"]
+    },
+    "AbilityLevelHeal": {
+      "tags": ["focusAbilityLevelHeal"],
+      "display": "Heal, Group Heal and Cleanse Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelDash": {
+      "tags": ["focusAbilityLevelDash"],
+      "display": "Dash, Bullet and Warp Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelNova": {
+      "tags": ["focusAbilityLevelNova"],
+      "display": "Nova, Frost Nova and Poison Nova Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelGhost_Walk": {
+      "tags": ["focusAbilityLevelGhost_Walk"],
+      "display": "Ghost Walk and Spirit Walk Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelMega_Jump": {
+      "tags": ["focusAbilityLevelMega_Jump"],
+      "display": "Mega Jump, Springboard and Hangtime Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelRampage": {
+      "tags": ["focusAbilityLevelRampage"],
+      "display": "Rampage, Bloodlust, Berserker and Instinct Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelSmite": {
+      "tags": ["focusAbilityLevelSmite"],
+      "display": "Smite, Archon and Blast Wave Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelEmpower": {
+      "tags": ["focusAbilityLevelEmpower"],
+      "display": "Empower, Ice Armor and Entropic Bind Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelVein_Miner": {
+      "tags": ["focusAbilityLevelVein_Miner"],
+      "display": "Vein Miner, Finesse Miner and Void Miner Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelHunter": {
+      "tags": ["focusAbilityLevelHunter"],
+      "display": "Hunter and Hunter: Javelin Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelMana_Shield": {
+      "tags": ["focusAbilityLevelMana_Shield"],
+      "display": "Mana Shield and Mana Barrier Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelRetribution": {
+      "tags": ["focusAbilityLevelRetribution"],
+      "display": "Shield Bash, Bulwark and Battering Ram Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelImplode": {
+      "tags": ["focusAbilityLevelImplode"],
+      "display": "Implode and Life Tap Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelTaunt": {
+      "tags": ["focusAbilityLevelTaunt"],
+      "display": "Taunt, Fear and Decoy Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelStonefall": {
+      "tags": ["focusAbilityLevelStonefall"],
+      "display": "Stonefall, Hero\u0027s Landing and Coldsnap Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelTotem": {
+      "tags": ["focusAbilityLevelTotem"],
+      "display": "Rejuvenation Totem, Wrath Totem, Spirit Totem and Hatred Totem Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelJavelin": {
+      "tags": ["focusAbilityLevelJavelin"],
+      "display": "Javelin, Piercing Javelin and Scatter Javelin Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelShell": {
+      "tags": ["focusAbilityLevelShell"],
+      "display": "Shell, Porcupine and Quill Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelFireball": {
+      "tags": ["focusAbilityLevelFireball"],
+      "display": "Fireball, Fire Volley and Fireshot Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelStorm_Arrow": {
+      "tags": ["focusAbilityLevelStorm_Arrow"],
+      "display": "Storm Arrow and Meteor Arrow Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelBattle_Cry": {
+      "tags": ["focusAbilityLevelBattle_Cry"],
+      "display": "Battle Cry, Spectral Cry and Lucky Cry Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelIce_Bolt": {
+      "tags": ["focusAbilityLevelIce_Bolt"],
+      "display": "Ice Bolt, Glacial Blast and Shard Blizzard Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelArcane": {
+      "tags": ["focusAbilityLevelArcane"],
+      "display": "Arcane, Rail and Prism Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelEarthquake": {
+      "tags": ["focusAbilityLevelEarthquake"],
+      "display": "Earthquake, Singularity and Tremor Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelChain_Lightning": {
+      "tags": ["focusAbilityLevelChain_Lightning"],
+      "display": "Lightning Strike, Ball Lightning and Charged Bolts Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelNecromancy": {
+      "tags": ["focusAbilityLevelNecromancy"],
+      "display": "Necromancy, Necromancy: Archer and Necromancy: Golem Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
+    },
+    "AbilityLevelGrenade": {
+      "tags": ["focusAbilityLevelGrenade"],
+      "display": "Chaos Cube, Sticky Cube and Toxic Vial Levels",
+      "color": 14076214,
+      "weight": 10,
+      "affixType": ["PREFIX","SUFFIX"]
     }
   }
 }

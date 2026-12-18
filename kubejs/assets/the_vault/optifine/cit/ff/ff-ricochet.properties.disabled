@@ -1,5 +1,5 @@
 type=item
 items=the_vault:faceted_focus
-texture=assets/the_vault/textures/item/ff/ricochet.png
+texture=the_vault:item/ff/ricochet.png
 nbt.modTag=Ricochet
 

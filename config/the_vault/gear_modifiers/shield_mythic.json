@@ -275,10 +275,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_shell",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerShell"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerShell","focusAbilityLevelShell"],
         "tiers": [
           {
             "minLevel": 100,
@@ -322,10 +319,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_shield_bash",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerShieldBash"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerShieldBash","focusAbilityLevelRetribution"],
         "tiers": [
           {
             "minLevel": 100,

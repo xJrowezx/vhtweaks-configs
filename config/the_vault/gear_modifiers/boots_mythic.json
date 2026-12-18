@@ -503,10 +503,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_dash",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerDash"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerDash","focusAbilityLevelDash"],
         "tiers": [
           {
             "minLevel": 100,
@@ -550,10 +547,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_ghostwalk",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerGhostWalk"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerGhostWalk","focusAbilityLevelGhost_Walk"],
         "tiers": [
           {
             "minLevel": 100,
@@ -597,10 +591,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_megajump",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerMegaJump"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerMegaJump","focusAbilityLevelMega_Jump"],
         "tiers": [
           {
             "minLevel": 100,
@@ -644,10 +635,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_empower",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerEmpower"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerEmpower","focusAbilityLevelEmpower"],
         "tiers": [
           {
             "minLevel": 100,
@@ -691,10 +679,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_stonefall",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerStonefall"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerStonefall","focusAbilityLevelStonefall"],
         "tiers": [
           {
             "minLevel": 100,

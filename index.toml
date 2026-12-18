@@ -1666,7 +1666,7 @@ hash = "e590de89e82c1a93a59fefac5c8bcc49c67fbe8db311eedc0ef3af95a9da5e29"
 
 [[files]]
 file = "config/the_vault/gear/gear_tags.json"
-hash = "7a14cf138cabe7451daecddeec55fe0d9c3014a23320592ca1699476daadf8ec"
+hash = "6968728b8935c37bf143835674163b821c1bc1328a5b732e32c7d194628e1033"
 
 [[files]]
 file = "config/the_vault/gear/modifier_tooltips.json"
@@ -1690,19 +1690,19 @@ hash = "a288c9736bb3cd0b6be58b64701f760dc2cde39928f53c939e5a81a62d53c617"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/battlestaff.json"
-hash = "8853f036bffdd38ef1ea837927086def36d2cfcb595a8621bf3b1c042f371832"
+hash = "795d703826053cfc23204549800e72251114b0685be55ca62c88204dc517fee0"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/battlestaff_mythic.json"
-hash = "a2f123e88dbd1ad244c716389e9d6658fe0764f28dbd4c6d321033b8dc5b2cdc"
+hash = "9338273f106b0ca9b6136246a58bbe163d0065239fc657d23f7b057717e07bd2"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/boots.json"
-hash = "aea28ce508e2e24bb2e473a27f119e8a72d528d0c4d4c0bed3798c045c0cd289"
+hash = "66eb1d39b8688f0abe9526d42a98421bf4d7394bb250765ea11f33b43566390e"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/boots_mythic.json"
-hash = "2bd186109ffa5326be5861c2112148f0d91dc3db90d4c4d54967f5d41dbcf00b"
+hash = "b7f2d8ccb3942f48655d12bd31ec548a4cde1714a7b8ea55303acbafb17fd506"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/bottle.json"
@@ -1710,11 +1710,11 @@ hash = "445a6c9fe66900da360ee863ea0b751ee0c908fb029cc3b169f976ffb9c3398a"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/chestplate.json"
-hash = "91ea84f0e56ba670fbadd0e61423028fba86d92dc2d3ed8d71c45cca879f7eab"
+hash = "18260c6b9092f03dfecbe1d9027faa9fe4ad5ecc9a0c35ff9b5932896ddc29a3"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/chestplate_mythic.json"
-hash = "58bfa93fa1e03d26715bb6eb402dff07312c45f37dde3e01f079877483e2e805"
+hash = "0cc3cfe959fd9ca7b2988ea7537f91e23aab8ce244ba04ac65ec923a1a15db71"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/drink.json"
@@ -1722,11 +1722,11 @@ hash = "2eceb307c3dbcb2e845a6c6c12affe572f173ca178b50060f64a782ccc9900ac"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/focus.json"
-hash = "1da50f5164221f46e492b50001aea37b316ed6459f5bee41222fc4d4ec0ff14e"
+hash = "f4a06a488081b96d996ddd3c01590b9a58ba68ed4bd9d9b9188a5493e71fcc38"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/focus_mythic.json"
-hash = "bda4ffbdf41b63200501d8749c73aa715715ac1e891cac1e7857d2c0456e5632"
+hash = "86a33869a76b49c128a2521564c082ab1ca25e08781698b89bb46dedc35a7bc4"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/helmet.json"
@@ -1778,19 +1778,19 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/leggings.json"
-hash = "89b55c79fa8128dd61882ac1f77f985ae784c8bbf941cc6aad7debe0b1cfd42e"
+hash = "2ad4a98c0867ddd963c4edde1db922556694b22720fcc51aa9e87721b6f2b510"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/leggings_mythic.json"
-hash = "4d82dc5627ec9d7e0f3ee67087a061f6de17976e2e3f8bb8b32affb8bee7ce16"
+hash = "21035c438867a39c647d0dde1c4040914d289a974e91d69be77a614f27a98b9e"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/loot_sack.json"
-hash = "5cc8005b93f2cce631bc90b9357e39144ccf1b48bb6826e3a4f0698b0803327d"
+hash = "ff64bf196ed95213b08fc5a5949ee6d2410806034299d362bb55cb9b2a450beb"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/loot_sack_mythic.json"
-hash = "15810dde028fbb78c4e6e4b0b88f2f2f581b77116440e133333605024e96b2eb"
+hash = "573c089daf3f03bebd3a52e7610be6b0bca75890ddeb7493e19ddb4b64270a61"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/magnet.json"
@@ -1802,11 +1802,11 @@ hash = "39d8446ff0de8582883d161114befa75501c2a85e793164cf6949d0843ed472c"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/plushie.json"
-hash = "84f99eae96773be16cd6ada42e13a6152d849e138aa3397ee995573443ea6397"
+hash = "72a53e3d1a33a58d3a4126a1c6dca7e0de28090ffe5b80e96b3f026f8e739632"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/plushie_mythic.json"
-hash = "cb4f69835cb211d0123f42b2525af26e794c36e48f985bb397344a50e6c23aaa"
+hash = "c101cf98b75978daa914bbad2a356a52f245e77ce04d6b6c4edc51282313d141"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/rang.json"
@@ -1818,11 +1818,11 @@ hash = "2f10ee9cf8fc3699ca5b6b6d3490eb764e8aabbbc2ec2bc67d7a9c4ca69b5fd0"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/shield.json"
-hash = "2b84274dd60bcba67646bdf5f16fb3a354c4be76353b688e90d07ee9964a60a9"
+hash = "f2268fa6fc944f77c79a9761cf80d6bd2b6400a27195b701b7b4a3be11feacdd"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/shield_mythic.json"
-hash = "904be9ffff77c0778eeb08ea31fea6c4b3b4a432413d1364750dcf79b7689314"
+hash = "a06866ca72b29f0149485df07265e6364b572b6ee269a1228f035746709a2514"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/sword.json"
@@ -1842,7 +1842,7 @@ hash = "d557ac4a77197df57c298f56e0e3ec38be86cc2dc9e70f3c5c99652536ae2177"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/unique.json"
-hash = "9cbd05a2da04538cfdbef8adc395fb266617488397615f523249f3b8e8403fe2"
+hash = "d0aacc01be71baa75babe7c2aa1908db16e27ccad9efdfecc43240e88742752e"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/unique_mythic.json"
@@ -1854,7 +1854,7 @@ hash = "e0646921a78b740d21147c1c9569a419c52107545c5d838a1b3ff1d425a99c56"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/vault_necklace.json"
-hash = "d8fd891d9c7c86a0bedc26d5ae9ae0f897e16d08b13f7d31c40767a138fb131d"
+hash = "1151eedb680945a76c2f4f5a99e2c01eca967e33084b6b8a7b2f5461ddeabd47"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/vault_necklace_mythic.json"
@@ -1870,11 +1870,11 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/wand.json"
-hash = "ba4f3baa49e64006df4efef740ad0fd60f5a391558149719276d408ebc99b7fb"
+hash = "bd5040a956aba99d7295a9be11f62f38ae114d7d309806f2311d65bf74b557b9"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/wand_mythic.json"
-hash = "87b259449c9ff304f0b85dfe08cf82039006e488cae58d1dd582363ceeed46d0"
+hash = "e8532d450be212ab9382d35d70e255d1053cb8d869c4a5fd669acc03651a75aa"
 
 [[files]]
 file = "config/the_vault/gear_workbench/axe.json"
@@ -16401,6 +16401,58 @@ file = "kubejs/assets/the_vault/models/item/choice_flask/colossus.json"
 hash = "0593a5e31671732e9ac3eec0a84be53b75147234790c340448a7287436126bed"
 
 [[files]]
+file = "kubejs/assets/the_vault/models/item/faceted_focus.json"
+hash = "eada868464debdb98d5b655b3048c0912df51dee439674af2d73b9a04d9c3bdc"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/channeling.json"
+hash = "511578745a90b7197a586c9c80742ea92c5d073abb2a6081b1b5bfd6bab32bb7"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/dura_reduce.json"
+hash = "64517a095366828c9f15aca0b6fc889165e41356fb1b2ff6086ba3bb0640ef1e"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/echo_chance.json"
+hash = "7be08fcda034ea483a507c6320cbda5c55b5aae3b02d3ba8e47935ab3a916574"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/echo_damage.json"
+hash = "1211284947df682cec05915f94aba25cf46d28d2a7a4dea14db3d577dd9ca158"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/mana_reduce.json"
+hash = "61e583f75f223b0296e81cd28550f0a9ed61ef96b1498df3419046667202b2cd"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/piercing.json"
+hash = "0f6f4452f470cc018ab34b07789284dc33f377d9aa802ead1de7953c96a5791a"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/plain.json"
+hash = "5aae7436c65a179ce13fc9b09058801ff5d306aa110955b2eb955f6db1da80d6"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/reaving.json"
+hash = "6f1314b6cfe0d8fd379a25574520bafbb1c11d7421cb00cc587c4f38fe4f4a48"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/return_damage.json"
+hash = "a73ac45e00af6c4f1a0267636fcb54ffe647bce901a4b3c44df86d2fe1433420"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/ricochet.json"
+hash = "b866c1e8e0d7cbf7d5af2ce010808f5b10de2043519fdeaf7db5d333b64e14b1"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/speed.json"
+hash = "0d27b10104b715d62003d264282763913ba1f579d2cb60cc21fe8b5770209c7f"
+
+[[files]]
+file = "kubejs/assets/the_vault/models/item/ff/windup.json"
+hash = "612c3c8f6ca05351a9657b4cff64756037354926db22d01b65f23e0a7a920138"
+
+[[files]]
 file = "kubejs/assets/the_vault/models/item/inscription/96.json"
 hash = "edd1504c4475eb474236b16dbf89b5141e20bcd762f61fc57b7f66c9d5df29bd"
 
@@ -16469,48 +16521,48 @@ file = "kubejs/assets/the_vault/models/item/skills/wall_of_fangs.json"
 hash = "88ebc1666f4996d2976bc11688bd70840f920ff259fb4f30ada2a0be5c30bdac"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-channeling.properties"
-hash = "e143f8abb6fb126a5c737d38884520a51e588273d631cf3f47dabfbc8e0ae029"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-channeling.properties.disabled"
+hash = "40cb857484bc4b5749d6109ac017a73a630a0638b0526703cf26ee7f2885192d"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-duraReduce.properties"
-hash = "2fec2e8e1c0651182d517f6c6538d47daed1e11482e1eb39fadbb40bead76eba"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-duraReduce.properties.disabled"
+hash = "8b4a6b52b366a2b18f38954ab5915e6c534720b8193ca7f362fcb211fd266bb0"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-echoChance.properties"
-hash = "c57158adaa87f0170bacc14b4e95a2f58a9636d9a401d29230c58e6d64752103"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-echoChance.properties.disabled"
+hash = "d8c66a2b0760b1a72b9206e1e95dfcdd9f528ef168d64b5706d223b24d9b57e1"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-echoDamage.properties"
-hash = "0c9e04b9ed64d5f57167a39b2bb34aef293efd792d406f3a1b4dfd281286f655"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-echoDamage.properties.disabled"
+hash = "43328a91bf5e2c5554740c1455a6b839cfe8d66f3c0650f561be97d80f257515"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-manaCostReduce.properties"
-hash = "097d0850b01e3f547d9864fdd69f12dcfc4c199d0dc96ce07d46781755edda5d"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-manaCostReduce.properties.disabled"
+hash = "aebc9390af39207cac1e2d3a5d7936d5936e5785c557a77f88c6c4c86791f9a3"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-piercing.properties"
-hash = "4906403d65801cb7253b70da5a7e6ccd988bc3aa22e88d5fc680954e084448a5"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-piercing.properties.disabled"
+hash = "c78b1cd1f5506c66444f430951b2d07f8e0bfa8824863dda055aa572009c75bb"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-reaving.properties"
-hash = "d1071823c5239f198be4d17d35f1d9cfffffe1b74b5001759b14a0c74a1ce7cf"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-reaving.properties.disabled"
+hash = "a00a90bb17b64223710ab168479d8f828f8a54ff86fc8ffa6dcaa5fc71b8a46b"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-returnDamage.properties"
-hash = "1243677e6e4b212acd09e1f723b2df83e5c29bb77333bf0483bdfc6b5220290a"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-returnDamage.properties.disabled"
+hash = "0dbd808bb2a0c51048e5cd61dc61eadb16cbaae7234d3e815fbdae6ead9d39e9"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-ricochet.properties"
-hash = "f0da86af6d6f25c2e99e7d4fb050943d10a29088dd72ea829d1913e7fb434704"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-ricochet.properties.disabled"
+hash = "614a419b87d24ba078ed655f69af34ebde15730220bacad3fb488ff31a9ac61e"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-speed.properties"
-hash = "e29c00975c57331bf609998cc88678d71fb82ce1adaef2cec52e862be700bb61"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-speed.properties.disabled"
+hash = "686676c12d5fe5bcab92274f2332d638b8a6823b22a4edb305817f45ffc8f266"
 
 [[files]]
-file = "kubejs/assets/the_vault/optifine/cit/ff/ff-windup.properties"
-hash = "8661dbdba682f83e4d5caea892457f9666128e50e89f4f8e2e30f284a5a522a2"
+file = "kubejs/assets/the_vault/optifine/cit/ff/ff-windup.properties.disabled"
+hash = "8efae14aa1460b5841889853f5a08938d0f3d15810700708ec4b0be9527e6123"
 
 [[files]]
 file = "kubejs/assets/the_vault/optifine/cit/flask/cf-colossus.properties"
@@ -17113,6 +17165,10 @@ file = "kubejs/assets/the_vault/textures/item/ff/duraReduce.png"
 hash = "71a8a3fe780f767412d10741f6f433f04ebe2989347e9438d69166698ed58594"
 
 [[files]]
+file = "kubejs/assets/the_vault/textures/item/ff/dura_reduce.png"
+hash = "71a8a3fe780f767412d10741f6f433f04ebe2989347e9438d69166698ed58594"
+
+[[files]]
 file = "kubejs/assets/the_vault/textures/item/ff/echo_chance.png"
 hash = "8bca763cd24c8dce30eaac53624c37d9a20adfc3347b67e9af1729475dfd8f8c"
 
@@ -17134,6 +17190,10 @@ hash = "f917ebd88c6d8fc057f1b7fe2a632d556b057a1119bb91567967f3fc50b5ad1a"
 
 [[files]]
 file = "kubejs/assets/the_vault/textures/item/ff/returnDamage.png"
+hash = "f0912a43991066334c4504bae0f7167559aea68e397060b7ed81c8a52853f93a"
+
+[[files]]
+file = "kubejs/assets/the_vault/textures/item/ff/return_damage.png"
 hash = "f0912a43991066334c4504bae0f7167559aea68e397060b7ed81c8a52853f93a"
 
 [[files]]

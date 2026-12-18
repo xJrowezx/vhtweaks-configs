@@ -1,5 +1,5 @@
 type=item
 items=the_vault:faceted_focus
-texture=assets/the_vault/textures/item/ff/echo_chance.png
+texture=the_vault:item/ff/echo_chance.png
 nbt.modTag=Echoing Chance
 

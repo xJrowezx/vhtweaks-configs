@@ -320,10 +320,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_smite",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerSmite"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerSmite","focusAbilityLevelSmite"],
         "tiers": [
           {
             "minLevel": 25,
@@ -367,10 +364,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_icebolt",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerNova","focusAbilityLevelIce_Bolt"],
         "tiers": [
           {
             "minLevel": 25,
@@ -414,10 +408,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_nova",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerNova","focusAbilityLevelNova"],
         "tiers": [
           {
             "minLevel": 25,
@@ -461,10 +452,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_fireball",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerFireball"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerFireball","focusAbilityLevelFireball"],
         "tiers": [
           {
             "minLevel": 25,
@@ -508,10 +496,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_battlecry",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerBattleCry"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerBattleCry","focusAbilityLevelBattle_Cry"],
         "tiers": [
           {
             "minLevel": 25,
@@ -555,10 +540,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_storm_arrow",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerStormArrow"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerStormArrow","focusAbilityLevelStorm_Arrow"],
         "tiers": [
           {
             "minLevel": 25,
@@ -602,10 +584,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_arcane",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerArcane"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerArcane","focusAbilityLevelArcane"],
         "tiers": [
           {
             "minLevel": 25,
@@ -649,10 +628,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_lightning_strike",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerLightningStrike"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerLightningStrike","focusAbilityLevelChain_Lightning"],
         "tiers": [
           {
             "minLevel": 25,
@@ -696,10 +672,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_grenade_chaos",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityGrenadeChaos"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityGrenadeChaos","focusAbilityLevelGrenade"],
         "tiers": [
           {
             "minLevel": 25,
@@ -743,10 +716,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_totem",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTotem"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerTotem","focusAbilityLevelTotem"],
         "tiers": [
           {
             "minLevel": 25,

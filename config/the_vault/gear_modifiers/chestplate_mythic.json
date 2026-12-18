@@ -505,10 +505,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_icebolt",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerNova","focusAbilityLevelIce_Bolt"],
         "tiers": [
           {
             "minLevel": 100,
@@ -552,10 +549,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_nova",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerNova","focusAbilityLevelNova"],
         "tiers": [
           {
             "minLevel": 100,
@@ -599,10 +593,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_veinminer",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerVeinMiner"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerVeinMiner","focusAbilityLevelVein_Miner"],
         "tiers": [
           {
             "minLevel": 100,
@@ -646,10 +637,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_heal",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerHeal"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerHeal","focusAbilityLevelHeal"],
         "tiers": [
           {
             "minLevel": 100,
@@ -693,10 +681,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_rampage",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerRampage"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerRampage","focusAbilityLevelRampage"],
         "tiers": [
           {
             "minLevel": 100,
@@ -740,10 +725,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_smite",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerSmite"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerSmite","focusAbilityLevelSmite"],
         "tiers": [
           {
             "minLevel": 100,
@@ -787,10 +769,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_hunter",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerHunter"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerHunter","focusAbilityLevelHunter"],
         "tiers": [
           {
             "minLevel": 100,
@@ -834,10 +813,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_manashield",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerManaShield"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerManaShield","focusAbilityLevelMana_Shield"],
         "tiers": [
           {
             "minLevel": 100,
@@ -881,10 +857,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_taunt",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTaunt"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerTaunt","focusAbilityLevelTaunt"],
         "tiers": [
           {
             "minLevel": 100,
@@ -928,10 +901,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_totem",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTotem"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerTotem","focusAbilityLevelTotem"],
         "tiers": [
           {
             "minLevel": 100,
@@ -975,10 +945,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_javelin",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerJavelin"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerJavelin","focusAbilityLevelJavelin"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1022,10 +989,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_shell",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerShell"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerShell","focusAbilityLevelShell"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1069,10 +1033,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_fireball",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerFireball"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerFireball","focusAbilityLevelFireball"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1116,10 +1077,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_battlecry",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerBattleCry"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerBattleCry","focusAbilityLevelBattle_Cry"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1163,10 +1121,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_earthquake",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityEarthquake"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityEarthquake","focusAbilityLevelEarthquake"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1210,10 +1165,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_grenade_chaos",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityGrenadeChaos"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityGrenadeChaos","focusAbilityLevelGrenade"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1257,10 +1209,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_arcane",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerArcane"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerArcane","focusAbilityLevelArcane"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1304,10 +1253,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_lightning_strike",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerLightningStrike"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerLightningStrike","focusAbilityLevelChain_Lightning"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1351,10 +1297,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_implode",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerImplode"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerImplode","focusAbilityLevelImplode"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1398,10 +1341,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_storm_arrow",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerStormArrow"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerStormArrow","focusAbilityLevelStorm_Arrow"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1492,10 +1432,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_shield_bash",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerShieldBash"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerShieldBash","focusAbilityLevelRetribution"],
         "tiers": [
           {
             "minLevel": 100,
@@ -1586,10 +1523,7 @@
         "attribute": "the_vault:added_ability_level",
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_necromancy",
-        "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNecromancy"
-        ],
+        "tags": ["focusAbilityPower","focusAbilityPowerNecromancy","focusAbilityLevelNecromancy"],
         "tiers": [
           {
             "minLevel": 100,
