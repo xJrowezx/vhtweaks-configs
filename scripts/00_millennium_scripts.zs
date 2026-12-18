@@ -38,6 +38,7 @@ craftingTable.remove(<item:the_vault:gem_xenium>);
 craftingTable.remove(<item:the_vault:gem_upaline>);
 craftingTable.remove(<item:the_vault:gem_bomignite>);
 craftingTable.remove(<item:the_vault:mod_box>);
+craftingTable.remove(<item:the_vault:ghast_in_a_bottle>);
 
 //Wolds
 JEI.hideIngredient(<item:woldsvaults:enigma_egg>);
