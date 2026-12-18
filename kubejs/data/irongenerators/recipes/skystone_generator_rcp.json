@@ -1,0 +1,24 @@
+{
+  "group": "irongenerators",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SRS",
+    "RFR",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "item": "ae2:sky_stone_block"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "result": {
+    "item": "irongenerators:skystone_generator",
+    "count": 1
+  }
+}
