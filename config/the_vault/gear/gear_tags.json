@@ -594,189 +594,189 @@
       "display": "Heal, Group Heal and Cleanse Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelDash": {
       "tags": ["focusAbilityLevelDash"],
       "display": "Dash, Bullet and Warp Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelNova": {
       "tags": ["focusAbilityLevelNova"],
       "display": "Nova, Frost Nova and Poison Nova Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelGhost_Walk": {
       "tags": ["focusAbilityLevelGhost_Walk"],
       "display": "Ghost Walk and Spirit Walk Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelMega_Jump": {
       "tags": ["focusAbilityLevelMega_Jump"],
       "display": "Mega Jump, Springboard and Hangtime Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelRampage": {
       "tags": ["focusAbilityLevelRampage"],
       "display": "Rampage, Bloodlust, Berserker and Instinct Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelSmite": {
       "tags": ["focusAbilityLevelSmite"],
       "display": "Smite, Archon and Blast Wave Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelEmpower": {
       "tags": ["focusAbilityLevelEmpower"],
       "display": "Empower, Ice Armor and Entropic Bind Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelVein_Miner": {
       "tags": ["focusAbilityLevelVein_Miner"],
       "display": "Vein Miner, Finesse Miner and Void Miner Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelHunter": {
       "tags": ["focusAbilityLevelHunter"],
       "display": "Hunter and Hunter: Javelin Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelMana_Shield": {
       "tags": ["focusAbilityLevelMana_Shield"],
       "display": "Mana Shield and Mana Barrier Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelRetribution": {
       "tags": ["focusAbilityLevelRetribution"],
       "display": "Shield Bash, Bulwark and Battering Ram Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelImplode": {
       "tags": ["focusAbilityLevelImplode"],
       "display": "Implode and Life Tap Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelTaunt": {
       "tags": ["focusAbilityLevelTaunt"],
       "display": "Taunt, Fear and Decoy Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelStonefall": {
       "tags": ["focusAbilityLevelStonefall"],
       "display": "Stonefall, Hero\u0027s Landing and Coldsnap Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelTotem": {
       "tags": ["focusAbilityLevelTotem"],
       "display": "Rejuvenation Totem, Wrath Totem, Spirit Totem and Hatred Totem Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelJavelin": {
       "tags": ["focusAbilityLevelJavelin"],
       "display": "Javelin, Piercing Javelin and Scatter Javelin Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelShell": {
       "tags": ["focusAbilityLevelShell"],
       "display": "Shell, Porcupine and Quill Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelFireball": {
       "tags": ["focusAbilityLevelFireball"],
       "display": "Fireball, Fire Volley and Fireshot Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelStorm_Arrow": {
       "tags": ["focusAbilityLevelStorm_Arrow"],
       "display": "Storm Arrow and Meteor Arrow Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelBattle_Cry": {
       "tags": ["focusAbilityLevelBattle_Cry"],
       "display": "Battle Cry, Spectral Cry and Lucky Cry Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelIce_Bolt": {
       "tags": ["focusAbilityLevelIce_Bolt"],
       "display": "Ice Bolt, Glacial Blast and Shard Blizzard Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelArcane": {
       "tags": ["focusAbilityLevelArcane"],
       "display": "Arcane, Rail and Prism Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelEarthquake": {
       "tags": ["focusAbilityLevelEarthquake"],
       "display": "Earthquake, Singularity and Tremor Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelChain_Lightning": {
       "tags": ["focusAbilityLevelChain_Lightning"],
       "display": "Lightning Strike, Ball Lightning and Charged Bolts Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelNecromancy": {
       "tags": ["focusAbilityLevelNecromancy"],
       "display": "Necromancy, Necromancy: Archer and Necromancy: Golem Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     },
     "AbilityLevelGrenade": {
       "tags": ["focusAbilityLevelGrenade"],
       "display": "Chaos Cube, Sticky Cube and Toxic Vial Levels",
       "color": 14076214,
       "weight": 10,
-      "affixType": ["PREFIX","SUFFIX"]
+      "affixType": ["PREFIX"]
     }
   }
 }
