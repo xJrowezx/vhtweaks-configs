@@ -2314,7 +2314,7 @@ hash = "62b1badb2ab426069e7dd27d5b64326a49a3f11a15ed106af2610b68af0c975a"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon/wooden.json"
-hash = "76abb8ccc5adc6c30ddbc619744ea646a2d09a9b55408da269dbd8dafd03473e"
+hash = "c588e2da78b7a4460d84c842003f72962799fe44eb5f9a14da804a8d1b67d900"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/dungeon_boss_20_easy.json"
@@ -15586,7 +15586,7 @@ hash = "937a7d9384ee32a42732e9e8b2d1a320f6b0462a207330145a60342ca3682313"
 
 [[files]]
 file = "config/the_vault/vault_modifier_pools.json"
-hash = "9a859c2e80aceeae6fddafb9a933745d25bbfcacbe497915caa65c335e70ba85"
+hash = "f31d7b95fadd5c0d692fe95ab1021d0b8b631ce258678528f446f33380edfdd1"
 
 [[files]]
 file = "config/the_vault/vault_modifiers.json"
