@@ -527,14 +527,6 @@
                 "weight": 4
               },
               {
-                "value": "the_vault:reinforced",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:indestructible",
-                "weight": 1
-              },
-              {
                 "value": "the_vault:resistive",
                 "weight": 2
               },
@@ -711,14 +703,6 @@
               {
                 "value": "the_vault:frail",
                 "weight": 6
-              },
-              {
-                "value": "the_vault:fragile",
-                "weight": 4
-              },
-              {
-                "value": "the_vault:destructive",
-                "weight": 2
               },
 
               {
