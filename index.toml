@@ -1730,7 +1730,7 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/jewel.json"
-hash = "66c914c325a7d6ebf83127330645d96116aa619b63b3f0102d773e6d2d7907a4"
+hash = "1fcb2a3d1fecf814b06e2c5248bbdeb114fc310ea4f5ca0a32402789b087519d"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/jewel_mythic.json"

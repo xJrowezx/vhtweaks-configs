@@ -280,7 +280,7 @@
         "identifier": "the_vault:mod_reach",
         "tiers": [
           {
-            "minLevel": 15,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 100,
             "value": {
