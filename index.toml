@@ -18761,8 +18761,8 @@ file = "mods/ExtendedAE-1.18.2-0.2.2-backport.jar"
 hash = "18d984d91a312624a237907800d11c0c69bb9bb246e84175d73beef2c6ed5986"
 
 [[files]]
-file = "mods/JustEnoughVH-1.11.3.jar"
-hash = "e483da9727295d62e9c9f2faa3ca3c21676656ea366fd4c108e6fb6c417e7b30"
+file = "mods/JustEnoughVH-1.11.4.jar"
+hash = "1d0d90c62847099b78cd7678af585c20457038063794e91eef500b6230149eb9"
 
 [[files]]
 file = "mods/QOL-Hunters-0.43.1.jar"
