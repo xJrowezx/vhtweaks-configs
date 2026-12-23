@@ -15374,7 +15374,7 @@ hash = "2b3edddb9d81ef63d422bfe6270ef325226d4cbd94eefd23e9d4346bb50786da"
 
 [[files]]
 file = "config/the_vault/skill_gates.json"
-hash = "5602e9efb2efc6edbf9991fff00d050263d744fbf0508ee6b7e4d6770815d33c"
+hash = "97a4a4a2db449958c3ddef568259069b90ee77384b973ec698952bb0065365cb"
 
 [[files]]
 file = "config/the_vault/skill_scrolls.json"
