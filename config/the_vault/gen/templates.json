@@ -11766,6 +11766,14 @@
         "type": "structure",
         "path": "config/the_vault/gen/1.0/structures/vault/decor/city/cityplane.nbt"
       }
+    },
+    {
+      "id": "the_vault:vault/decor/treasure/treasure_secret",
+      "name": "Treasure Room Secret",
+      "1.0": {
+        "type": "structure",
+        "path": "config/the_vault/gen/1.0/structures/vault/decor/treasure/treasure_secret.nbt"
+      }
     }
   ]
 }

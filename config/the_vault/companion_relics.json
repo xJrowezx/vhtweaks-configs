@@ -575,10 +575,6 @@
         {
             "value": "the_vault:plentiful",
             "weight": 10.0
-        },
-        {
-            "value": "the_vault:random",
-            "weight": 5.0
         }
     ]
 }

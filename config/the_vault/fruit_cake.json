@@ -1,0 +1,54 @@
+{
+  "chance": 0.1,
+  "start_modifiers": {
+    "the_vault:shortened": 15,
+    "the_vault:rotten": 1
+  },
+  "fruits": {
+    "the_vault:grapes": {
+      "id": "the_vault:grapes",
+      "display_name": "item.the_vault.grapes",
+      "ticks": 400,
+      "weight": 0.1721
+    },
+    "the_vault:star_fruit": {
+      "id": "the_vault:star_fruit",
+      "display_name": "item.the_vault.star_fruit",
+      "ticks": 1800,
+      "weight": 0.0085
+    },
+    "the_vault:mystic_pear": {
+      "id": "the_vault:mystic_pear",
+      "display_name": "item.the_vault.mystic_pear",
+      "ticks": 6000,
+      "weight": 8.0E-4
+    },
+    "the_vault:bitter_lemon": {
+      "id": "the_vault:bitter_lemon",
+      "display_name": "item.the_vault.bitter_lemon",
+      "ticks": 600,
+      "weight": 0.0767
+    },
+    "the_vault:sweet_kiwi": {
+      "id": "the_vault:sweet_kiwi",
+      "display_name": "item.the_vault.sweet_kiwi",
+      "ticks": 200,
+      "weight": 0.6888
+    },
+    "the_vault:mango": {
+      "id": "the_vault:mango",
+      "display_name": "item.the_vault.mango",
+      "ticks": 900,
+      "weight": 0.034
+    },
+    "the_vault:sour_orange": {
+      "id": "the_vault:sour_orange",
+      "display_name": "item.the_vault.sour_orange",
+      "ticks": 1200,
+      "weight": 0.0191
+    }
+  },
+  "fruit_cake_format": "%fruit% Cake",
+  "time_added_format": "%seconds% seconds to the Vault Timer",
+  "replace_slice_with_time_added": true
+}

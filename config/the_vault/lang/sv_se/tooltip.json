@@ -185,10 +185,6 @@
       "value": "Läcker"
     },
     {
-      "item": "the_vault:soul_flame",
-      "value": "Placera denna Vault-sten på ett Vault-altare för att skapa einen Herausforderer-kristall zu erstellen, der <#19ebef>Aufstieg <gray>zu deinem kristall hinzufügt"
-    },
-    {
       "item": "the_vault:plunderer_pearl",
       "value": "Placera denna Vault-sten på ett Vault-altare för att skapa einen Plünderer-kristall zu erstellen, der keine erfarenhet oder Artefakte gewährt, aber die Beutemenge för att <yellow>10% <gray>und die Vault-Erzgeneration för att <yellow>25% <gray>erhöht"
     },
@@ -439,6 +435,10 @@
     {
       "item": "the_vault:trader_core",
       "value": "In einen Verkaufsautomaten einsetzen, för att zu handeln"
+    },
+    {
+      "item": "the_vault:orb_frame",
+      "value": "Herstellungsbasis für Fähigkeitskugeln"
     },
     {
       "item": "the_vault:skill_shard",

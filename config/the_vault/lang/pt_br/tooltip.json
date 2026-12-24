@@ -185,10 +185,6 @@
       "value": "Delicioso"
     },
     {
-      "item": "the_vault:soul_flame",
-      "value": "Coloque esta Rocha de Cofre em um Vault Altar para criar um Cristal de Desafiante, que adiciona <#19ebef>Ascensao <gray>ao seu Cristal"
-    },
-    {
       "item": "the_vault:plunderer_pearl",
       "value": "Coloque esta Rocha de Cofre em um Vault Altar para criar um Cristal de Saqueador, fazendo o cofre nao render experiencia ou artefatos, mas aumenta a quantidade de saque em <yellow>10% <gray>e a geracao de minerio de cofre em <yellow>25%"
     },
@@ -599,6 +595,10 @@
     {
       "item": "the_vault:trader_core",
       "value": "Insira em uma Maquina de Vendas para negociar"
+    },
+    {
+      "item": "the_vault:orb_frame",
+      "value": "Base de fabricacao para Orbes de Habilidade"
     },
     {
       "item": "the_vault:skill_shard",

@@ -6,7 +6,8 @@
         "the_vault:starforge",
         "the_vault:leviathan",
         "the_vault:zombie_horse_axe",
-        "the_vault:crystal_mace"
+        "the_vault:crystal_mace",
+        "the_vault:the_last_torch"
       ],
       "SHIELD": [
         "the_vault:grim",
@@ -51,13 +52,16 @@
       "FEET": [
         "the_vault:pacifist_sandals",
         "the_vault:frostguards",
-        "the_vault:plaguewalker"
+        "the_vault:plaguewalker",
+        "the_vault:hushsteps"
       ],
       "FOCUS": [
         "the_vault:frozen_orb",
         "the_vault:ender_rings",
         "the_vault:echoflare",
+        "the_vault:shamanic",
         "the_vault:chroma_brew"
+
       ],
       "WAND": [
         "the_vault:baguette",
@@ -212,6 +216,32 @@
         ]
       },
       "uniqueId": "the_vault:crystal_mace",
+      "isNewInUpdate": true
+    },
+    {
+      "title": {
+        "description": {
+          "text": "The Last Torch",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "The last of the altar torches, still burning. Fully charged hits set mobs Burning.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Temple Room",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:the_last_torch",
       "isNewInUpdate": true
     },
 
@@ -1179,6 +1209,32 @@
       "uniqueId": "the_vault:plaguewalker",
       "isNewInUpdate": true
     },
+    {
+      "title": {
+        "description": {
+          "text": "Hushsteps",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "Soft boots made for sneaking past the Watchers. Hits from behind land harder.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Temple Room",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:hushsteps",
+      "isNewInUpdate": true
+    },
 
     {
       "title": {
@@ -1401,6 +1457,32 @@
         ]
       },
       "uniqueId": "the_vault:echoflare",
+      "isNewInUpdate": true
+    },
+    {
+      "title": {
+        "description": {
+          "text": "Shamanic",
+          "color": "#7D520E"
+        }
+      },
+      "description": {
+        "description": [
+          {
+            "text": "A focus that calls your totems to your side, wherever the fight takes you.",
+            "color": "$text"
+          },
+          {
+            "text": "\n\nDrops in: ",
+            "color": "$text"
+          },
+          {
+            "text": "Temple Room",
+            "color": "#7D520E"
+          }
+        ]
+      },
+      "uniqueId": "the_vault:shamanic",
       "isNewInUpdate": true
     },
     {

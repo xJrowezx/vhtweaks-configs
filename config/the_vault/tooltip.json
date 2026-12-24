@@ -2,19 +2,19 @@
   "tooltips": [
     {
       "item": "the_vault:soul_vortex",
-      "value": "An incredible powerful magical vortex core, holding the souls of many fallen.\n\nUse a Soul Diffuser to release it's power"
+      "value": "An incredibly powerful magical vortex core, holding the souls of many fallen.\n\nUse a Soul Diffuser to release its power."
     },
     {
       "item": "the_vault:crystal_seal_empty",
-      "value": "Crafting ingredient used to craft special vault rocks or vault seals."
+      "value": "Used to craft Seals and some Vault Rocks"
     },
     {
       "item": "the_vault:crystal_seal_scout",
-      "value": "Use in the Crystal Workbench to set the objective to <#dcb60b>Light The Braziers"
+      "value": "Use in the Crystal Workbench to set the objective to <#dfb80b>Light the Braziers"
     },
     {
       "item": "the_vault:crystal_seal_hunter",
-      "value": "Use in the Crystal Workbench to set the objective to <#a7e915>Scavenger Hunt"
+      "value": "Use in the Crystal Workbench to set the objective to <#a9ec15>Scavenger Hunt"
     },
     {
       "item": "the_vault:crystal_seal_big_hunter",
@@ -22,91 +22,51 @@
     },
     {
       "item": "the_vault:crystal_seal_executioner",
-      "value": "Use in the Crystal Workbench to set the objective to <#fca800>Hunt The Runes"
+      "value": "Use in the Crystal Workbench to set the objective to <#ffaa00>Rune Boss"
     },
     {
       "item": "the_vault:crystal_seal_sage",
-      "value": "Use in the Crystal Workbench to set the objective to <#c013e4>Elixir Rush"
+      "value": "Use in the Crystal Workbench to set the objective to <#c213e7>Elixir"
     },
     {
       "item": "the_vault:crystal_seal_prophet",
-      "value": "Use in the Crystal Workbench to set the objective to <#488ebd>Bingo<gray> (4x4)"
+      "value": "Use in the Crystal Workbench to set the objective to <#4990bf>Bingo<gray> (4x4)"
     },
     {
       "item": "the_vault:crystal_seal_big_prophet",
-      "value": "Use in the Crystal Workbench to set the objective to <#488ebd>Bingo<gray> (5x5)"
+      "value": "Use in the Crystal Workbench to set the objective to <#4990bf>Bingo<gray> (5x5)"
+    },
+    {
+      "item": "the_vault:crystal_seal_collector",
+      "value": "Use in the Crystal Workbench to set the objective to <#8bc34a>Collector<gray> (4x4)"
+    },
+    {
+      "item": "the_vault:crystal_seal_big_collector",
+      "value": "Use in the Crystal Workbench to set the objective to <#8bc34a>Collector<gray> (5x5)"
     },
     {
       "item": "the_vault:crystal_seal_greed",
       "value": "Use in the Crystal Workbench to set the <white>tier <gray>of your <#2bd752>Greed <gray>Crystal"
     },
-     {
-      "item": "the_vault:crystal_seal_collector",
-      "value": "Use in the Crystal Workbench to set the objective to <#a7e915>Collector<gray> (4x4). Collect scavenger items, marking off bingos as you do so."
-    },
-    {
-      "item": "the_vault:crystal_seal_big_collector",
-      "value": "Use in the Crystal Workbench to set the objective to <#a7e915>Collector<gray> (5x5). Collect scavenger items, marking off bingos as you do so."
-    },
-    {
-      "item": "woldsvaults:crystal_seal_unhinged",
-      "value": "Use in the Crystal Workbench to set the objective to <#398B80>Unhinged Scavenger Hunt<gray>. Not yet implemented."
-    },
-    {
-      "item": "woldsvaults:crystal_seal_alchemy",
-      "value": "Use in the Crystal Workbench to set the objective to <#B68CFF>Alchemy<gray>. Submit ingredients looted from the vault to add modifiers and contribute to vault completion."
-    },
-    {
-      "item": "woldsvaults:crystal_seal_spirits",
-      "value": "Use in the Crystal Workbench to set the objective to <#AEC1FF>Light the Haunted Braziers<gray>. Light braziers with improved modifiers, while being haunted by ghosts."
-    },
-    {
-      "item": "woldsvaults:crystal_seal_enchanter",
-      "value": "Use in the Crystal Workbench to set the objective to <#6B01C7>Enchanted Elixir<gray>. Collect elixir that adds modifiers as you progress."
-    },
-    {
-      "item": "woldsvaults:crystal_seal_doomsayer",
-      "value": "Use in the Crystal Workbench to set the objective to <#2F3259>Ballistic Bingo<gray> (9x9)."
-    },
-    {
-      "item": "woldsvaults:crystal_seal_zealot",
-      "value": "<#06C81C>Zealot<gray> objective is obtained by placing either the Idonian Sacrificial Dagger, Tome of Tenos, Velaran Emerald Apple, or Wendarrian Focus Gem into a vault altar, instead of a Vault Rock. The theme and type of altars in the vault depends on what was used to make the crystal. Finish altars to complete the objective."
-    },
-     {
-      "item": "woldsvaults:idona_dagger",
-      "value": "Place in an altar (instead of of vault rock) to make an <#d80000>Idona<gray> themed <#06C81C>Zealot<gray> vault"
-    },
-    {
-      "item": "woldsvaults:wendarr_gem",
-      "value": "Place in an altar (instead of of vault rock) to make a <#dea700>Wendarr<gray> themed <#06C81C>Zealot<gray> vault"
-    },
-    {
-      "item": "woldsvaults:velara_apple",
-      "value": "Place in an altar (instead of of vault rock) to make a <#54fc54>Velara<gray> themed <#06C81C>Zealot<gray> vault"
-    },
-    {
-      "item": "woldsvaults:tome_of_tenos",
-      "value": "Place in an altar (instead of of vault rock) to make an <#009dde>Tenos<gray> themed <#06C81C>Zealot<gray> vault"
-    },
     {
       "item": "the_vault:capstone_dungeon_hunter",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#ffba00>Dungeon Hunter<gray> modifier. This will reveal dungeon doors."
+      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#ffba00>Dungeon Hunter<gray> modifier"
     },
     {
       "item": "the_vault:capstone_treasure_hunter",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#ffba00>Treasure Hunter<gray> modifier. This will reveal treasure doors."
+      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#ffba00>Treasure Hunter<gray> modifier"
     },
     {
       "item": "the_vault:phoenix_feather",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#FF8900>Phoenix<gray> modifier. This will allow automatically resurrect the first player that dies."
+      "value": "Adds <#FF8900>Phoenix<gray> and makes the crystal <#a64141>unmodifiable"
     },
     {
       "item": "the_vault:capstone_blacksmith",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#FF8900>Blacksmith Capstone<gray> modifier. This will scrap all non legendary gear found in chests."
+      "value": "This capstone will <#FF8900>scrap all <gray>non <yellow>legendary<gray> gear found in chests, leaving only the outcome resources."
     },
     {
       "item": "the_vault:eye_of_avarice",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#A3E2F5>Looter's Dream<gray> modifier. This will completely negate all trapped chests."
+      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#A3E2F5>Looters Dream<gray>. This will completely negate all trapped chances from ever occurring even when on a crystal with the Trapped Modifier."
     },
     {
       "item": "the_vault:god_token",
@@ -114,39 +74,19 @@
     },
     {
       "item": "the_vault:capstone_pylon_hunter",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#FFEA00>Pylon Hunter<gray> modifier. This will reveal all pylons."
+      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#FFEA00>Pylon Hunter<gray> modifier"
     },
     {
       "item": "the_vault:capstone_vendoor_hunter",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#ffba00>Vendoor Hunter<gray> modifier. This will reveal all vendoors"
+      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#ffba00>Vendoor Hunter<gray> modifier"
     },
     {
       "item": "the_vault:capstone_companion_hunt",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#acbde8>Companion Hunt<gray> modifier. This will guarantee a companion vault, giving a chance for a companion egg to appear."
+      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#acbde8>Companion Hunt<gray> modifier"
     },
     {
       "item": "the_vault:capstone_peaceful",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#EBFF8D>Peaceful<gray> modifier. This will prevent any spawners from generating with the vault. Bosses can still be activated and dungeon spawners will still generate with each dungeon. Not recommended for scavenger, bingo, and collector vaults."
-    },
-    {
-      "item": "woldsvaults:capstone_mythic",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#A3E2F5>Mythic<gray> modifier. This will allow mythic gear to have a low chance of being found in ornate chests."
-    },
-    {
-      "item": "woldsvaults:capstone_frenzy",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#A3E2F5>Frenzy<gray> and <#A3E2F5>Overpower<gray> modifiers. This will significantly increase mob spawns, damage, and speed, while reducing them to a single hitpoint."
-    },
-    {
-      "item": "woldsvaults:capstone_prosperous",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#A3E2F5>Prosperous<gray> modifier. This will guarantee an unidentified artifact in the completion crate."
-    },
-    {
-      "item": "woldsvaults:capstone_all_seeing_eye",
-      "value": "Use in the Crystal Workbench as a capstone, making the crystal <#a64141>unmodifiable <gray>and adding the <#A3E2F5>All Seeing Eye<gray> modifier. This will reveal chests, god altars, dungeon doors, and treasure doors."
-    },
-    {
-      "item": "woldsvaults:capstone_enchanted",
-      "value": "Not yet implemented"
+      "value": "Adds <#EBFF8D>Peaceful<gray> and makes the crystal <#a64141>unmodifiable"
     },
     {
       "item": "the_vault:augment",
@@ -157,16 +97,24 @@
       "value": "Is it cake?\nPut this Vault Rock on a Vault Altar to create a <#f26499>Cake Crystal<gray>!"
     },
     {
+      "item": "the_vault:crystal_seal_chaos",
+      "value": "Use in the Crystal Workbench to set the objective to <#d87b00>Chaos"
+    },
+    {
+      "item": "the_vault:crystal_seal_vessel",
+      "value": "Use in the Crystal Workbench to set the objective to <#f2c94c>The Vessel"
+    },
+    {
+      "item": "the_vault:vessel_effigy",
+      "value": "Makes a Vessel rematch pay out coins and a Greed Crate"
+    },
+    {
       "item": "the_vault:crystal_seal_herald",
       "value": "Put this Vault Rock on a Vault Altar to create a <#8d7d76>Herald Crystal<gray>!"
     },
     {
       "item": "the_vault:crystal_seal_raid",
-      "value": "Put this Vault Rock on a Vault Altar to create an <#ca0000>Raid Crystal<gray>!"
-    },
-    {
-      "item": "the_vault:crystal_seal_raid_infinite",
-      "value": "Put this Vault Rock on a Vault Altar to create an <#ca0000>Infinite Raid Crystal<gray>!"
+      "value": "Put this Vault Rock on a Vault Altar to create a <#ca0000>Raid Crystal<gray>!"
     },
     {
       "item": "the_vault:crystal_seal_ordinator_build",
@@ -253,10 +201,6 @@
       "value": "Delicious"
     },
     {
-      "item": "the_vault:soul_flame",
-      "value": "Put this Vault Rock on a Vault Altar to create a Challenger's Crystal, which adds <#19ebef>Ascension <gray>to your Crystal"
-    },
-    {
       "item": "the_vault:plunderer_pearl",
       "value": "Put this Vault Rock on a Vault Altar to create a Plunderer's Crystal, making the vault not yield any experience or artifacts, but increases the loot amount by <yellow>10% <gray>and vault ore generation by <yellow>25%"
     },
@@ -301,24 +245,28 @@
       "value": "Can point to different Points of Interest within a vault (Requires Research)"
     },
     {
+      "item": "the_vault:vault_map",
+      "value": "Shows the vault map inside a vault"
+    },
+    {
       "item": "the_vault:plain_burger",
-      "value": "Consume to gain <$yellow>0<gray> Vault Experience"
+      "value": "Consume to gain <$yellow>1500<gray> Vault Experience"
     },
     {
       "item": "the_vault:cheese_burger",
-      "value": "Consume to gain <$yellow>0<gray> Vault Experience"
+      "value": "Consume to gain <$yellow>3000<gray> Vault Experience"
     },
     {
       "item": "the_vault:double_cheese_burger",
-      "value": "Consume to gain <$yellow>0<gray> Vault Experience"
+      "value": "Consume to gain <$yellow>4500<gray> Vault Experience"
     },
     {
       "item": "the_vault:deluxe_cheese_burger",
-      "value": "Consume to gain <$yellow>0<gray> Vault Experience"
+      "value": "Consume to gain <$yellow>6000<gray> Vault Experience"
     },
     {
       "item": "the_vault:crispy_deluxe_cheese_burger",
-      "value": "Consume to gain <$yellow>0<gray> Vault Experience"
+      "value": "Consume to gain <$yellow>12000<gray> Vault Experience"
     },
     {
       "item": "the_vault:recharge_core",
@@ -326,15 +274,15 @@
     },
     {
       "item": "the_vault:salty_deluxe_cheese_burger",
-      "value": "Consume to gain <$yellow>0<gray> Vault Experience"
+      "value": "Consume to gain <$yellow>18000<gray> Vault Experience"
     },
     {
       "item": "the_vault:cheese_burger_feast",
-      "value": "Consume to gain <$yellow>0<gray> Vault Experience"
+      "value": "Consume to gain <$yellow>40000<gray> Vault Experience"
     },
     {
       "item": "the_vault:spicy_hearty_burger",
-      "value": "Consume to gain <$yellow>0<gray> Vault Experience"
+      "value": "Consume to gain <$yellow>80000<gray> Vault Experience"
     },
     {
       "item": "the_vault:vault_burger",
@@ -426,7 +374,11 @@
     },
     {
       "item": "the_vault:vault_rock",
-      "value": "Use in a Vault Altar to turn in to a Vault Crystal"
+      "value": "Use in a Vault Altar to make a Vault Crystal"
+    },
+    {
+      "item": "the_vault:exotic_vault_rock",
+      "value": "Use in a Vault Altar to make a Vault Crystal"
     },
     {
       "item": "the_vault:gem_pog",
@@ -673,6 +625,10 @@
       "value": "Insert in to a Vending Machine to trade"
     },
     {
+      "item": "the_vault:orb_frame",
+      "value": "Crafting base for Skill Orbs"
+    },
+    {
       "item": "the_vault:skill_shard",
       "value": "Crafting ingredient for Skill Orbs"
     },
@@ -898,7 +854,7 @@
     },
     {
       "item": "the_vault:repair_core",
-      "value": "This will repair a gear piece or tool fully while consuming a repair slot when used in an anvil."
+      "value": "Repairs a gear piece or tool fully, using one repair slot"
     },
     {
       "item": "the_vault:perfect_alexandrite",
@@ -974,7 +930,7 @@
     },
     {
       "item": "the_vault:vault_catalyst_chaos",
-      "value": "Put this Vault Rock on a Vault Altar to create a <#d87b00>Chaos <gray>Crystal, adding 30 completely random modifiers to the vault."
+      "value": "<red>Legacy Item<gray> - No longer obtainable"
     },
     {
       "item": "the_vault:vault_inhibitor",
@@ -986,11 +942,11 @@
     },
     {
       "item": "the_vault:shard_pouch",
-      "value": "Stores a large amount of <#4800FF>soul shards\nSoul shards <gray>picked up will go directly into the pouch."
+      "value": "Legacy. Turns into a Vault Pouch in your inventory."
     },
     {
       "item": "the_vault:coin_pouch",
-      "value": "Stores a large amount of Vault Coins\nVault Coins picked up will go directly into the pouch."
+      "value": "Stores Vault Coins, Greed Coins and <#4800FF>Soul Shards<gray> you pick up"
     },
     {
       "item": "the_vault:artifact_fragment",
@@ -1142,31 +1098,27 @@
     },
     {
       "item": "the_vault:lost_bounty",
-      "value": "Use on the Bounty Table to acquire a Legendary Bounty (Legacy Bounty)"
+      "value": "<red>Legacy Item<gray> - No longer used"
     },
     {
       "item": "the_vault:bounty_pearl",
-      "value": "Use in the Bounty Table to reroll available bounties"
+      "value": "<red>Legacy Item<gray> - No longer used"
     },
     {
       "item": "the_vault:mote_clarity",
-      "value": "Reveals all curses on a Vault Crystal."
+      "value": "<red>Legacy Item<gray> - No longer obtainable"
     },
     {
       "item": "the_vault:mote_sanctity",
-      "value": "Removes all curses from a Vault Crystal."
+      "value": "<red>Legacy Item<gray> - No longer obtainable"
     },
     {
       "item": "the_vault:mote_purity",
-      "value": "Removes a random curse from a Vault Crystal."
+      "value": "<red>Legacy Item<gray> - No longer obtainable"
     },
     {
       "item": "the_vault:mod_box",
       "value": "Right Click to open\n\nContains Knowledge Shards or if you have unlocked any mod that has Mod Box rewards it will contain items from that mod"
-    },
-    {
-      "item": "the_vault:identification_tome",
-      "value": "Hold in the off hand to instantly\nidentify vault gear."
     },
     {
       "item": "the_vault:life_scroll",
@@ -1182,19 +1134,7 @@
     },
     {
       "item": "vaultintegrations:altar_conduit",
-      "value": "Automates the process of completing the Vault Altar"
-    },
-    {
-      "item": "vaultintegrations:speed_enhancement",
-      "value": "Increases the speed of items transported by the Altar Conduit"
-    },
-    {
-      "item": "vaultintegrations:quantity_enhancement",
-      "value": "Increases the quantity of items transported by the Altar Conduit"
-    },
-    {
-      "item": "vaultintegrations:teleport_enhancement",
-      "value": "Teleports items transported by the Altar Conduit"
+      "value": "Fills the Vault Altar below from the storage you link with Link Cards"
     },
     {
       "item": "the_vault:regret_orb",
@@ -1210,7 +1150,7 @@
     },
     {
       "item": "the_vault:antique_collector_book",
-      "value": "A collection book for all Antique stamps found in the vaults. \n<red>Note<gray>: Must be in inventory for antiques to drop"
+      "value": "A collection book for all Antique stamps found in the vaults.\n<red>Note<gray>: Must be carried or worn for antiques to drop"
     },
     {
       "item": "the_vault:unique_codex",
@@ -1250,35 +1190,51 @@
     },
     {
       "item": "the_vault:tool_station",
-      "value": "A vault workstation where vault tools can be crafted"
+      "value": "Used to craft vault tools"
     },
     {
       "item": "the_vault:inscription_table",
-      "value": "A vault workstation where inscriptions can be crafted"
+      "value": "Used to craft Inscriptions"
     },
     {
       "item": "the_vault:catalyst_infusion_table",
-      "value": "A vault workstation where infused_catalysts can be crafted"
+      "value": "Used to craft Catalysts"
+    },
+    {
+      "item": "the_vault:augment_piece",
+      "value": "Used to craft Augments"
+    },
+    {
+      "item": "the_vault:vault_catalyst",
+      "value": "<red>Legacy Item<gray> - No longer used"
+    },
+    {
+      "item": "the_vault:augment_station",
+      "value": "Used to craft Augments"
     },
     {
       "item": "the_vault:vault_artisan_station",
-      "value": "A vault workstation where vault gear can be modified by different focuses"
+      "value": "Used to modify gear with Foci"
+    },
+    {
+      "item": "the_vault:vault_sealer",
+      "value": "Used to seal gear"
     },
     {
       "item": "the_vault:vault_jewel_application_station",
-      "value": "A vault workstation where vault tools can be enhanced with jewels"
+      "value": "Used to apply Jewels to tools"
     },
     {
       "item": "the_vault:jewel_crafting_table",
-      "value": "A vault workstation where jewels can be crafted"
+      "value": "Used to craft Jewels"
     },
     {
       "item": "the_vault:trinket_forge",
-      "value": "A vault workstation where trinkets can be crafted"
+      "value": "Used to forge Trinkets"
     },
     {
       "item": "the_vault:crystal_workbench",
-      "value": "A vault workstation where Vault Crystals can be precisely modified."
+      "value": "Used to modify Vault Crystals"
     },
     {
       "item": "the_vault:personal_vault",
@@ -1306,7 +1262,7 @@
     },
     {
       "item": "the_vault:card_essence_extractor",
-      "value": "A vault workstation where cards can be upgraded"
+      "value": "<red>Legacy Item<gray> - No longer used"
     },
     {
       "item": "the_vault:unboxing_station",
@@ -1350,7 +1306,7 @@
     },
     {
       "item": "the_vault:alchemy_table",
-      "value": "Vault workstation where vault potions, mixtures, and brews can be enhanced."
+      "value": "Used to pick your Vault Potion's effects"
     },
     {
       "item": "the_vault:card_binder",
@@ -1389,10 +1345,6 @@
       "value": "Prevents Vein Miner, all offensive, and some powerup abilities that cause damage."
     },
     {
-      "item": "the_vault:vault_charm_controller",
-      "value": "Allows for the marking of blocks so they aren't picked up within vaults."
-    },
-    {
       "item": "the_vault:neuralizer",
       "value": "Allows for the re-specing of expertise points."
     },
@@ -1410,7 +1362,7 @@
     },
     {
       "item": "the_vault:greed_cauldron",
-      "value": "Melts down vault resources into Greed Coins."
+      "value": "<red>Legacy Item<gray> - No longer used"
     },
     {
       "item": "the_vault:greedy_anchor",
@@ -1422,11 +1374,15 @@
     },
     {
       "item": "the_vault:deck_station",
-      "value": "Craft card decks and cores."
+      "value": "Used to forge cards and make decks"
+    },
+    {
+      "item": "the_vault:reclamation_altar",
+      "value": "<red>Legacy Item<gray> - No longer used"
     },
     {
       "item": "the_vault:player_customisation_station",
-      "value": "Customize your palyer's appearance.\nChange your player model, colors, and other visual options."
+      "value": "<red>Legacy Item"
     },
     {
       "item": "the_vault:greed_coin",
@@ -1463,42 +1419,6 @@
     {
       "item": "the_vault:burger_tomato",
       "value": "<red>Legacy Item<gray> - No longer obtainable"
-    },
-     {
-      "item": "woldsvaults:empowered_fundamental_focus",
-      "value": "Used in an Artisan Station\n<gold>Improve a random Implicit modifier"
-    },
-    {
-      "item": "woldsvaults:eccentric_focus",
-      "value": "Used in an Artisan Station\n<gold>Add a random unusual modifier"
-    },
-    {
-      "item": "woldsvaults:blazing_focus",
-      "value": "Used in an Artisan Station\n<gold>Unfreeze a frozen modifier"
-    },
-    {
-      "item": "woldsvaults:catalyst_box",
-      "value": "Use to create a random Catalyst"
-    },
-    {
-      "item": "woldsvaults:augment_box",
-      "value": "Use to create a random Augment"
-    },
-    {
-      "item": "woldsvaults:gem_box",
-      "value": "Use to create a random amount of a vault gem"
-    },
-    {
-      "item": "woldsvaults:vaultar_box",
-      "value": "Use to create a random amount of an altar ingredient"
-    },
-    {
-      "item": "woldsvaults:supply_box",
-      "value": "Use to create some random common crafting ingredients"
-    },
-    {
-      "item": "woldsvaults:etched_vault_layout",
-      "value": "Combine with a vault crystal to apply a vault layout"
     }
   ]
 }

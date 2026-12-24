@@ -26,7 +26,7 @@
         },
         {
           "level": 50,
-          "probability": 0.33,
+          "probability": 1.0,
           "success": {
             "the_vault:dungeon_door": 1
           },

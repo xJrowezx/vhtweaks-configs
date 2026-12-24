@@ -29,7 +29,7 @@
       },
       "inputs": [
         {
-          "AMOUNT": 2000,
+          "AMOUNT": 4000,
           "ITEM": "the_vault:vault_scrap",
           "NBT": "{}"
         }

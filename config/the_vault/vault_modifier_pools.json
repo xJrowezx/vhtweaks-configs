@@ -527,14 +527,6 @@
                 "weight": 4
               },
               {
-                "value": "the_vault:reinforced",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:indestructible",
-                "weight": 1
-              },
-              {
                 "value": "the_vault:resistive",
                 "weight": 2
               },
@@ -712,14 +704,6 @@
                 "value": "the_vault:frail",
                 "weight": 6
               },
-              {
-                "value": "the_vault:fragile",
-                "weight": 4
-              },
-              {
-                "value": "the_vault:destructive",
-                "weight": 2
-              },
 
               {
                 "value": "the_vault:mob_increase_2",
@@ -774,6 +758,98 @@
               {
                 "value": "the_vault:oblivious",
                 "weight": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "the_vault:exotic": [
+      {
+        "level": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "pool": [
+              {
+                "value": "the_vault:enlighted",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:hoard",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:treasure",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:soul_surge",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:prismatic",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:iridescent",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:champion_chance",
+                "weight": 2
+              },
+              {
+                "value": "the_vault:dummy",
+                "weight": 16
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "level": 50,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "pool": [
+              {
+                "value": "the_vault:enlighted",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:hoard",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:treasure",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:soul_surge",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:prosperous",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:prismatic",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:iridescent",
+                "weight": 3
+              },
+              {
+                "value": "the_vault:champion_chance",
+                "weight": 2
+              },
+              {
+                "value": "the_vault:dummy",
+                "weight": 15
               }
             ]
           }
@@ -1081,680 +1157,6 @@
                 "value": "the_vault:potion_drink",
                 "weight": 80
               }
-            ]
-          }
-        ]
-      }
-    ],
-    "the_vault:brazier_pillage": [
-      {
-        "level": 0,
-        "entries": [
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:shortened",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:dummy",
-                "weight": 5
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "the_vault:brazier": [
-      { "level": 0,
-        "entries": [
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:low_item_quantity",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:copiously",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:hoard",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:item_rarity",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:fortuitous",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:energizing",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:regeneration",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:strength",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:swift",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:haunted",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:soul_boost",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:xp_gain",
-                "weight": 20
-              }
-            ]
-          },
-          {
-            "min": 0,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:mob_increase",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:infuriated_mobs",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:brutal_mobs",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:chunky_mobs2",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:slowed",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:injured",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:ruthless_mobs",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:champion_paradox",
-                "weight": 10
-              },
-              {
-                "value": "the_vault:shortened",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:grievous_wounds",
-                "weight": 40
-              }
-              
-            ]
-          }
-        ]
-      },
-      { "level": 20,
-        "entries": [
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-
-              {
-                "value": "the_vault:dungeon_doors",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:low_item_quantity",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:copiously",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:hoard",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:item_rarity",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:fortuitous",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:energizing",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:regeneration",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:strength",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:swift",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:haunted",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:soul_boost",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:xp_gain",
-                "weight": 20
-              }
-            ]
-          },
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:mob_increase",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:infuriated_mobs",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:brutal_mobs",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:chunky_mobs2",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:slowed",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:injured",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:ruthless_mobs",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:champion_paradox",
-                "weight": 10
-              },
-              {
-                "value": "the_vault:shortened",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:grievous_wounds",
-                "weight": 40
-              }
-              
-            ]
-          }
-        ]
-      },
-      { "level": 50,
-        "entries": [
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              
-              {
-                "value": "the_vault:dungeon_doors",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:treasure_doors",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:low_item_quantity",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:copiously",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:hoard",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:item_rarity",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:fortuitous",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:energizing",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:regeneration",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:strength",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:swift",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:haunted",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:soul_boost",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:xp_gain",
-                "weight": 20
-              }
-            ]
-          },
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:mob_increase",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:trapped",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:infuriated_mobs",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:brutal_mobs",
-                "weight": 2
-              },
-              {
-                "value": "the_vault:chunky_mobs2",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:slowed",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:injured",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:ruthless_mobs",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:champion_paradox",
-                "weight": 10
-              },
-              {
-                "value": "the_vault:shortened",
-                "weight": 40
-              },
-              {
-                "value": "the_vault:grievous_wounds",
-                "weight": 40
-              }
-              
-            ]
-          }
-        ]
-      }
-    ],
-    "the_vault:brazier_new": [
-      { "level": 0,
-        "entries": [
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:fuller_chests",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:luckier_chests",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:more_souls",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:richer_ores",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:more_experience",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:incredible_chests",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:abundant_souls",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:opulent_ores",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:bronze_nuke",
-                "weight": 7
-              }
-              
-            ]
-          },
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:harder_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:more_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:more_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:faster_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:grievous_wounds",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:weakened_powers",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:more_traps",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:injured_percent",
-                "weight": 136
-              },
-              
-              {
-                "value": "the_vault:brutal_mobs",
-                "weight": 25
-              },
-              {
-                "value": "the_vault:ethereal_mobs",
-                "weight": 25
-              }
-              
-              
-            ]
-          }
-        ]
-      },
-      { "level": 20,
-        "entries": [
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:fuller_chests",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:luckier_chests",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:more_souls",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:richer_ores",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:more_experience",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:dungeon_doors",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:vendoor_doors",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:champion_paradox",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:incredible_chests",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:abundant_souls",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:opulent_ores",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:bronze_nuke",
-                "weight": 7
-              }
-              
-            ]
-          },
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:harder_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:more_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:more_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:faster_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:grievous_wounds",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:weakened_powers",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:more_traps",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:injured_percent",
-                "weight": 136
-              },
-              
-              {
-                "value": "the_vault:brutal_mobs",
-                "weight": 25
-              },
-              {
-                "value": "the_vault:ethereal_mobs",
-                "weight": 25
-              }
-              
-              
-            ]
-          }
-        ]
-      },
-      { "level": 50,
-        "entries": [
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:fuller_chests",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:luckier_chests",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:more_souls",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:richer_ores",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:more_experience",
-                "weight": 190
-              },
-              {
-                "value": "the_vault:dungeon_doors",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:treasure_doors",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:vendoor_doors",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:champion_paradox",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:incredible_chests",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:abundant_souls",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:opulent_ores",
-                "weight": 7
-              },
-              {
-                "value": "the_vault:bronze_nuke",
-                "weight": 7
-              }
-              
-            ]
-          },
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:harder_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:more_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:more_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:faster_mobs",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:grievous_wounds",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:weakened_powers",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:more_traps",
-                "weight": 136
-              },
-              {
-                "value": "the_vault:injured_percent",
-                "weight": 136
-              },
-              
-              {
-                "value": "the_vault:brutal_mobs",
-                "weight": 25
-              },
-              {
-                "value": "the_vault:ethereal_mobs",
-                "weight": 25
-              }
-              
-              
             ]
           }
         ]
@@ -2597,7 +1999,7 @@
         ]
       }
     ],
-
+    
     "the_vault:plunderer_pearl": [
       {
         "level": 0,
@@ -2991,40 +2393,6 @@
             "pool": [
               {
                 "value": "the_vault:antiheal",
-                "weight": 1
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "the_vault:soul_flame_apply": [
-      {
-        "level": 0,
-        "entries": [
-          {
-            "min": 0,
-            "max": 0,
-            "pool": [
-              {
-                "value": "the_vault:soul_locked",
-                "weight": 1
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "the_vault:soul_flame_stack": [
-      {
-        "level": 0,
-        "entries": [
-          {
-            "min": 1,
-            "max": 1,
-            "pool": [
-              {
-                "value": "the_vault:soul_flame",
                 "weight": 1
               }
             ]
@@ -3815,10 +3183,6 @@
               },
               {
                 "value": "the_vault:slowfalling",
-                "weight": 5
-              },
-              {
-                "value": "the_vault:time_bomb_spawn",
                 "weight": 5
               },
               {

@@ -500,6 +500,35 @@
       "modifierTags": [],
       "weight": 1
     },
+    "the_vault:the_last_torch": {
+      "name": "The Last Torch",
+      "item": "the_vault:axe",
+      "models": [
+        {
+          "value": "the_vault:gear/axe/axe_3",
+          "weight": 1
+        }
+      ],
+      "modifierIdentifiers": {
+        "BASE_ATTRIBUTE": [
+          "the_vault:base_durability"
+        ],
+        "IMPLICIT": [
+          "the_vault:base_attack_damage",
+          "the_vault:base_attack_speed"
+        ],
+        "PREFIX": [
+          "the_vault:mod_attack_damage",
+          "the_vault:mod_damage_increase"
+        ],
+        "SUFFIX": [
+          "the_vault:u_firebrand",
+          "the_vault:mod_attack_speed_percent"
+        ]
+      },
+      "modifierTags": [],
+      "weight": 1
+    },
 
     "the_vault:leviathan": {
       "name": "Leviathan",
@@ -1091,6 +1120,33 @@
       "modifierTags": [],
       "weight": 1
     },
+    "the_vault:hushsteps": {
+      "name": "Hushsteps",
+      "item": "the_vault:boots",
+      "models": [
+        {
+          "value": "the_vault:gear/armor/rogue/boots",
+          "weight": 1
+        }
+      ],
+      "modifierIdentifiers": {
+        "BASE_ATTRIBUTE": [
+          "the_vault:base_durability"
+        ],
+        "IMPLICIT": [
+          "the_vault:base_armor"
+        ],
+        "PREFIX": [
+          "the_vault:u_movement",
+          "the_vault:u_knockback_resistance"
+        ],
+        "SUFFIX": [
+          "the_vault:u_blindside"
+        ]
+      },
+      "modifierTags": [],
+      "weight": 1
+    },
 
     "the_vault:plaguewalker": {
       "name": "Plaguewalker",
@@ -1448,6 +1504,34 @@
         "SUFFIX": [
           "the_vault:mod_mana_regen",
           "the_vault:mod_ability_cooldown_skip"
+        ]
+      },
+      "modifierTags": [],
+      "weight": 1
+    },
+    "the_vault:shamanic": {
+      "name": "Shamanic",
+      "item": "the_vault:focus",
+      "models": [
+        {
+          "value": "the_vault:gear/focus/shamanic",
+          "weight": 1
+        }
+      ],
+      "modifierIdentifiers": {
+        "BASE_ATTRIBUTE": [
+          "the_vault:offhand_base_durability"
+        ],
+        "IMPLICIT": [
+          "the_vault:base_cooldown_speed"
+        ],
+        "PREFIX": [
+          "the_vault:unique_totem_level",
+          "the_vault:mod_ability_increase"
+        ],
+        "SUFFIX": [
+          "the_vault:u_beckon",
+          "the_vault:mod_mana_regen"
         ]
       },
       "modifierTags": [],
@@ -2351,6 +2435,9 @@
     "the_vault:starforge": {
       "the_vault:starforge": 1
     },
+    "the_vault:the_last_torch": {
+      "the_vault:the_last_torch": 1
+    },
 
     "the_vault:leviathan": {
       "the_vault:leviathan": 1
@@ -2370,7 +2457,8 @@
       "the_vault:leviathan": 1,
       "the_vault:zombie_horse_axe": 1,
       "the_vault:crystal_mace": 1,
-      "the_vault:butchers_cleaver": 1
+      "the_vault:butchers_cleaver": 1,
+      "the_vault:the_last_torch": 1
     },
 
     "the_vault:jester": {
@@ -2430,13 +2518,17 @@
     "the_vault:pacifist_sandals": {
       "the_vault:pacifist_sandals": 1
     },
+    "the_vault:hushsteps": {
+      "the_vault:hushsteps": 1
+    },
     "the_vault:plaguewalker": {
       "the_vault:plaguewalker": 1
     },
     "the_vault:boots": {
       "the_vault:pacifistsandals": 1,
       "the_vault:frostguards": 1,
-      "the_vault:plaquewalker": 1
+      "the_vault:plaquewalker": 1,
+      "the_vault:hushsteps": 1
     },
 
     "the_vault:gladiator_buckler": {
@@ -2475,6 +2567,9 @@
     "the_vault:echoflare": {
       "the_vault:echoflare": 1
     },
+    "the_vault:shamanic": {
+      "the_vault:shamanic": 1
+    },
     "the_vault:chroma_brew": {
       "the_vault:chroma_brew": 1
     },
@@ -2482,7 +2577,8 @@
       "the_vault:frozen_orb": 1,
       "the_vault:echoflare": 1,
       "the_vault:ender_wings": 1,
-      "the_vault:chroma_brew": 1
+      "the_vault:chroma_brew": 1,
+      "the_vault:shamanic": 1
     },
 
     "the_vault:baguette": {

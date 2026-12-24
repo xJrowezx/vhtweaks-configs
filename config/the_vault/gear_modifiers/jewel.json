@@ -17,21 +17,11 @@
             "value": {
               "min": 8.0,
               "max": 8.0,
-              "step": 0.0
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
-              "min": 8.1,
-              "max": 10.0,
               "step": 0.1
             }
           },
           {
-            "minLevel": 102,
+            "minLevel": 101,
             "maxLevel": -1,
             "weight": 100,
             "value": {
@@ -61,16 +51,6 @@
             "maxLevel": -1,
             "weight": 100,
             "value": {
-              "min": 801,
-              "max": 1100,
-              "step": 1
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
               "min": 1101,
               "max": 1300,
               "step": 1
@@ -89,21 +69,11 @@
             "value": {
               "min": 0.05,
               "max": 0.05,
-              "step": 0.0
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
-              "min": 0.051,
-              "max": 0.06,
               "step": 0.001
             }
           },
           {
-            "minLevel": 102,
+            "minLevel": 101,
             "maxLevel": -1,
             "weight": 100,
             "value": {
@@ -120,26 +90,16 @@
         "tiers": [
           {
             "minLevel": 0,
-            "maxLevel": 64,
+            "maxLevel": -1,
             "weight": 100,
             "value": {
               "min": 0.03,
               "max": 0.03,
-              "step": 0.00
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 80,
-            "value": {
-              "min": 0.031,
-              "max": 0.04,
               "step": 0.001
             }
           },
           {
-            "minLevel": 102,
+            "minLevel": 101,
             "maxLevel": -1,
             "weight": 80,
             "value": {
@@ -156,26 +116,16 @@
         "tiers": [
           {
             "minLevel": 0,
-            "maxLevel": 64,
+            "maxLevel": -1,
             "weight": 100,
             "value": {
               "min": 0.03,
               "max": 0.03,
-              "step": 0.00
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
-              "min": 0.031,
-              "max": 0.04,
               "step": 0.001
             }
           },
           {
-            "minLevel": 102,
+            "minLevel": 101,
             "maxLevel": -1,
             "weight": 100,
             "value": {
@@ -214,21 +164,11 @@
             "value": {
               "min": 0.1,
               "max": 0.1,
-              "step": 0.00
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
-              "min": 0.10,
-              "max": 0.12,
               "step": 0.01
             }
           },
           {
-            "minLevel": 102,
+            "minLevel": 101,
             "maxLevel": -1,
             "weight": 100,
             "value": {
@@ -258,16 +198,6 @@
             "maxLevel": -1,
             "weight": 100,
             "value": {
-              "min": 0.26,
-              "max": 0.4,
-              "step": 0.01
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
               "min": 0.41,
               "max": 0.6,
               "step": 0.01
@@ -280,27 +210,17 @@
         "identifier": "the_vault:mod_reach",
         "tiers": [
           {
-            "minLevel": 15,
+            "minLevel": 0,
             "maxLevel": -1,
             "weight": 100,
             "value": {
-              "min": 0.4,
-              "max": 0.4,
-              "step": 0.00
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 100,
-            "value": {
-              "min": 0.8,
-              "max": 1.0,
+              "min": 0.5,
+              "max": 0.5,
               "step": 0.01
             }
           },
           {
-            "minLevel": 102,
+            "minLevel": 101,
             "maxLevel": -1,
             "weight": 100,
             "value": {
@@ -314,6 +234,7 @@
       { "attribute": "the_vault:hammer_size",
         "group": "ModReach",
         "identifier": "the_vault:hammer_size",
+        "rollWeight": 10,
         "tags": [
           "noLegendary"
         ],
@@ -321,30 +242,10 @@
           {
             "minLevel": 0,
             "maxLevel": -1,
-            "weight": 2,
+            "weight": 20,
             "value": {
               "min": 1,
               "max": 1,
-              "step": 1
-            }
-          },
-          {
-            "minLevel": 101,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "min": 2,
-              "max": 2,
-              "step": 1
-            }
-          },
-          {
-            "minLevel": 102,
-            "maxLevel": -1,
-            "weight": 1,
-            "value": {
-              "min": 2,
-              "max": 2,
               "step": 1
             }
           }

@@ -4489,7 +4489,7 @@
                   "color": "$lightgray"
                 },
                 {
-                  "text": "Blast Wave",
+                  "text": "Shockwave",
                   "color": "$name"
                 },
                 {
@@ -4637,7 +4637,7 @@
         },
         {
           "value": {
-            "name": "Tremor Cage",
+            "name": "Big Boom Cage",
             "abilities": [
               {
                 "id": "Dash_Base",
@@ -4656,7 +4656,7 @@
                 }
               },
               {
-                "id": "Earthquake_Tremor",
+                "id": "Earthquake_Big_Boom",
                 "level": {
                   "min": 4,
                   "max": 8,
@@ -4733,11 +4733,11 @@
             "description": {
               "description": [
                 {
-                  "text": "Tremor",
+                  "text": "Big Boom",
                   "color": "$name"
                 },
                 {
-                  "text": " repeatedly stuns groups inside a controlled fight. ",
+                  "text": " drops a huge TNT into a controlled fight. ",
                   "color": "$lightgray"
                 },
                 {
@@ -4753,7 +4753,7 @@
                   "color": "$name"
                 },
                 {
-                  "text": " keeps them stacked for the next shock.",
+                  "text": " keeps them stacked for the blast.",
                   "color": "$lightgray"
                 }
               ]
@@ -4875,7 +4875,7 @@
                   "color": "$lightgray"
                 },
                 {
-                  "text": "Blast Wave",
+                  "text": "Shockwave",
                   "color": "$name"
                 },
                 {
@@ -10046,7 +10046,7 @@
                   "color": "$lightgray"
                 },
                 {
-                  "text": "Blast Wave",
+                  "text": "Shockwave",
                   "color": "$name"
                 },
                 {
@@ -10194,7 +10194,7 @@
         },
         {
           "value": {
-            "name": "Tremor Cage",
+            "name": "Big Boom Cage",
             "abilities": [
               {
                 "id": "Dash_Base",
@@ -10213,7 +10213,7 @@
                 }
               },
               {
-                "id": "Earthquake_Tremor",
+                "id": "Earthquake_Big_Boom",
                 "level": {
                   "min": 8,
                   "max": 14,
@@ -10290,11 +10290,11 @@
             "description": {
               "description": [
                 {
-                  "text": "Tremor",
+                  "text": "Big Boom",
                   "color": "$name"
                 },
                 {
-                  "text": " repeatedly stuns groups inside a controlled fight. ",
+                  "text": " drops a huge TNT into a controlled fight. ",
                   "color": "$lightgray"
                 },
                 {
@@ -10310,7 +10310,7 @@
                   "color": "$name"
                 },
                 {
-                  "text": " keeps them stacked for the next shock.",
+                  "text": " keeps them stacked for the blast.",
                   "color": "$lightgray"
                 }
               ]
@@ -10432,7 +10432,7 @@
                   "color": "$lightgray"
                 },
                 {
-                  "text": "Blast Wave",
+                  "text": "Shockwave",
                   "color": "$name"
                 },
                 {

@@ -4667,6 +4667,11 @@
       "id": "the_vault:vault/rooms/ancient_wendarr_rooms",
       "name": "Ancient Wendarr Rooms",
       "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ancient_wendarr_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/decor/treasure/secret",
+      "name": "Treasure Secret",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/decor/treasure/secret.json"
     }
   ]
 }

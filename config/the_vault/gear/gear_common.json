@@ -22,7 +22,10 @@
       "max": 280
     }
   },
-  "swapCooldown": 200,
+  "swapCooldown": 100,
+  "swapCooldownOverrides": {
+    "minecraft:elytra": 400
+  },
   "swapItems": {
     "FEET": [
       "the_vault:boots"

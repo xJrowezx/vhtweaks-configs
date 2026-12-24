@@ -62,7 +62,10 @@
           "icon": "the_vault:gui/abilities/mega_jump"
         },
         "Mega_Jump_Break_Down": {
-          "icon": "the_vault:gui/abilities/mega_jump_break_down"
+          "icon": "the_vault:gui/abilities/mega_jump_springboard"
+        },
+        "Mega_Jump_Hangtime": {
+          "icon": "the_vault:gui/abilities/mega_jump_hangtime"
         },
         "Levitate": {
           "icon": "the_vault:gui/abilities/levitate"
@@ -81,6 +84,9 @@
         },
         "Nova_Dot": {
           "icon": "the_vault:gui/abilities/nova_dot"
+        },
+        "Nova_Burn": {
+          "icon": "the_vault:gui/abilities/nova_burn"
         }
       }
     },
@@ -158,7 +164,7 @@
     },
     "Empower": {
       "x": 70,
-      "y": 144,
+      "y": 134,
       "specializationStyles": {
         "Empower_Base": {
           "icon": "the_vault:gui/abilities/empower"
@@ -168,6 +174,9 @@
         },
         "Empower_Slowness_Aura": {
           "icon": "the_vault:gui/abilities/empower_entropy"
+        },
+        "Empower_Fire_Aura": {
+          "icon": "the_vault:gui/abilities/empower_immolation"
         }
       }
     },
@@ -188,7 +197,7 @@
     },
     "Totem": {
       "x": 105,
-      "y": 144,
+      "y": 134,
       "specializationStyles": {
         "Totem_Base": {
           "icon": "the_vault:gui/abilities/totem"
@@ -206,7 +215,7 @@
     },
     "Rampage": {
       "x": 175,
-      "y": 144,
+      "y": 134,
       "specializationStyles": {
         "Rampage_Base": {
           "icon": "the_vault:gui/abilities/rampage"
@@ -239,7 +248,7 @@
     },
     "Smite": {
       "x": 35,
-      "y": 144,
+      "y": 134,
       "specializationStyles": {
         "Smite_Base": {
           "icon": "the_vault:gui/abilities/smite_hand2"
@@ -254,7 +263,7 @@
     },
     "Shell": {
       "x": 140,
-      "y": 144,
+      "y": 134,
       "specializationStyles": {
         "Shell_Base": {
           "icon": "the_vault:gui/abilities/shell"
@@ -283,14 +292,14 @@
       }
     },
     "Storm_Arrow": {
-      "x": 0,
-      "y": 275,
+      "x": 385,
+      "y": 17,
       "specializationStyles": {
         "Storm_Arrow_Base": {
           "icon": "the_vault:gui/abilities/thunderstorm"
         },
-        "Storm_Arrow_Blizzard": {
-          "icon": "the_vault:gui/abilities/blizzard"
+        "Storm_Arrow_Meteor": {
+          "icon": "the_vault:gui/abilities/meteor_arrow"
         }
       }
     },
@@ -303,12 +312,15 @@
         },
         "Ice_Bolt_Blast": {
           "icon": "the_vault:gui/abilities/ice_blast"
+        },
+        "Shard_Blizzard": {
+          "icon": "the_vault:gui/abilities/blizzard_shard"
         }
       }
     },
     "Battle_Cry": {
       "x": 0,
-      "y": 144,
+      "y": 134,
       "specializationStyles": {
         "Battle_Cry_Base": {
           "icon": "the_vault:gui/abilities/battle_cry"
@@ -383,7 +395,7 @@
     },
     "Necromancy": {
       "x": 210,
-      "y": 144,
+      "y": 134,
       "specializationStyles": {
         "Necromancy_Base": {
           "icon": "the_vault:gui/abilities/necromancy"
@@ -397,7 +409,7 @@
       }
     },
     "Blade_Frenzy": {
-      "x": 385,
+      "x": 420,
       "y": 17,
       "specializationStyles": {
         "Blade_Frenzy_Base": {
@@ -474,16 +486,7 @@
         }
       },
       "x": -15,
-      "y": 107
-    },
-    {
-      "label": {
-        "description": {
-          "text": "Ultimate"
-        }
-      },
-      "x": -15,
-      "y": 238
+      "y": 97
     }
   ],
   "lines": [
@@ -517,28 +520,28 @@
     },
     {
       "x": -20,
-      "y": 117,
+      "y": 107,
       "width": 100,
       "height": 1,
       "color": 13355979
     },
     {
       "x": -20,
-      "y": 117,
+      "y": 107,
       "width": 1,
       "height": 50,
       "color": 13355979
     },
     {
       "x": -20,
-      "y": 248,
+      "y": 238,
       "width": 100,
       "height": 1,
       "color": 13355979
     },
     {
       "x": -20,
-      "y": 248,
+      "y": 238,
       "width": 1,
       "height": 50,
       "color": 13355979

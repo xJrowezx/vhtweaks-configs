@@ -213,6 +213,76 @@
       },
       {
         "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:battlestaff",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:trident",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:rang",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:loot_sack",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:plushie",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
         "weight": 45,
         "itemStack": {
           "item": "the_vault:vault_crate_bounty",
@@ -1033,6 +1103,76 @@
         "type": "item",
         "weight": 20,
         "itemStack": {
+          "item": "the_vault:battlestaff",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:trident",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:rang",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:loot_sack",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:plushie",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
           "item": "the_vault:helmet",
           "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
         },
@@ -1159,6 +1299,76 @@
         "type": "item",
         "weight": 20,
         "itemStack": {
+          "item": "the_vault:battlestaff",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:trident",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:rang",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:loot_sack",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:plushie",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 49,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
           "item": "the_vault:helmet",
           "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
         },
@@ -1276,6 +1486,71 @@
         "type": "item",
         "weight": 20,
         "itemStack": {
+          "item": "the_vault:battlestaff",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:trident",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:rang",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:loot_sack",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:plushie",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
           "item": "the_vault:helmet",
           "nbt": "{\"the_vault:gear_roll_type\":\"Common\",\"the_vault:is_legendary\":\"true\"}"
         },
@@ -1381,6 +1656,71 @@
         "weight": 20,
         "itemStack": {
           "item": "the_vault:focus",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:battlestaff",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:trident",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:rang",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:loot_sack",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Common\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:plushie",
           "nbt": "{\"the_vault:gear_roll_type\":\"Common\",\"the_vault:is_legendary\":\"true\"}"
         },
         "minAmount": 1,
@@ -1405,39 +1745,12 @@
       },
       {
         "type": "item",
-        "weight": 360,
+        "weight": 1080,
         "itemStack": {
-          "item": "the_vault:booster_pack",
-          "nbt": "{id:\"the_vault:resource_pack\"}"
+          "item": "the_vault:card_juice"
         },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 360,
-        "itemStack": {
-          "item": "the_vault:booster_pack",
-          "nbt": "{id:\"the_vault:stat_pack\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 360,
-        "itemStack": {
-          "item": "the_vault:booster_pack",
-          "nbt": "{id:\"the_vault:evolution_pack\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
+        "minAmount": 3,
+        "maxAmount": 6,
         "minLevel": 50,
         "maxLevel": -1,
         "minGreedTier": 0
@@ -1774,6 +2087,71 @@
         "type": "item",
         "weight": 40,
         "itemStack": {
+          "item": "the_vault:battlestaff",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Omega\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:trident",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Omega\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:rang",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Omega\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:loot_sack",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Omega\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:plushie",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Omega\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 0,
+        "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
           "item": "the_vault:helmet",
           "nbt": "{\"the_vault:gear_roll_type\":\"Chaotic\"}"
         },
@@ -1898,6 +2276,76 @@
       },
       {
         "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:battlestaff",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Chaotic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 20,
+        "maxLevel": -1,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:trident",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Chaotic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 20,
+        "maxLevel": -1,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:rang",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Chaotic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 20,
+        "maxLevel": -1,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:loot_sack",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Chaotic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 20,
+        "maxLevel": -1,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
+        "weight": 40,
+        "itemStack": {
+          "item": "the_vault:plushie",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Chaotic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 20,
+        "maxLevel": -1,
+        "minGreedTier": 0,
+        "identified": true
+      },
+      {
+        "type": "item",
         "weight": 20,
         "itemStack": {
           "item": "the_vault:helmet",
@@ -2005,6 +2453,71 @@
         "weight": 20,
         "itemStack": {
           "item": "the_vault:focus",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:battlestaff",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:trident",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:rang",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:loot_sack",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Rare\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:plushie",
           "nbt": "{\"the_vault:gear_roll_type\":\"Rare\",\"the_vault:is_legendary\":\"true\"}"
         },
         "minAmount": 1,
@@ -2031,7 +2544,7 @@
         "weight": 360,
         "itemStack": {
           "item": "the_vault:booster_pack",
-          "nbt": "{id:\"the_vault:arcane_pack\"}"
+          "nbt": "{id:\"the_vault:shiny_pack\"}"
         },
         "minAmount": 1,
         "maxAmount": 1,
@@ -2114,166 +2627,10 @@
       },
       {
         "type": "item",
-        "weight": 60,
-        "itemStack": {
-          "item": "the_vault:card_deck",
-          "nbt": "{id:\"cake\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 60,
-        "itemStack": {
-          "item": "the_vault:card_deck",
-          "nbt": "{id:\"skull\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 60,
-        "itemStack": {
-          "item": "the_vault:card_deck",
-          "nbt": "{id:\"idona\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 60,
-        "itemStack": {
-          "item": "the_vault:card_deck",
-          "nbt": "{id:\"velara\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 60,
-        "itemStack": {
-          "item": "the_vault:card_deck",
-          "nbt": "{id:\"wendarr\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 60,
-        "itemStack": {
-          "item": "the_vault:card_deck",
-          "nbt": "{id:\"tenos\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 50,
+        "weight": 350,
         "itemStack": {
           "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"shiny\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 50,
-        "itemStack": {
-          "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"crimson\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 50,
-        "itemStack": {
-          "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"azure\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 50,
-        "itemStack": {
-          "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"viridian\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 50,
-        "itemStack": {
-          "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"golden\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 50,
-        "itemStack": {
-          "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"harvest\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 50,
-        "itemStack": {
-          "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"fortune\"}"
+          "nbt": "{Modifier:\"@bounty_epic\"}"
         },
         "minAmount": 1,
         "maxAmount": 1,
@@ -2404,6 +2761,7 @@
         "maxLevel": -1,
         "minGreedTier": 0
       },
+
       {
         "type": "item",
         "weight": 11,
@@ -2861,6 +3219,47 @@
       },
       {
         "type": "item",
+        "weight": 11,
+        "itemStack": {
+          "item": "the_vault:axe",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Unique\",\"the_vault:gear_unique_pool\":\"the_vault:the_last_torch\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 11,
+        "itemStack": {
+          "item": "the_vault:boots",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Unique\",\"the_vault:gear_unique_pool\":\"the_vault:hushsteps\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 11,
+        "itemStack": {
+          "item": "the_vault:focus",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Unique\",\"the_vault:gear_unique_pool\":\"the_vault:shamanic\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+
+
+      {
+        "type": "item",
         "weight": 20,
         "itemStack": {
           "item": "the_vault:helmet",
@@ -2978,6 +3377,71 @@
       },
       {
         "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:battlestaff",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:trident",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:rang",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:loot_sack",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 20,
+        "itemStack": {
+          "item": "the_vault:plushie",
+          "nbt": "{\"the_vault:gear_roll_type\":\"Epic\",\"the_vault:is_legendary\":\"true\"}"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
         "weight": 360,
         "itemStack": {
           "item": "the_vault:omega_pog"
@@ -2992,14 +3456,14 @@
         "type": "item",
         "weight": 360,
         "itemStack": {
-          "item": "the_vault:booster_pack",
-          "nbt": "{id:\"the_vault:mega_greed_pack\"}"
+          "item": "the_vault:deck_socket",
+          "nbt": "{Modifier:\"@greed_core\"}"
         },
         "minAmount": 1,
         "maxAmount": 1,
         "minLevel": 100,
         "maxLevel": -1,
-        "minGreedTier": 6
+        "minGreedTier": 10
       },
       {
         "type": "item",
@@ -3029,49 +3493,10 @@
       },
       {
         "type": "item",
-        "weight": 90,
+        "weight": 360,
         "itemStack": {
           "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"steadfast\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 90,
-        "itemStack": {
-          "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"equilibrium\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 90,
-        "itemStack": {
-          "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"pure\"}"
-        },
-        "minAmount": 1,
-        "maxAmount": 1,
-        "minLevel": 50,
-        "maxLevel": -1,
-        "minGreedTier": 0
-      },
-      {
-        "type": "item",
-        "weight": 90,
-        "itemStack": {
-          "item": "the_vault:deck_socket",
-          "nbt": "{Modifier:\"empyreal\"}"
+          "nbt": "{Modifier:\"@bounty_omega\"}"
         },
         "minAmount": 1,
         "maxAmount": 1,

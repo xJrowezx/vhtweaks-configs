@@ -105,6 +105,7 @@
         {"value": {"id": "thermal:machine_chiller", "amountMin": 1, "amountMax": 1}, "weight": 40},
         {"value": {"id": "thermal:device_collector", "amountMin": 1, "amountMax": 1}, "weight": 40},
         {"value": {"id": "thermal:device_rock_gen", "amountMin": 1, "amountMax": 1}, "weight": 40},
+        {"value": {"id": "thermal:machine_sawmill", "amountMin": 1, "amountMax": 1}, "weight": 40},
         {"value": {"id": "thermal:upgrade_augment_1", "amountMin": 1, "amountMax": 1}, "weight": 40},
         {"value": {"id": "thermal:upgrade_augment_2", "amountMin": 1, "amountMax": 1}, "weight": 20},
         {"value": {"id": "thermal:upgrade_augment_3", "amountMin": 1, "amountMax": 1}, "weight": 10}

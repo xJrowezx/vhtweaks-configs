@@ -6,16 +6,10 @@
           "value": {
             "items": [
               {
+                "item": "minecraft:stone"
+              },
+              {
                 "item": "minecraft:cobblestone"
-              },
-              {
-                "item": "minecraft:diorite"
-              },
-              {
-                "item": "minecraft:andesite"
-              },
-              {
-                "item": "minecraft:granite"
               }
             ],
             "amount": {
@@ -24,7 +18,25 @@
             },
             "scale": 1.0
           },
-          "weight": 32
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:deepslate"
+              },
+              {
+                "item": "minecraft:cobbled_deepslate"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
         },
         {
           "value": {
@@ -37,6 +49,1108 @@
               },
               {
                 "item": "regions_unexplored:plains_dirt"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "misc": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:coal"
+              },
+              {
+                "item": "minecraft:charcoal"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 8
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:iron_ingot"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:copper_ingot"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 8
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "10": {
+      "resource": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:stone"
+              },
+              {
+                "item": "minecraft:cobblestone"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:deepslate"
+              },
+              {
+                "item": "minecraft:cobbled_deepslate"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:dirt"
+              },
+              {
+                "item": "regions_unexplored:forest_dirt"
+              },
+              {
+                "item": "regions_unexplored:plains_dirt"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 2
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "mob": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:porkchop"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:beef"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:chicken"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "farmable": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:wheat"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 2
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:carrot"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:potato"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "misc": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:coal"
+              },
+              {
+                "item": "minecraft:charcoal"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 8
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:iron_ingot"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 8
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:copper_ingot"
+              }
+            ],
+            "amount": {
+              "min": 4,
+              "max": 32
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "20": {
+      "resource": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:stone"
+              },
+              {
+                "item": "minecraft:cobblestone"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 6
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:deepslate"
+              },
+              {
+                "item": "minecraft:cobbled_deepslate"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 5
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:dirt"
+              },
+              {
+                "item": "regions_unexplored:forest_dirt"
+              },
+              {
+                "item": "regions_unexplored:plains_dirt"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "mob": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:porkchop"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:beef"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:chicken"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "farmable": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:wheat"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 2
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:carrot"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 5
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:potato"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 5
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "misc": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:coal"
+              },
+              {
+                "item": "minecraft:charcoal"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 8
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:iron_ingot"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 8
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:copper_ingot"
+              }
+            ],
+            "amount": {
+              "min": 4,
+              "max": 32
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "50": {
+      "resource": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:stone"
+              },
+              {
+                "item": "minecraft:cobblestone"
+              }
+            ],
+            "amount": {
+              "min": 4,
+              "max": 12
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:deepslate"
+              },
+              {
+                "item": "minecraft:cobbled_deepslate"
+              }
+            ],
+            "amount": {
+              "min": 2,
+              "max": 16
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:dirt"
+              },
+              {
+                "item": "regions_unexplored:forest_dirt"
+              },
+              {
+                "item": "regions_unexplored:plains_dirt"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "mob": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:porkchop"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:beef"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:chicken"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "farmable": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:wheat"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 2
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:carrot"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:potato"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "misc": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:coal"
+              },
+              {
+                "item": "minecraft:charcoal"
+              }
+            ],
+            "amount": {
+              "min": 2,
+              "max": 8
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:iron_ingot"
+              }
+            ],
+            "amount": {
+              "min": 8,
+              "max": 12
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:copper_ingot"
+              }
+            ],
+            "amount": {
+              "min": 4,
+              "max": 32
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "75": {
+      "resource": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:stone"
+              },
+              {
+                "item": "minecraft:cobblestone"
+              }
+            ],
+            "amount": {
+              "min": 4,
+              "max": 12
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:deepslate"
+              },
+              {
+                "item": "minecraft:cobbled_deepslate"
+              }
+            ],
+            "amount": {
+              "min": 2,
+              "max": 16
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:dirt"
+              },
+              {
+                "item": "regions_unexplored:forest_dirt"
+              },
+              {
+                "item": "regions_unexplored:plains_dirt"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "mob": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:porkchop"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:beef"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:chicken"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "farmable": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:wheat"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 2
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:carrot"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:potato"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "misc": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:coal"
+              },
+              {
+                "item": "minecraft:charcoal"
+              }
+            ],
+            "amount": {
+              "min": 3,
+              "max": 10
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:iron_ingot"
+              }
+            ],
+            "amount": {
+              "min": 12,
+              "max": 20
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:copper_ingot"
+              }
+            ],
+            "amount": {
+              "min": 4,
+              "max": 32
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "90": {
+      "resource": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:stone"
+              },
+              {
+                "item": "minecraft:cobblestone"
+              }
+            ],
+            "amount": {
+              "min": 4,
+              "max": 12
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:deepslate"
+              },
+              {
+                "item": "minecraft:cobbled_deepslate"
+              }
+            ],
+            "amount": {
+              "min": 2,
+              "max": 16
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:dirt"
+              },
+              {
+                "item": "regions_unexplored:forest_dirt"
+              },
+              {
+                "item": "regions_unexplored:plains_dirt"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "mob": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:porkchop"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:beef"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:chicken"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "farmable": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:wheat"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 2
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:carrot"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:potato"
+              }
+            ],
+            "amount": {
+              "min": 1,
+              "max": 4
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ],
+      "misc": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:coal"
+              },
+              {
+                "item": "minecraft:charcoal"
+              }
+            ],
+            "amount": {
+              "min": 4,
+              "max": 10
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:iron_ingot"
+              }
+            ],
+            "amount": {
+              "min": 14,
+              "max": 22
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        },
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:copper_ingot"
+              }
+            ],
+            "amount": {
+              "min": 4,
+              "max": 32
+            },
+            "scale": 1.0
+          },
+          "weight": 1
+        }
+      ]
+    }
+  },
+  "EXOTIC_LEVELS": {
+    "0": {
+      "resource": [
+        {
+          "value": {
+            "items": [
+              {
+                "item": "minecraft:diorite"
+              },
+              {
+                "item": "minecraft:andesite"
+              },
+              {
+                "item": "minecraft:granite"
               }
             ],
             "amount": {
@@ -83,73 +1197,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_leaves"
-              },
-              {
-                "item": "minecraft:spruce_leaves"
-              },
-              {
-                "item": "minecraft:birch_leaves"
-              },
-              {
-                "item": "minecraft:jungle_leaves"
-              },
-              {
-                "item": "minecraft:acacia_leaves"
-              },
-              {
-                "item": "minecraft:dark_oak_leaves"
-              },
-              {
-                "item": "minecraft:azalea_leaves"
-              },
-              {
-                "item": "minecraft:flowering_azalea_leaves"
-              },
-              {
-                "item": "ecologics:coconut_leaves"
-              },
-              {
-                "item": "ecologics:walnut_leaves"
-              },
-              { "item": "the_vault:velara_leaves" },
-              { "item": "twigs:bamboo_leaves" },
-              { "item": "quark:red_blossom_leaves" },
-              { "item": "quark:yellow_blossom_leaves" },
-              { "item": "quark:pink_blossom_leaves" },
-              { "item": "quark:orange_blossom_leaves" },
-              { "item": "quark:lavender_blossom_leaves" },
-              { "item": "quark:blue_blossom_leaves" },
-              { "item": "architects_palette:twisted_leaves" },
-              { "item": "regions_unexplored:willow_leaves" },
-              { "item": "regions_unexplored:redwood_leaves" },
-              { "item": "regions_unexplored:palm_leaves" },
-              { "item": "regions_unexplored:mauve_leaves" },
-              { "item": "regions_unexplored:orange_maple_leaves" },
-              { "item": "regions_unexplored:larch_leaves" },
-              { "item": "regions_unexplored:red_cherry_leaves" },
-              { "item": "regions_unexplored:pink_cherry_leaves" },
-              { "item": "regions_unexplored:cypress_leaves" },
-              { "item": "regions_unexplored:dead_pine_leaves" },
-              { "item": "regions_unexplored:joshua_leaves" },
-              { "item": "regions_unexplored:cherry_leaves" },
-              { "item": "regions_unexplored:baobab_leaves" },
-              { "item": "regions_unexplored:bamboo_leaves" },
-              { "item": "regions_unexplored:silver_birch_leaves" },
-              { "item": "regions_unexplored:alpha_leaves" },
-              { "item": "regions_unexplored:pine_leaves" },
-              { "item": "regions_unexplored:maple_leaves" },
-              { "item": "regions_unexplored:dead_leaves" },
-              { "item": "regions_unexplored:eucalyptus_leaves" },
-              { "item": "regions_unexplored:flowering_leaves" },
-              { "item": "regions_unexplored:apple_oak_leaves" },
-              { "item": "regions_unexplored:red_maple_leaves" },
-              { "item": "regions_unexplored:white_cherry_leaves" },
-              { "item": "regions_unexplored:golden_larch_leaves" },
-              { "item": "regions_unexplored:blackwood_leaves" }
-            ],
+            "items": [{ "item": "the_vault:velara_leaves" }, { "item": "twigs:bamboo_leaves" }],
+            "tags": ["minecraft:leaves"],
             "amount": {
               "min": 1,
               "max": 3
@@ -164,7 +1213,7 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:iron_ingot"
+                "item": "minecraft:gold_ingot"
               }
             ],
             "amount": {
@@ -179,12 +1228,12 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:copper_ingot"
+                "item": "minecraft:redstone"
               }
             ],
             "amount": {
               "min": 1,
-              "max": 8
+              "max": 4
             },
             "scale": 1.0
           },
@@ -194,10 +1243,7 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:coal"
-              },
-              {
-                "item": "minecraft:charcoal"
+                "item": "minecraft:lapis_lazuli"
               }
             ],
             "amount": {
@@ -212,81 +1258,6 @@
     },
     "10": {
       "resource": [
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:cobblestone"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 48
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:diorite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 2
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:andesite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 2
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:granite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 2
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:stone"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 3
-            },
-            "scale": 1.0
-          },
-          "weight": 32
-        },
         {
           "value": {
             "items": [
@@ -324,13 +1295,13 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:dirt"
+                "item": "minecraft:diorite"
               },
               {
-                "item": "regions_unexplored:forest_dirt"
+                "item": "minecraft:andesite"
               },
               {
-                "item": "regions_unexplored:plains_dirt"
+                "item": "minecraft:granite"
               }
             ],
             "amount": {
@@ -343,71 +1314,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_log"
-              },
-              {
-                "item": "minecraft:spruce_log"
-              },
-              {
-                "item": "minecraft:birch_log"
-              },
-              {
-                "item": "minecraft:jungle_log"
-              },
-              {
-                "item": "minecraft:acacia_log"
-              },
-              {
-                "item": "minecraft:dark_oak_log"
-              },
-              {
-                "item": "regions_unexplored:alpha_log"
-              },
-              {
-                "item": "regions_unexplored:larch_log"
-              },
-              {
-                "item": "regions_unexplored:baobab_log"
-              },
-              {
-                "item": "regions_unexplored:eucalyptus_log"
-              },
-              {
-                "item": "regions_unexplored:cherry_log"
-              },
-              {
-                "item": "regions_unexplored:dead_log"
-              },
-              {
-                "item": "regions_unexplored:mauve_log"
-              },
-              {
-                "item": "regions_unexplored:redwood_log"
-              },
-              {
-                "item": "regions_unexplored:blackwood_log"
-              },
-              {
-                "item": "regions_unexplored:cypress_log"
-              },
-              {
-                "item": "regions_unexplored:joshua_log"
-              },
-              {
-                "item": "regions_unexplored:maple_log"
-              },
-              {
-                "item": "regions_unexplored:willow_log"
-              },
-              {
-                "item": "regions_unexplored:palm_log"
-              },
-              {
-                "item": "regions_unexplored:pine_log"
-              }
-            ],
+            "tags": ["minecraft:logs"],
+            "exclude": ["#decorative_blocks:beams"],
             "amount": {
               "min": 1,
               "max": 2
@@ -433,56 +1341,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_wool"
-              },
-              {
-                "item": "minecraft:orange_wool"
-              },
-              {
-                "item": "minecraft:magenta_wool"
-              },
-              {
-                "item": "minecraft:light_blue_wool"
-              },
-              {
-                "item": "minecraft:yellow_wool"
-              },
-              {
-                "item": "minecraft:lime_wool"
-              },
-              {
-                "item": "minecraft:pink_wool"
-              },
-              {
-                "item": "minecraft:gray_wool"
-              },
-              {
-                "item": "minecraft:light_gray_wool"
-              },
-              {
-                "item": "minecraft:cyan_wool"
-              },
-              {
-                "item": "minecraft:purple_wool"
-              },
-              {
-                "item": "minecraft:blue_wool"
-              },
-              {
-                "item": "minecraft:brown_wool"
-              },
-              {
-                "item": "minecraft:green_wool"
-              },
-              {
-                "item": "minecraft:red_wool"
-              },
-              {
-                "item": "minecraft:black_wool"
-              }
-            ],
+            "tags": ["minecraft:wool"],
             "amount": {
               "min": 1,
               "max": 2
@@ -631,59 +1490,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_terracotta"
-              },
-              {
-                "item": "minecraft:orange_terracotta"
-              },
-              {
-                "item": "minecraft:magenta_terracotta"
-              },
-              {
-                "item": "minecraft:light_blue_terracotta"
-              },
-              {
-                "item": "minecraft:yellow_terracotta"
-              },
-              {
-                "item": "minecraft:lime_terracotta"
-              },
-              {
-                "item": "minecraft:pink_terracotta"
-              },
-              {
-                "item": "minecraft:gray_terracotta"
-              },
-              {
-                "item": "minecraft:light_gray_terracotta"
-              },
-              {
-                "item": "minecraft:cyan_terracotta"
-              },
-              {
-                "item": "minecraft:purple_terracotta"
-              },
-              {
-                "item": "minecraft:blue_terracotta"
-              },
-              {
-                "item": "minecraft:brown_terracotta"
-              },
-              {
-                "item": "minecraft:green_terracotta"
-              },
-              {
-                "item": "minecraft:red_terracotta"
-              },
-              {
-                "item": "minecraft:black_terracotta"
-              },
-              {
-                "item": "minecraft:terracotta"
-              }
-            ],
+            "tags": ["minecraft:terracotta"],
             "amount": {
               "min": 1,
               "max": 3
@@ -691,24 +1498,6 @@
             "scale": 1.0
           },
           "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:deepslate"
-              },
-              {
-                "item": "minecraft:cobbled_deepslate"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 32
         },
         {
           "value": {
@@ -821,51 +1610,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:porkchop"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:beef"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:chicken"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:rabbit"
               }
             ],
@@ -939,56 +1683,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_dye"
-              },
-              {
-                "item": "minecraft:orange_dye"
-              },
-              {
-                "item": "minecraft:magenta_dye"
-              },
-              {
-                "item": "minecraft:light_blue_dye"
-              },
-              {
-                "item": "minecraft:yellow_dye"
-              },
-              {
-                "item": "minecraft:lime_dye"
-              },
-              {
-                "item": "minecraft:pink_dye"
-              },
-              {
-                "item": "minecraft:gray_dye"
-              },
-              {
-                "item": "minecraft:light_gray_dye"
-              },
-              {
-                "item": "minecraft:cyan_dye"
-              },
-              {
-                "item": "minecraft:purple_dye"
-              },
-              {
-                "item": "minecraft:blue_dye"
-              },
-              {
-                "item": "minecraft:brown_dye"
-              },
-              {
-                "item": "minecraft:green_dye"
-              },
-              {
-                "item": "minecraft:red_dye"
-              },
-              {
-                "item": "minecraft:black_dye"
-              }
-            ],
+            "tags": ["forge:dyes"],
+            "exclude": ["mekanism:dust_sulfur"],
             "amount": {
               "min": 1,
               "max": 4
@@ -1078,36 +1774,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:carrot"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:potato"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:poisonous_potato"
               }
             ],
@@ -1136,62 +1802,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:wheat"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 2
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_leaves"
-              },
-              {
-                "item": "minecraft:spruce_leaves"
-              },
-              {
-                "item": "minecraft:birch_leaves"
-              },
-              {
-                "item": "minecraft:jungle_leaves"
-              },
-              {
-                "item": "minecraft:acacia_leaves"
-              },
-              {
-                "item": "minecraft:dark_oak_leaves"
-              },
-              {
-                "item": "minecraft:azalea_leaves"
-              },
-              {
-                "item": "minecraft:flowering_azalea_leaves"
-              },
-              {
-                "item": "ecologics:coconut_leaves"
-              },
-              {
-                "item": "ecologics:walnut_leaves"
-              },
-              { "item": "the_vault:velara_leaves" },
-              { "item": "twigs:bamboo_leaves" },
-              { "item": "quark:red_blossom_leaves" },
-              { "item": "quark:yellow_blossom_leaves" },
-              { "item": "quark:pink_blossom_leaves" },
-              { "item": "quark:orange_blossom_leaves" },
-              { "item": "quark:lavender_blossom_leaves" },
-              { "item": "quark:blue_blossom_leaves" },
-              { "item": "architects_palette:twisted_leaves" }
-            ],
+            "items": [{ "item": "the_vault:velara_leaves" }, { "item": "twigs:bamboo_leaves" }],
+            "tags": ["minecraft:leaves"],
             "amount": {
               "min": 1,
               "max": 3
@@ -1479,7 +2091,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -1494,22 +2106,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:iron_ingot"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 8
-            },
-            "scale": 1.0
-          },
-          "weight": 24
+          "weight": 32
         },
         {
           "value": {
@@ -1524,7 +2121,7 @@
             },
             "scale": 1.0
           },
-          "weight": 10
+          "weight": 20
         },
         {
           "value": {
@@ -1539,7 +2136,7 @@
             },
             "scale": 1.0
           },
-          "weight": 12
+          "weight": 24
         },
         {
           "value": {
@@ -1554,40 +2151,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:copper_ingot"
-              }
-            ],
-            "amount": {
-              "min": 4,
-              "max": 32
-            },
-            "scale": 1.0
-          },
           "weight": 32
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:coal"
-              },
-              {
-                "item": "minecraft:charcoal"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 8
-            },
-            "scale": 1.0
-          },
-          "weight": 24
         },
         {
           "value": {
@@ -1602,7 +2166,7 @@
             },
             "scale": 1.0
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -1617,7 +2181,7 @@
             },
             "scale": 1.0
           },
-          "weight": 6
+          "weight": 12
         },
         {
           "value": {
@@ -1632,87 +2196,12 @@
             },
             "scale": 0.8
           },
-          "weight": 2
+          "weight": 4
         }
       ]
     },
     "20": {
       "resource": [
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:cobblestone"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 6
-            },
-            "scale": 1.0
-          },
-          "weight": 48
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:diorite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:andesite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:granite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:stone"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 32
-        },
         {
           "value": {
             "items": [
@@ -1750,13 +2239,13 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:dirt"
+                "item": "minecraft:diorite"
               },
               {
-                "item": "regions_unexplored:forest_dirt"
+                "item": "minecraft:andesite"
               },
               {
-                "item": "regions_unexplored:plains_dirt"
+                "item": "minecraft:granite"
               }
             ],
             "amount": {
@@ -1769,26 +2258,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_log"
-              },
-              {
-                "item": "minecraft:spruce_log"
-              },
-              {
-                "item": "minecraft:birch_log"
-              },
-              {
-                "item": "minecraft:jungle_log"
-              },
-              {
-                "item": "minecraft:acacia_log"
-              },
-              {
-                "item": "minecraft:dark_oak_log"
-              }
-            ],
+            "tags": ["minecraft:logs"],
+            "exclude": ["#decorative_blocks:beams"],
             "amount": {
               "min": 1,
               "max": 2
@@ -1814,56 +2285,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_wool"
-              },
-              {
-                "item": "minecraft:orange_wool"
-              },
-              {
-                "item": "minecraft:magenta_wool"
-              },
-              {
-                "item": "minecraft:light_blue_wool"
-              },
-              {
-                "item": "minecraft:yellow_wool"
-              },
-              {
-                "item": "minecraft:lime_wool"
-              },
-              {
-                "item": "minecraft:pink_wool"
-              },
-              {
-                "item": "minecraft:gray_wool"
-              },
-              {
-                "item": "minecraft:light_gray_wool"
-              },
-              {
-                "item": "minecraft:cyan_wool"
-              },
-              {
-                "item": "minecraft:purple_wool"
-              },
-              {
-                "item": "minecraft:blue_wool"
-              },
-              {
-                "item": "minecraft:brown_wool"
-              },
-              {
-                "item": "minecraft:green_wool"
-              },
-              {
-                "item": "minecraft:red_wool"
-              },
-              {
-                "item": "minecraft:black_wool"
-              }
-            ],
+            "tags": ["minecraft:wool"],
             "amount": {
               "min": 1,
               "max": 2
@@ -2012,59 +2434,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_terracotta"
-              },
-              {
-                "item": "minecraft:orange_terracotta"
-              },
-              {
-                "item": "minecraft:magenta_terracotta"
-              },
-              {
-                "item": "minecraft:light_blue_terracotta"
-              },
-              {
-                "item": "minecraft:yellow_terracotta"
-              },
-              {
-                "item": "minecraft:lime_terracotta"
-              },
-              {
-                "item": "minecraft:pink_terracotta"
-              },
-              {
-                "item": "minecraft:gray_terracotta"
-              },
-              {
-                "item": "minecraft:light_gray_terracotta"
-              },
-              {
-                "item": "minecraft:cyan_terracotta"
-              },
-              {
-                "item": "minecraft:purple_terracotta"
-              },
-              {
-                "item": "minecraft:blue_terracotta"
-              },
-              {
-                "item": "minecraft:brown_terracotta"
-              },
-              {
-                "item": "minecraft:green_terracotta"
-              },
-              {
-                "item": "minecraft:red_terracotta"
-              },
-              {
-                "item": "minecraft:black_terracotta"
-              },
-              {
-                "item": "minecraft:terracotta"
-              }
-            ],
+            "tags": ["minecraft:terracotta"],
             "amount": {
               "min": 1,
               "max": 3
@@ -2072,24 +2442,6 @@
             "scale": 1.0
           },
           "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:deepslate"
-              },
-              {
-                "item": "minecraft:cobbled_deepslate"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 5
-            },
-            "scale": 1.0
-          },
-          "weight": 32
         },
         {
           "value": {
@@ -2412,51 +2764,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:porkchop"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:beef"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:chicken"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:rabbit"
               }
             ],
@@ -2530,56 +2837,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_dye"
-              },
-              {
-                "item": "minecraft:orange_dye"
-              },
-              {
-                "item": "minecraft:magenta_dye"
-              },
-              {
-                "item": "minecraft:light_blue_dye"
-              },
-              {
-                "item": "minecraft:yellow_dye"
-              },
-              {
-                "item": "minecraft:lime_dye"
-              },
-              {
-                "item": "minecraft:pink_dye"
-              },
-              {
-                "item": "minecraft:gray_dye"
-              },
-              {
-                "item": "minecraft:light_gray_dye"
-              },
-              {
-                "item": "minecraft:cyan_dye"
-              },
-              {
-                "item": "minecraft:purple_dye"
-              },
-              {
-                "item": "minecraft:blue_dye"
-              },
-              {
-                "item": "minecraft:brown_dye"
-              },
-              {
-                "item": "minecraft:green_dye"
-              },
-              {
-                "item": "minecraft:red_dye"
-              },
-              {
-                "item": "minecraft:black_dye"
-              }
-            ],
+            "tags": ["forge:dyes"],
+            "exclude": ["mekanism:dust_sulfur"],
             "amount": {
               "min": 1,
               "max": 4
@@ -2702,7 +2961,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 12
+              "max": 4
             },
             "scale": 0.0
           },
@@ -2762,7 +3021,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 16
+              "max": 8
             },
             "scale": 0.0
           },
@@ -2784,36 +3043,6 @@
             "scale": 1.0
           },
           "weight": 24
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:carrot"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 5
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:potato"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 5
-            },
-            "scale": 1.0
-          },
-          "weight": 16
         },
         {
           "value": {
@@ -2847,62 +3076,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:wheat"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 2
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_leaves"
-              },
-              {
-                "item": "minecraft:spruce_leaves"
-              },
-              {
-                "item": "minecraft:birch_leaves"
-              },
-              {
-                "item": "minecraft:jungle_leaves"
-              },
-              {
-                "item": "minecraft:acacia_leaves"
-              },
-              {
-                "item": "minecraft:dark_oak_leaves"
-              },
-              {
-                "item": "minecraft:azalea_leaves"
-              },
-              {
-                "item": "minecraft:flowering_azalea_leaves"
-              },
-              {
-                "item": "ecologics:coconut_leaves"
-              },
-              {
-                "item": "ecologics:walnut_leaves"
-              },
-              { "item": "the_vault:velara_leaves" },
-              { "item": "twigs:bamboo_leaves" },
-              { "item": "quark:red_blossom_leaves" },
-              { "item": "quark:yellow_blossom_leaves" },
-              { "item": "quark:pink_blossom_leaves" },
-              { "item": "quark:orange_blossom_leaves" },
-              { "item": "quark:lavender_blossom_leaves" },
-              { "item": "quark:blue_blossom_leaves" },
-              { "item": "architects_palette:twisted_leaves" }
-            ],
+            "items": [{ "item": "the_vault:velara_leaves" }, { "item": "twigs:bamboo_leaves" }],
+            "tags": ["minecraft:leaves"],
             "amount": {
               "min": 1,
               "max": 3
@@ -3231,20 +3406,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:sunflower"
-              },
-              {
-                "item": "minecraft:rose_bush"
-              },
-              {
-                "item": "minecraft:peony"
-              },
-              {
-                "item": "minecraft:lilac"
-              }
-            ],
+            "tags": ["minecraft:tall_flowers"],
             "amount": {
               "min": 1,
               "max": 3
@@ -3343,7 +3505,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -3358,22 +3520,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:iron_ingot"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 8
-            },
-            "scale": 1.0
-          },
-          "weight": 24
+          "weight": 32
         },
         {
           "value": {
@@ -3388,7 +3535,7 @@
             },
             "scale": 1.0
           },
-          "weight": 10
+          "weight": 20
         },
         {
           "value": {
@@ -3403,7 +3550,7 @@
             },
             "scale": 1.0
           },
-          "weight": 12
+          "weight": 24
         },
         {
           "value": {
@@ -3418,40 +3565,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:copper_ingot"
-              }
-            ],
-            "amount": {
-              "min": 4,
-              "max": 32
-            },
-            "scale": 1.0
-          },
           "weight": 32
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:coal"
-              },
-              {
-                "item": "minecraft:charcoal"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 8
-            },
-            "scale": 1.0
-          },
-          "weight": 24
         },
         {
           "value": {
@@ -3466,7 +3580,7 @@
             },
             "scale": 1.0
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -3481,7 +3595,7 @@
             },
             "scale": 1.0
           },
-          "weight": 6
+          "weight": 12
         },
         {
           "value": {
@@ -3496,7 +3610,7 @@
             },
             "scale": 0.8
           },
-          "weight": 2
+          "weight": 4
         },
         {
           "value": {
@@ -3511,7 +3625,7 @@
             },
             "scale": 1.0
           },
-          "weight": 6
+          "weight": 12
         },
         {
           "value": {
@@ -3526,7 +3640,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -3537,7 +3651,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 16
+              "max": 4
             },
             "scale": 0.0
           },
@@ -3547,81 +3661,6 @@
     },
     "50": {
       "resource": [
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:cobblestone"
-              }
-            ],
-            "amount": {
-              "min": 4,
-              "max": 12
-            },
-            "scale": 1.0
-          },
-          "weight": 48
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:diorite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:andesite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:granite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:stone"
-              }
-            ],
-            "amount": {
-              "min": 2,
-              "max": 8
-            },
-            "scale": 1.0
-          },
-          "weight": 32
-        },
         {
           "value": {
             "items": [
@@ -3659,13 +3698,13 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:dirt"
+                "item": "minecraft:diorite"
               },
               {
-                "item": "regions_unexplored:forest_dirt"
+                "item": "minecraft:andesite"
               },
               {
-                "item": "regions_unexplored:plains_dirt"
+                "item": "minecraft:granite"
               }
             ],
             "amount": {
@@ -3693,56 +3732,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_wool"
-              },
-              {
-                "item": "minecraft:orange_wool"
-              },
-              {
-                "item": "minecraft:magenta_wool"
-              },
-              {
-                "item": "minecraft:light_blue_wool"
-              },
-              {
-                "item": "minecraft:yellow_wool"
-              },
-              {
-                "item": "minecraft:lime_wool"
-              },
-              {
-                "item": "minecraft:pink_wool"
-              },
-              {
-                "item": "minecraft:gray_wool"
-              },
-              {
-                "item": "minecraft:light_gray_wool"
-              },
-              {
-                "item": "minecraft:cyan_wool"
-              },
-              {
-                "item": "minecraft:purple_wool"
-              },
-              {
-                "item": "minecraft:blue_wool"
-              },
-              {
-                "item": "minecraft:brown_wool"
-              },
-              {
-                "item": "minecraft:green_wool"
-              },
-              {
-                "item": "minecraft:red_wool"
-              },
-              {
-                "item": "minecraft:black_wool"
-              }
-            ],
+            "tags": ["minecraft:wool"],
             "amount": {
               "min": 2,
               "max": 4
@@ -3906,59 +3896,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_terracotta"
-              },
-              {
-                "item": "minecraft:orange_terracotta"
-              },
-              {
-                "item": "minecraft:magenta_terracotta"
-              },
-              {
-                "item": "minecraft:light_blue_terracotta"
-              },
-              {
-                "item": "minecraft:yellow_terracotta"
-              },
-              {
-                "item": "minecraft:lime_terracotta"
-              },
-              {
-                "item": "minecraft:pink_terracotta"
-              },
-              {
-                "item": "minecraft:gray_terracotta"
-              },
-              {
-                "item": "minecraft:light_gray_terracotta"
-              },
-              {
-                "item": "minecraft:cyan_terracotta"
-              },
-              {
-                "item": "minecraft:purple_terracotta"
-              },
-              {
-                "item": "minecraft:blue_terracotta"
-              },
-              {
-                "item": "minecraft:brown_terracotta"
-              },
-              {
-                "item": "minecraft:green_terracotta"
-              },
-              {
-                "item": "minecraft:red_terracotta"
-              },
-              {
-                "item": "minecraft:black_terracotta"
-              },
-              {
-                "item": "minecraft:terracotta"
-              }
-            ],
+            "tags": ["minecraft:terracotta"],
             "amount": {
               "min": 1,
               "max": 5
@@ -3966,24 +3904,6 @@
             "scale": 1.0
           },
           "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:deepslate"
-              },
-              {
-                "item": "minecraft:cobbled_deepslate"
-              }
-            ],
-            "amount": {
-              "min": 2,
-              "max": 16
-            },
-            "scale": 1.0
-          },
-          "weight": 32
         },
         {
           "value": {
@@ -4212,20 +4132,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_log"
-              },
-              {
-                "item": "minecraft:oak_wood"
-              },
-              {
-                "item": "minecraft:stripped_oak_log"
-              },
-              {
-                "item": "minecraft:stripped_oak_wood"
-              }
-            ],
+            "tags": ["minecraft:oak_logs"],
+            "exclude": ["decorative_blocks:oak_beam"],
             "amount": {
               "min": 2,
               "max": 4
@@ -4236,20 +4144,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:spruce_log"
-              },
-              {
-                "item": "minecraft:spruce_wood"
-              },
-              {
-                "item": "minecraft:stripped_spruce_log"
-              },
-              {
-                "item": "minecraft:stripped_spruce_wood"
-              }
-            ],
+            "tags": ["minecraft:spruce_logs"],
+            "exclude": ["decorative_blocks:spruce_beam"],
             "amount": {
               "min": 2,
               "max": 4
@@ -4260,20 +4156,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:birch_log"
-              },
-              {
-                "item": "minecraft:birch_wood"
-              },
-              {
-                "item": "minecraft:stripped_birch_log"
-              },
-              {
-                "item": "minecraft:stripped_birch_wood"
-              }
-            ],
+            "tags": ["minecraft:birch_logs"],
+            "exclude": ["decorative_blocks:birch_beam"],
             "amount": {
               "min": 2,
               "max": 4
@@ -4284,20 +4168,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:jungle_log"
-              },
-              {
-                "item": "minecraft:jungle_wood"
-              },
-              {
-                "item": "minecraft:stripped_jungle_log"
-              },
-              {
-                "item": "minecraft:stripped_jungle_wood"
-              }
-            ],
+            "tags": ["minecraft:jungle_logs"],
+            "exclude": ["decorative_blocks:jungle_beam"],
             "amount": {
               "min": 2,
               "max": 4
@@ -4308,20 +4180,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:acacia_log"
-              },
-              {
-                "item": "minecraft:acacia_wood"
-              },
-              {
-                "item": "minecraft:stripped_acacia_log"
-              },
-              {
-                "item": "minecraft:stripped_acacia_wood"
-              }
-            ],
+            "tags": ["minecraft:acacia_logs"],
+            "exclude": ["decorative_blocks:acacia_beam"],
             "amount": {
               "min": 2,
               "max": 4
@@ -4332,20 +4192,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:dark_oak_log"
-              },
-              {
-                "item": "minecraft:dark_oak_wood"
-              },
-              {
-                "item": "minecraft:stripped_dark_oak_log"
-              },
-              {
-                "item": "minecraft:stripped_dark_oak_wood"
-              }
-            ],
+            "tags": ["minecraft:dark_oak_logs"],
+            "exclude": ["decorative_blocks:dark_oak_beam"],
             "amount": {
               "min": 2,
               "max": 4
@@ -4570,51 +4418,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:porkchop"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:beef"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:chicken"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:rabbit"
               }
             ],
@@ -4688,56 +4491,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_dye"
-              },
-              {
-                "item": "minecraft:orange_dye"
-              },
-              {
-                "item": "minecraft:magenta_dye"
-              },
-              {
-                "item": "minecraft:light_blue_dye"
-              },
-              {
-                "item": "minecraft:yellow_dye"
-              },
-              {
-                "item": "minecraft:lime_dye"
-              },
-              {
-                "item": "minecraft:pink_dye"
-              },
-              {
-                "item": "minecraft:gray_dye"
-              },
-              {
-                "item": "minecraft:light_gray_dye"
-              },
-              {
-                "item": "minecraft:cyan_dye"
-              },
-              {
-                "item": "minecraft:purple_dye"
-              },
-              {
-                "item": "minecraft:blue_dye"
-              },
-              {
-                "item": "minecraft:brown_dye"
-              },
-              {
-                "item": "minecraft:green_dye"
-              },
-              {
-                "item": "minecraft:red_dye"
-              },
-              {
-                "item": "minecraft:black_dye"
-              }
-            ],
+            "tags": ["forge:dyes"],
+            "exclude": ["mekanism:dust_sulfur"],
             "amount": {
               "min": 1,
               "max": 4
@@ -4875,7 +4630,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 14
+              "max": 4
             },
             "scale": 0.0
           },
@@ -4935,7 +4690,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 24
+              "max": 8
             },
             "scale": 0.0
           },
@@ -4980,7 +4735,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 8
+              "max": 4
             },
             "scale": 0.0
           },
@@ -4995,7 +4750,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 32
+              "max": 8
             },
             "scale": 0.0
           },
@@ -5037,36 +4792,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:carrot"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:potato"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:poisonous_potato"
               }
             ],
@@ -5095,62 +4820,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:wheat"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 2
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_leaves"
-              },
-              {
-                "item": "minecraft:spruce_leaves"
-              },
-              {
-                "item": "minecraft:birch_leaves"
-              },
-              {
-                "item": "minecraft:jungle_leaves"
-              },
-              {
-                "item": "minecraft:acacia_leaves"
-              },
-              {
-                "item": "minecraft:dark_oak_leaves"
-              },
-              {
-                "item": "minecraft:azalea_leaves"
-              },
-              {
-                "item": "minecraft:flowering_azalea_leaves"
-              },
-              {
-                "item": "ecologics:coconut_leaves"
-              },
-              {
-                "item": "ecologics:walnut_leaves"
-              },
-              { "item": "the_vault:velara_leaves" },
-              { "item": "twigs:bamboo_leaves" },
-              { "item": "quark:red_blossom_leaves" },
-              { "item": "quark:yellow_blossom_leaves" },
-              { "item": "quark:pink_blossom_leaves" },
-              { "item": "quark:orange_blossom_leaves" },
-              { "item": "quark:lavender_blossom_leaves" },
-              { "item": "quark:blue_blossom_leaves" },
-              { "item": "architects_palette:twisted_leaves" }
-            ],
+            "items": [{ "item": "the_vault:velara_leaves" }, { "item": "twigs:bamboo_leaves" }],
+            "tags": ["minecraft:leaves"],
             "amount": {
               "min": 1,
               "max": 3
@@ -5479,20 +5150,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:sunflower"
-              },
-              {
-                "item": "minecraft:rose_bush"
-              },
-              {
-                "item": "minecraft:peony"
-              },
-              {
-                "item": "minecraft:lilac"
-              }
-            ],
+            "tags": ["minecraft:tall_flowers"],
             "amount": {
               "min": 1,
               "max": 3
@@ -5675,7 +5333,7 @@
             ],
             "amount": {
               "min": 8,
-              "max": 64
+              "max": 32
             },
             "scale": 0.0
           },
@@ -5696,7 +5354,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -5711,22 +5369,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:iron_ingot"
-              }
-            ],
-            "amount": {
-              "min": 8,
-              "max": 12
-            },
-            "scale": 1.0
-          },
-          "weight": 24
+          "weight": 32
         },
         {
           "value": {
@@ -5741,7 +5384,7 @@
             },
             "scale": 1.0
           },
-          "weight": 10
+          "weight": 20
         },
         {
           "value": {
@@ -5756,7 +5399,7 @@
             },
             "scale": 1.0
           },
-          "weight": 12
+          "weight": 24
         },
         {
           "value": {
@@ -5771,40 +5414,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:copper_ingot"
-              }
-            ],
-            "amount": {
-              "min": 4,
-              "max": 32
-            },
-            "scale": 1.0
-          },
           "weight": 32
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:coal"
-              },
-              {
-                "item": "minecraft:charcoal"
-              }
-            ],
-            "amount": {
-              "min": 2,
-              "max": 8
-            },
-            "scale": 1.0
-          },
-          "weight": 24
         },
         {
           "value": {
@@ -5819,7 +5429,7 @@
             },
             "scale": 1.0
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -5834,7 +5444,7 @@
             },
             "scale": 1.0
           },
-          "weight": 6
+          "weight": 12
         },
         {
           "value": {
@@ -5849,7 +5459,7 @@
             },
             "scale": 0.8
           },
-          "weight": 2
+          "weight": 4
         },
         {
           "value": {
@@ -5864,7 +5474,7 @@
             },
             "scale": 1.0
           },
-          "weight": 6
+          "weight": 12
         },
         {
           "value": {
@@ -5879,7 +5489,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -5890,7 +5500,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 16
+              "max": 4
             },
             "scale": 0.0
           },
@@ -5909,7 +5519,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -5924,7 +5534,7 @@
             },
             "scale": 1.0
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -5934,8 +5544,8 @@
               }
             ],
             "amount": {
-              "min": 4,
-              "max": 20
+              "min": 2,
+              "max": 8
             },
             "scale": 0.0
           },
@@ -6018,8 +5628,8 @@
               }
             ],
             "amount": {
-              "min": 16,
-              "max": 64
+              "min": 4,
+              "max": 32
             },
             "scale": 0.0
           },
@@ -6034,7 +5644,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 8
+              "max": 3
             },
             "scale": 0.0
           },
@@ -6053,7 +5663,7 @@
             },
             "scale": 0.5
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -6078,81 +5688,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:cobblestone"
-              }
-            ],
-            "amount": {
-              "min": 4,
-              "max": 12
-            },
-            "scale": 1.0
-          },
-          "weight": 48
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:diorite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:andesite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:granite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:stone"
-              }
-            ],
-            "amount": {
-              "min": 2,
-              "max": 8
-            },
-            "scale": 1.0
-          },
-          "weight": 32
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:gravel"
               }
             ],
@@ -6186,13 +5721,13 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:dirt"
+                "item": "minecraft:diorite"
               },
               {
-                "item": "regions_unexplored:forest_dirt"
+                "item": "minecraft:andesite"
               },
               {
-                "item": "regions_unexplored:plains_dirt"
+                "item": "minecraft:granite"
               }
             ],
             "amount": {
@@ -6220,56 +5755,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_wool"
-              },
-              {
-                "item": "minecraft:orange_wool"
-              },
-              {
-                "item": "minecraft:magenta_wool"
-              },
-              {
-                "item": "minecraft:light_blue_wool"
-              },
-              {
-                "item": "minecraft:yellow_wool"
-              },
-              {
-                "item": "minecraft:lime_wool"
-              },
-              {
-                "item": "minecraft:pink_wool"
-              },
-              {
-                "item": "minecraft:gray_wool"
-              },
-              {
-                "item": "minecraft:light_gray_wool"
-              },
-              {
-                "item": "minecraft:cyan_wool"
-              },
-              {
-                "item": "minecraft:purple_wool"
-              },
-              {
-                "item": "minecraft:blue_wool"
-              },
-              {
-                "item": "minecraft:brown_wool"
-              },
-              {
-                "item": "minecraft:green_wool"
-              },
-              {
-                "item": "minecraft:red_wool"
-              },
-              {
-                "item": "minecraft:black_wool"
-              }
-            ],
+            "tags": ["minecraft:wool"],
             "amount": {
               "min": 2,
               "max": 4
@@ -6433,59 +5919,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_terracotta"
-              },
-              {
-                "item": "minecraft:orange_terracotta"
-              },
-              {
-                "item": "minecraft:magenta_terracotta"
-              },
-              {
-                "item": "minecraft:light_blue_terracotta"
-              },
-              {
-                "item": "minecraft:yellow_terracotta"
-              },
-              {
-                "item": "minecraft:lime_terracotta"
-              },
-              {
-                "item": "minecraft:pink_terracotta"
-              },
-              {
-                "item": "minecraft:gray_terracotta"
-              },
-              {
-                "item": "minecraft:light_gray_terracotta"
-              },
-              {
-                "item": "minecraft:cyan_terracotta"
-              },
-              {
-                "item": "minecraft:purple_terracotta"
-              },
-              {
-                "item": "minecraft:blue_terracotta"
-              },
-              {
-                "item": "minecraft:brown_terracotta"
-              },
-              {
-                "item": "minecraft:green_terracotta"
-              },
-              {
-                "item": "minecraft:red_terracotta"
-              },
-              {
-                "item": "minecraft:black_terracotta"
-              },
-              {
-                "item": "minecraft:terracotta"
-              }
-            ],
+            "tags": ["minecraft:terracotta"],
             "amount": {
               "min": 1,
               "max": 5
@@ -6493,24 +5927,6 @@
             "scale": 1.0
           },
           "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:deepslate"
-              },
-              {
-                "item": "minecraft:cobbled_deepslate"
-              }
-            ],
-            "amount": {
-              "min": 2,
-              "max": 16
-            },
-            "scale": 1.0
-          },
-          "weight": 32
         },
         {
           "value": {
@@ -6739,20 +6155,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_log"
-              },
-              {
-                "item": "minecraft:oak_wood"
-              },
-              {
-                "item": "minecraft:stripped_oak_log"
-              },
-              {
-                "item": "minecraft:stripped_oak_wood"
-              }
-            ],
+            "tags": ["minecraft:oak_logs"],
+            "exclude": ["decorative_blocks:oak_beam"],
             "amount": {
               "min": 4,
               "max": 6
@@ -6763,20 +6167,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:spruce_log"
-              },
-              {
-                "item": "minecraft:spruce_wood"
-              },
-              {
-                "item": "minecraft:stripped_spruce_log"
-              },
-              {
-                "item": "minecraft:stripped_spruce_wood"
-              }
-            ],
+            "tags": ["minecraft:spruce_logs"],
+            "exclude": ["decorative_blocks:spruce_beam"],
             "amount": {
               "min": 4,
               "max": 6
@@ -6787,20 +6179,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:birch_log"
-              },
-              {
-                "item": "minecraft:birch_wood"
-              },
-              {
-                "item": "minecraft:stripped_birch_log"
-              },
-              {
-                "item": "minecraft:stripped_birch_wood"
-              }
-            ],
+            "tags": ["minecraft:birch_logs"],
+            "exclude": ["decorative_blocks:birch_beam"],
             "amount": {
               "min": 4,
               "max": 6
@@ -6811,20 +6191,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:jungle_log"
-              },
-              {
-                "item": "minecraft:jungle_wood"
-              },
-              {
-                "item": "minecraft:stripped_jungle_log"
-              },
-              {
-                "item": "minecraft:stripped_jungle_wood"
-              }
-            ],
+            "tags": ["minecraft:jungle_logs"],
+            "exclude": ["decorative_blocks:jungle_beam"],
             "amount": {
               "min": 4,
               "max": 6
@@ -6835,20 +6203,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:acacia_log"
-              },
-              {
-                "item": "minecraft:acacia_wood"
-              },
-              {
-                "item": "minecraft:stripped_acacia_log"
-              },
-              {
-                "item": "minecraft:stripped_acacia_wood"
-              }
-            ],
+            "tags": ["minecraft:acacia_logs"],
+            "exclude": ["decorative_blocks:acacia_beam"],
             "amount": {
               "min": 4,
               "max": 6
@@ -6859,20 +6215,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:dark_oak_log"
-              },
-              {
-                "item": "minecraft:dark_oak_wood"
-              },
-              {
-                "item": "minecraft:stripped_dark_oak_log"
-              },
-              {
-                "item": "minecraft:stripped_dark_oak_wood"
-              }
-            ],
+            "tags": ["minecraft:dark_oak_logs"],
+            "exclude": ["decorative_blocks:dark_oak_beam"],
             "amount": {
               "min": 4,
               "max": 6
@@ -7172,51 +6516,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:porkchop"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:beef"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:chicken"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:rabbit"
               }
             ],
@@ -7290,56 +6589,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_dye"
-              },
-              {
-                "item": "minecraft:orange_dye"
-              },
-              {
-                "item": "minecraft:magenta_dye"
-              },
-              {
-                "item": "minecraft:light_blue_dye"
-              },
-              {
-                "item": "minecraft:yellow_dye"
-              },
-              {
-                "item": "minecraft:lime_dye"
-              },
-              {
-                "item": "minecraft:pink_dye"
-              },
-              {
-                "item": "minecraft:gray_dye"
-              },
-              {
-                "item": "minecraft:light_gray_dye"
-              },
-              {
-                "item": "minecraft:cyan_dye"
-              },
-              {
-                "item": "minecraft:purple_dye"
-              },
-              {
-                "item": "minecraft:blue_dye"
-              },
-              {
-                "item": "minecraft:brown_dye"
-              },
-              {
-                "item": "minecraft:green_dye"
-              },
-              {
-                "item": "minecraft:red_dye"
-              },
-              {
-                "item": "minecraft:black_dye"
-              }
-            ],
+            "tags": ["forge:dyes"],
+            "exclude": ["mekanism:dust_sulfur"],
             "amount": {
               "min": 1,
               "max": 4
@@ -7477,7 +6728,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 16
+              "max": 4
             },
             "scale": 0.0
           },
@@ -7537,7 +6788,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 32
+              "max": 8
             },
             "scale": 0.0
           },
@@ -7582,7 +6833,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 8
+              "max": 4
             },
             "scale": 0.0
           },
@@ -7597,7 +6848,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 32
+              "max": 8
             },
             "scale": 0.0
           },
@@ -7654,36 +6905,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:carrot"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:potato"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:poisonous_potato"
               }
             ],
@@ -7712,62 +6933,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:wheat"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 2
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_leaves"
-              },
-              {
-                "item": "minecraft:spruce_leaves"
-              },
-              {
-                "item": "minecraft:birch_leaves"
-              },
-              {
-                "item": "minecraft:jungle_leaves"
-              },
-              {
-                "item": "minecraft:acacia_leaves"
-              },
-              {
-                "item": "minecraft:dark_oak_leaves"
-              },
-              {
-                "item": "minecraft:azalea_leaves"
-              },
-              {
-                "item": "minecraft:flowering_azalea_leaves"
-              },
-              {
-                "item": "ecologics:coconut_leaves"
-              },
-              {
-                "item": "ecologics:walnut_leaves"
-              },
-              { "item": "the_vault:velara_leaves" },
-              { "item": "twigs:bamboo_leaves" },
-              { "item": "quark:red_blossom_leaves" },
-              { "item": "quark:yellow_blossom_leaves" },
-              { "item": "quark:pink_blossom_leaves" },
-              { "item": "quark:orange_blossom_leaves" },
-              { "item": "quark:lavender_blossom_leaves" },
-              { "item": "quark:blue_blossom_leaves" },
-              { "item": "architects_palette:twisted_leaves" }
-            ],
+            "items": [{ "item": "the_vault:velara_leaves" }, { "item": "twigs:bamboo_leaves" }],
+            "tags": ["minecraft:leaves"],
             "amount": {
               "min": 1,
               "max": 3
@@ -8096,20 +7263,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:sunflower"
-              },
-              {
-                "item": "minecraft:rose_bush"
-              },
-              {
-                "item": "minecraft:peony"
-              },
-              {
-                "item": "minecraft:lilac"
-              }
-            ],
+            "tags": ["minecraft:tall_flowers"],
             "amount": {
               "min": 1,
               "max": 3
@@ -8292,7 +7446,7 @@
             ],
             "amount": {
               "min": 8,
-              "max": 64
+              "max": 32
             },
             "scale": 0.0
           },
@@ -8328,7 +7482,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -8343,22 +7497,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:iron_ingot"
-              }
-            ],
-            "amount": {
-              "min": 12,
-              "max": 20
-            },
-            "scale": 1.0
-          },
-          "weight": 24
+          "weight": 32
         },
         {
           "value": {
@@ -8373,7 +7512,7 @@
             },
             "scale": 1.0
           },
-          "weight": 10
+          "weight": 20
         },
         {
           "value": {
@@ -8388,7 +7527,7 @@
             },
             "scale": 1.0
           },
-          "weight": 12
+          "weight": 24
         },
         {
           "value": {
@@ -8403,40 +7542,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:copper_ingot"
-              }
-            ],
-            "amount": {
-              "min": 4,
-              "max": 32
-            },
-            "scale": 1.0
-          },
           "weight": 32
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:coal"
-              },
-              {
-                "item": "minecraft:charcoal"
-              }
-            ],
-            "amount": {
-              "min": 3,
-              "max": 10
-            },
-            "scale": 1.0
-          },
-          "weight": 24
         },
         {
           "value": {
@@ -8451,7 +7557,7 @@
             },
             "scale": 1.0
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -8466,7 +7572,7 @@
             },
             "scale": 1.0
           },
-          "weight": 6
+          "weight": 12
         },
         {
           "value": {
@@ -8481,7 +7587,7 @@
             },
             "scale": 0.8
           },
-          "weight": 2
+          "weight": 4
         },
         {
           "value": {
@@ -8496,7 +7602,7 @@
             },
             "scale": 1.0
           },
-          "weight": 6
+          "weight": 12
         },
         {
           "value": {
@@ -8511,7 +7617,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -8522,7 +7628,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 16
+              "max": 4
             },
             "scale": 0.0
           },
@@ -8541,7 +7647,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -8556,7 +7662,7 @@
             },
             "scale": 1.0
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -8566,8 +7672,8 @@
               }
             ],
             "amount": {
-              "min": 4,
-              "max": 20
+              "min": 2,
+              "max": 8
             },
             "scale": 0.0
           },
@@ -8608,8 +7714,8 @@
               }
             ],
             "amount": {
-              "min": 16,
-              "max": 128
+              "min": 8,
+              "max": 64
             },
             "scale": 0.0
           },
@@ -8650,8 +7756,8 @@
               }
             ],
             "amount": {
-              "min": 16,
-              "max": 128
+              "min": 4,
+              "max": 32
             },
             "scale": 0.0
           },
@@ -8666,7 +7772,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 8
+              "max": 3
             },
             "scale": 0.0
           },
@@ -8685,7 +7791,7 @@
             },
             "scale": 0.5
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -8695,8 +7801,8 @@
               }
             ],
             "amount": {
-              "min": 16,
-              "max": 128
+              "min": 8,
+              "max": 64
             },
             "scale": 0.0
           },
@@ -8711,7 +7817,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 12
+              "max": 4
             },
             "scale": 0.0
           },
@@ -8726,7 +7832,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 8
+              "max": 2
             },
             "scale": 0.0
           },
@@ -8741,7 +7847,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 5
+              "max": 2
             },
             "scale": 0.0
           },
@@ -8751,81 +7857,6 @@
     },
     "90": {
       "resource": [
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:cobblestone"
-              }
-            ],
-            "amount": {
-              "min": 4,
-              "max": 12
-            },
-            "scale": 1.0
-          },
-          "weight": 48
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:diorite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:andesite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:granite"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:stone"
-              }
-            ],
-            "amount": {
-              "min": 2,
-              "max": 8
-            },
-            "scale": 1.0
-          },
-          "weight": 32
-        },
         {
           "value": {
             "items": [
@@ -8863,13 +7894,13 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:dirt"
+                "item": "minecraft:diorite"
               },
               {
-                "item": "regions_unexplored:forest_dirt"
+                "item": "minecraft:andesite"
               },
               {
-                "item": "regions_unexplored:plains_dirt"
+                "item": "minecraft:granite"
               }
             ],
             "amount": {
@@ -8897,56 +7928,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_wool"
-              },
-              {
-                "item": "minecraft:orange_wool"
-              },
-              {
-                "item": "minecraft:magenta_wool"
-              },
-              {
-                "item": "minecraft:light_blue_wool"
-              },
-              {
-                "item": "minecraft:yellow_wool"
-              },
-              {
-                "item": "minecraft:lime_wool"
-              },
-              {
-                "item": "minecraft:pink_wool"
-              },
-              {
-                "item": "minecraft:gray_wool"
-              },
-              {
-                "item": "minecraft:light_gray_wool"
-              },
-              {
-                "item": "minecraft:cyan_wool"
-              },
-              {
-                "item": "minecraft:purple_wool"
-              },
-              {
-                "item": "minecraft:blue_wool"
-              },
-              {
-                "item": "minecraft:brown_wool"
-              },
-              {
-                "item": "minecraft:green_wool"
-              },
-              {
-                "item": "minecraft:red_wool"
-              },
-              {
-                "item": "minecraft:black_wool"
-              }
-            ],
+            "tags": ["minecraft:wool"],
             "amount": {
               "min": 2,
               "max": 4
@@ -9110,59 +8092,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_terracotta"
-              },
-              {
-                "item": "minecraft:orange_terracotta"
-              },
-              {
-                "item": "minecraft:magenta_terracotta"
-              },
-              {
-                "item": "minecraft:light_blue_terracotta"
-              },
-              {
-                "item": "minecraft:yellow_terracotta"
-              },
-              {
-                "item": "minecraft:lime_terracotta"
-              },
-              {
-                "item": "minecraft:pink_terracotta"
-              },
-              {
-                "item": "minecraft:gray_terracotta"
-              },
-              {
-                "item": "minecraft:light_gray_terracotta"
-              },
-              {
-                "item": "minecraft:cyan_terracotta"
-              },
-              {
-                "item": "minecraft:purple_terracotta"
-              },
-              {
-                "item": "minecraft:blue_terracotta"
-              },
-              {
-                "item": "minecraft:brown_terracotta"
-              },
-              {
-                "item": "minecraft:green_terracotta"
-              },
-              {
-                "item": "minecraft:red_terracotta"
-              },
-              {
-                "item": "minecraft:black_terracotta"
-              },
-              {
-                "item": "minecraft:terracotta"
-              }
-            ],
+            "tags": ["minecraft:terracotta"],
             "amount": {
               "min": 1,
               "max": 5
@@ -9170,24 +8100,6 @@
             "scale": 1.0
           },
           "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:deepslate"
-              },
-              {
-                "item": "minecraft:cobbled_deepslate"
-              }
-            ],
-            "amount": {
-              "min": 2,
-              "max": 16
-            },
-            "scale": 1.0
-          },
-          "weight": 32
         },
         {
           "value": {
@@ -9416,20 +8328,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_log"
-              },
-              {
-                "item": "minecraft:oak_wood"
-              },
-              {
-                "item": "minecraft:stripped_oak_log"
-              },
-              {
-                "item": "minecraft:stripped_oak_wood"
-              }
-            ],
+            "tags": ["minecraft:oak_logs"],
+            "exclude": ["decorative_blocks:oak_beam"],
             "amount": {
               "min": 6,
               "max": 9
@@ -9440,20 +8340,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:spruce_log"
-              },
-              {
-                "item": "minecraft:spruce_wood"
-              },
-              {
-                "item": "minecraft:stripped_spruce_log"
-              },
-              {
-                "item": "minecraft:stripped_spruce_wood"
-              }
-            ],
+            "tags": ["minecraft:spruce_logs"],
+            "exclude": ["decorative_blocks:spruce_beam"],
             "amount": {
               "min": 6,
               "max": 9
@@ -9464,20 +8352,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:birch_log"
-              },
-              {
-                "item": "minecraft:birch_wood"
-              },
-              {
-                "item": "minecraft:stripped_birch_log"
-              },
-              {
-                "item": "minecraft:stripped_birch_wood"
-              }
-            ],
+            "tags": ["minecraft:birch_logs"],
+            "exclude": ["decorative_blocks:birch_beam"],
             "amount": {
               "min": 6,
               "max": 9
@@ -9488,20 +8364,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:jungle_log"
-              },
-              {
-                "item": "minecraft:jungle_wood"
-              },
-              {
-                "item": "minecraft:stripped_jungle_log"
-              },
-              {
-                "item": "minecraft:stripped_jungle_wood"
-              }
-            ],
+            "tags": ["minecraft:jungle_logs"],
+            "exclude": ["decorative_blocks:jungle_beam"],
             "amount": {
               "min": 6,
               "max": 9
@@ -9512,20 +8376,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:acacia_log"
-              },
-              {
-                "item": "minecraft:acacia_wood"
-              },
-              {
-                "item": "minecraft:stripped_acacia_log"
-              },
-              {
-                "item": "minecraft:stripped_acacia_wood"
-              }
-            ],
+            "tags": ["minecraft:acacia_logs"],
+            "exclude": ["decorative_blocks:acacia_beam"],
             "amount": {
               "min": 6,
               "max": 9
@@ -9536,20 +8388,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:dark_oak_log"
-              },
-              {
-                "item": "minecraft:dark_oak_wood"
-              },
-              {
-                "item": "minecraft:stripped_dark_oak_log"
-              },
-              {
-                "item": "minecraft:stripped_dark_oak_wood"
-              }
-            ],
+            "tags": ["minecraft:dark_oak_logs"],
+            "exclude": ["decorative_blocks:dark_oak_beam"],
             "amount": {
               "min": 6,
               "max": 9
@@ -9849,51 +8689,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:porkchop"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:beef"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:chicken"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:rabbit"
               }
             ],
@@ -9967,56 +8762,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:white_dye"
-              },
-              {
-                "item": "minecraft:orange_dye"
-              },
-              {
-                "item": "minecraft:magenta_dye"
-              },
-              {
-                "item": "minecraft:light_blue_dye"
-              },
-              {
-                "item": "minecraft:yellow_dye"
-              },
-              {
-                "item": "minecraft:lime_dye"
-              },
-              {
-                "item": "minecraft:pink_dye"
-              },
-              {
-                "item": "minecraft:gray_dye"
-              },
-              {
-                "item": "minecraft:light_gray_dye"
-              },
-              {
-                "item": "minecraft:cyan_dye"
-              },
-              {
-                "item": "minecraft:purple_dye"
-              },
-              {
-                "item": "minecraft:blue_dye"
-              },
-              {
-                "item": "minecraft:brown_dye"
-              },
-              {
-                "item": "minecraft:green_dye"
-              },
-              {
-                "item": "minecraft:red_dye"
-              },
-              {
-                "item": "minecraft:black_dye"
-              }
-            ],
+            "tags": ["forge:dyes"],
+            "exclude": ["mekanism:dust_sulfur"],
             "amount": {
               "min": 1,
               "max": 4
@@ -10154,7 +8901,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 16
+              "max": 4
             },
             "scale": 0.0
           },
@@ -10214,7 +8961,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 32
+              "max": 8
             },
             "scale": 0.0
           },
@@ -10259,7 +9006,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 8
+              "max": 4
             },
             "scale": 0.0
           },
@@ -10274,7 +9021,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 32
+              "max": 8
             },
             "scale": 0.0
           },
@@ -10331,36 +9078,6 @@
           "value": {
             "items": [
               {
-                "item": "minecraft:carrot"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:potato"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 4
-            },
-            "scale": 1.0
-          },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
                 "item": "minecraft:poisonous_potato"
               }
             ],
@@ -10389,62 +9106,8 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:wheat"
-              }
-            ],
-            "amount": {
-              "min": 1,
-              "max": 2
-            },
-            "scale": 1.0
-          },
-          "weight": 8
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:oak_leaves"
-              },
-              {
-                "item": "minecraft:spruce_leaves"
-              },
-              {
-                "item": "minecraft:birch_leaves"
-              },
-              {
-                "item": "minecraft:jungle_leaves"
-              },
-              {
-                "item": "minecraft:acacia_leaves"
-              },
-              {
-                "item": "minecraft:dark_oak_leaves"
-              },
-              {
-                "item": "minecraft:azalea_leaves"
-              },
-              {
-                "item": "minecraft:flowering_azalea_leaves"
-              },
-              {
-                "item": "ecologics:coconut_leaves"
-              },
-              {
-                "item": "ecologics:walnut_leaves"
-              },
-              { "item": "the_vault:velara_leaves" },
-              { "item": "twigs:bamboo_leaves" },
-              { "item": "quark:red_blossom_leaves" },
-              { "item": "quark:yellow_blossom_leaves" },
-              { "item": "quark:pink_blossom_leaves" },
-              { "item": "quark:orange_blossom_leaves" },
-              { "item": "quark:lavender_blossom_leaves" },
-              { "item": "quark:blue_blossom_leaves" },
-              { "item": "architects_palette:twisted_leaves" }
-            ],
+            "items": [{ "item": "the_vault:velara_leaves" }, { "item": "twigs:bamboo_leaves" }],
+            "tags": ["minecraft:leaves"],
             "amount": {
               "min": 1,
               "max": 3
@@ -10773,20 +9436,7 @@
         },
         {
           "value": {
-            "items": [
-              {
-                "item": "minecraft:sunflower"
-              },
-              {
-                "item": "minecraft:rose_bush"
-              },
-              {
-                "item": "minecraft:peony"
-              },
-              {
-                "item": "minecraft:lilac"
-              }
-            ],
+            "tags": ["minecraft:tall_flowers"],
             "amount": {
               "min": 1,
               "max": 3
@@ -10969,7 +9619,7 @@
             ],
             "amount": {
               "min": 8,
-              "max": 64
+              "max": 32
             },
             "scale": 0.0
           },
@@ -11005,7 +9655,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -11020,22 +9670,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:iron_ingot"
-              }
-            ],
-            "amount": {
-              "min": 14,
-              "max": 22
-            },
-            "scale": 1.0
-          },
-          "weight": 24
+          "weight": 32
         },
         {
           "value": {
@@ -11050,7 +9685,7 @@
             },
             "scale": 1.0
           },
-          "weight": 10
+          "weight": 20
         },
         {
           "value": {
@@ -11065,7 +9700,7 @@
             },
             "scale": 1.0
           },
-          "weight": 12
+          "weight": 24
         },
         {
           "value": {
@@ -11080,40 +9715,7 @@
             },
             "scale": 1.0
           },
-          "weight": 16
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:copper_ingot"
-              }
-            ],
-            "amount": {
-              "min": 4,
-              "max": 32
-            },
-            "scale": 1.0
-          },
           "weight": 32
-        },
-        {
-          "value": {
-            "items": [
-              {
-                "item": "minecraft:coal"
-              },
-              {
-                "item": "minecraft:charcoal"
-              }
-            ],
-            "amount": {
-              "min": 4,
-              "max": 10
-            },
-            "scale": 1.0
-          },
-          "weight": 24
         },
         {
           "value": {
@@ -11128,7 +9730,7 @@
             },
             "scale": 1.0
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -11143,7 +9745,7 @@
             },
             "scale": 1.0
           },
-          "weight": 6
+          "weight": 12
         },
         {
           "value": {
@@ -11158,7 +9760,7 @@
             },
             "scale": 0.8
           },
-          "weight": 2
+          "weight": 4
         },
         {
           "value": {
@@ -11173,7 +9775,7 @@
             },
             "scale": 1.0
           },
-          "weight": 6
+          "weight": 12
         },
         {
           "value": {
@@ -11188,7 +9790,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -11199,7 +9801,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 16
+              "max": 4
             },
             "scale": 0.0
           },
@@ -11218,7 +9820,7 @@
             },
             "scale": 1.0
           },
-          "weight": 8
+          "weight": 16
         },
         {
           "value": {
@@ -11233,7 +9835,7 @@
             },
             "scale": 1.0
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -11243,8 +9845,8 @@
               }
             ],
             "amount": {
-              "min": 4,
-              "max": 20
+              "min": 2,
+              "max": 8
             },
             "scale": 0.0
           },
@@ -11285,8 +9887,8 @@
               }
             ],
             "amount": {
-              "min": 16,
-              "max": 256
+              "min": 8,
+              "max": 64
             },
             "scale": 0.0
           },
@@ -11327,8 +9929,8 @@
               }
             ],
             "amount": {
-              "min": 16,
-              "max": 256
+              "min": 4,
+              "max": 32
             },
             "scale": 0.0
           },
@@ -11343,7 +9945,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 8
+              "max": 3
             },
             "scale": 0.0
           },
@@ -11362,7 +9964,7 @@
             },
             "scale": 0.5
           },
-          "weight": 4
+          "weight": 8
         },
         {
           "value": {
@@ -11372,8 +9974,8 @@
               }
             ],
             "amount": {
-              "min": 16,
-              "max": 256
+              "min": 8,
+              "max": 64
             },
             "scale": 0.0
           },
@@ -11388,7 +9990,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 12
+              "max": 4
             },
             "scale": 0.0
           },
@@ -11403,7 +10005,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 8
+              "max": 2
             },
             "scale": 0.0
           },
@@ -11418,7 +10020,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 5
+              "max": 2
             },
             "scale": 0.0
           },
@@ -11472,7 +10074,7 @@
             ],
             "amount": {
               "min": 1,
-              "max": 10
+              "max": 2
             },
             "scale": 0.0
           },
@@ -11480,5 +10082,18 @@
         }
       ]
     }
+  },
+  "POOL_SCALE_BY_LEVEL": {
+    "0": {"resource": 1.0, "mob": 1.2, "farmable": 1.0, "misc": 0.1},
+    "10": {"resource": 2.3, "mob": 2.6, "farmable": 4.8, "misc": 0.1},
+    "20": {"resource": 4.0, "mob": 4.6, "farmable": 9.9, "misc": 0.1},
+    "30": {"resource": 6.3, "mob": 7.3, "farmable": 16.3, "misc": 0.1},
+    "40": {"resource": 8.7, "mob": 10.1, "farmable": 22.6, "misc": 2.2},
+    "50": {"resource": 11.5, "mob": 13.3, "farmable": 29.5, "misc": 5.0},
+    "60": {"resource": 15.3, "mob": 17.7, "farmable": 38.2, "misc": 8.3},
+    "70": {"resource": 21.5, "mob": 24.8, "farmable": 50.6, "misc": 13.4},
+    "80": {"resource": 30.9, "mob": 35.5, "farmable": 67.3, "misc": 20.2},
+    "90": {"resource": 48.0, "mob": 55.3, "farmable": 94.0, "misc": 32.0},
+    "100": {"resource": 74.5, "mob": 85.7, "farmable": 129.0, "misc": 48.4}
   }
 }

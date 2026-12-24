@@ -48,6 +48,8 @@
       "lightgray": "#e0e0e0",
       "darkgray": "#424242",
       "gearResistance": "#FEDD00",
+      "gearArmour": "#48BAF8",
+      "gearThorns": "#EC9EC0",
       "castType": "#1e1e1e",
       "poison": "#6fe95a",
       "baby": "#f5b2f9",
@@ -66,6 +68,8 @@
       "miningspeed": "#47b8f5",
       "quillCount": "#cc3639",
       "ethereal": "#1bde8e",
+      "vulnerable": "#e8703a",
+      "abilityPowerPerStack": "#FF00CB",
       "affinity": "#b2f44b",
       "common": "#ffffff",
       "rare": "#ffff55",
@@ -125,7 +129,11 @@
       "ornate": "#D4292A",
       "living": "#5BE13E",
       "gilded": "#F3E94B",
-      "keyword": "#FFB00F"
+      "keyword": "#FFB00F",
+      "questHighlight": "#123866",
+      "questWarning": "#74311F",
+      "questReady": "#0F2900",
+      "questMuted": "#1B2223"
     }
   }
 }

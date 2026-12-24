@@ -26,9 +26,9 @@
           },
           {
             "level": 50,
-            "probability": 0.15,
+            "probability": 1.0,
             "success": {
-              "the_vault:vendor_door": 2,
+              "the_vault:vendor_door": 0,
               "the_vault:treasure_door": 1
             },
             "failure": {

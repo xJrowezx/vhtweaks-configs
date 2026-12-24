@@ -335,6 +335,26 @@
         "ignoreArrow": true,
         "lockedBy": []
       },
+      "Lodestone": {
+        "dependsOn": [
+          {
+            "type": "constant",
+            "id": "Vault Compass"
+          }
+        ],
+        "ignoreArrow": true,
+        "lockedBy": []
+      },
+      "Astrolabe": {
+        "dependsOn": [
+          {
+            "type": "constant",
+            "id": "Lodestone"
+          }
+        ],
+        "ignoreArrow": true,
+        "lockedBy": []
+      },
       "Automatic Genius": {
         "dependsOn": [
           {
@@ -551,15 +571,15 @@
           },
           {
             "type": "constant",
-            "id": "Vault Decks"
+            "id": "Lodestone"
           },
           {
             "type": "constant",
-            "id": "Augment Station"
+            "id": "Astrolabe"
           },
           {
             "type": "constant",
-            "id": "Soul Harvester"
+            "id": "Augment Crafting"
           }
         ],
         "ignoreArrow": true,

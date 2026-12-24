@@ -135,6 +135,7 @@
     "the_vault:ore_echo": 256.0
   },
   "treasureRoomsOpened": 3400.0,
+  "championsKilled": 4000.0,
   "mobsKilled": {
     "minecraft:default": 0.0,
 
@@ -186,7 +187,9 @@
 
     "minecraft:vindicator": 44.0,
     "minecraft:evoker": 96.0,
+    "minecraft:illusioner": 96.0,
     "minecraft:pillager": 62.0,
+    "the_vault:grenadier": 62.0,
     "minecraft:ravager": 198.0,
     "minecraft:polar_bear": 141.0,
     "minecraft:magma_cube": 110.0,
@@ -302,12 +305,6 @@
     "the_vault:dungeon_spider": 320.0,
     "the_vault:dungeon_skeleton": 320.0,
     "the_vault:dungeon_witch": 320.0,
-    "woldsvaults:witchskall": 320.0,
-    "woldsvaults:vault_necromancer": 320.0,
-    "woldsvaults:hostile_chicken": 12.0,
-    "woldsvaults:hostile_pig": 16.0,
-    "woldsvaults:hostile_sheep": 24.0,
-    "woldsvaults:hostile_turkey": 64.0,
 
     "the_vault:vault_yellow_gummy_soldier": 26.0,
     "the_vault:vault_blue_gummy_soldier": 26.0,
@@ -374,6 +371,13 @@
     "the_vault:acid_enforcer": 0.0,
     "the_vault:acid_pursuer": 0.0,
 
+    "woldsvaults:witchskall": 320.0,
+    "woldsvaults:vault_necromancer": 320.0,
+    "woldsvaults:hostile_chicken": 12.0,
+    "woldsvaults:hostile_pig": 16.0,
+    "woldsvaults:hostile_sheep": 24.0,
+    "woldsvaults:hostile_turkey": 64.0,
+
     "the_vault:mob_type/dungeon_boss": 1000.0,
 
     "the_vault:grinch": 64.0,
@@ -415,7 +419,7 @@
     "monolith": {
       "BAILED": 0,
       "FAILED": 0,
-      "COMPLETED": 7000
+      "COMPLETED": 12000
     },
     "cake": {
       "BAILED": 0,
@@ -441,6 +445,11 @@
       "BAILED": 0,
       "FAILED": 0,
       "COMPLETED": 0
+    },
+    "raw": {
+      "BAILED": 0,
+      "FAILED": 0,
+      "COMPLETED": 2000
     }
   }
 }

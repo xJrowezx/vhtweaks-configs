@@ -737,6 +737,7 @@
         "minecraft:soul_lantern",
         "auxiliaryblocks:white_frameless_glass",
         "auxiliaryblocks:yellow_pastel",
+        "auxiliaryblocks:gray_pastel",
         "minecraft:spruce_door",
         "comforts:hammock_brown",
         "minecraft:dried_kelp_block",
@@ -889,6 +890,7 @@
         "minecraft:sea_lantern",
         "ecologics:coconut_log",
         "ecologics:seashell",
+        "ecologics:ice_brick_wall",
         "minecraft:prismarine_brick_slab",
         "everycomp:q/ecologics/coconut_hedge",
         "decorative_blocks:rocky_dirt",
@@ -1049,7 +1051,13 @@
         "minecraft:yellow_banner",
         "minecraft:dead_brain_coral_block",
         "minecraft:dead_fire_coral_block",
-        "botania:black_mystical_flower"
+        "botania:black_mystical_flower",
+        "supplementaries:silver_lantern",
+        "twigs:cracked_polished_schist_bricks",
+        "create:asurine",
+        "quark:myalite_bricks",
+        "buildscape:mud",
+        "minecraft:brown_mushroom"
     ]
     
 }

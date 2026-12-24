@@ -32,7 +32,7 @@
       "x": 0,
       "y": 0,
       "name": "Greed",
-      "description": "Where every path starts. Each greed tier you reach gives you Greed Points to spend.",
+      "description": "Where every path starts.",
       "icon": "greed_core"
     },
     {
@@ -60,7 +60,6 @@
       "x": 20,
       "y": -52,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -77,7 +76,6 @@
       "x": -20,
       "y": -52,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -94,7 +92,6 @@
       "x": -32,
       "y": -91,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -111,7 +108,6 @@
       "x": 0,
       "y": -114,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -128,7 +124,6 @@
       "x": 32,
       "y": -91,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -179,7 +174,6 @@
       "x": -76,
       "y": -135,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -196,7 +190,6 @@
       "x": -100,
       "y": -167,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -230,7 +223,6 @@
       "x": -39,
       "y": -188,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -285,7 +277,6 @@
       "x": 76,
       "y": -135,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -302,7 +293,6 @@
       "x": 38,
       "y": -148,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -319,7 +309,6 @@
       "x": 39,
       "y": -188,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -336,7 +325,6 @@
       "x": 77,
       "y": -200,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -382,7 +370,6 @@
       "x": 0,
       "y": -218,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -416,7 +403,6 @@
       "x": -43,
       "y": -272,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -433,7 +419,6 @@
       "x": -19,
       "y": -302,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -467,7 +452,6 @@
       "x": 43,
       "y": -272,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -501,7 +485,6 @@
       "x": -35,
       "y": 44,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -518,7 +501,6 @@
       "x": -62,
       "y": 73,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -535,7 +517,6 @@
       "x": -99,
       "y": 57,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -552,7 +533,6 @@
       "x": -95,
       "y": 17,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -569,7 +549,6 @@
       "x": -55,
       "y": 9,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -603,7 +582,6 @@
       "x": -95,
       "y": 170,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -637,7 +615,6 @@
       "x": -144,
       "y": 128,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -654,7 +631,6 @@
       "x": -110,
       "y": 107,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -671,7 +647,6 @@
       "x": -79,
       "y": 134,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -726,7 +701,6 @@
       "x": -183,
       "y": 61,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -760,7 +734,6 @@
       "x": -195,
       "y": -3,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -794,7 +767,7 @@
       "x": -227,
       "y": 131,
       "name": "Parry",
-      "description": "Every 4th hit you take is parried and deals no damage, a Taxman hit included. A parry gives you Riposte: hit the attacker you parried within 3 seconds to deal 200% more damage on that hit. Poison and other damage over time never count as hits.",
+      "description": "Every 4th hit you take is parried and deals no damage. Hitting the attacker within 3 seconds deals 200% more damage",
       "icon": "parry",
       "attributes": [
         {
@@ -827,7 +800,6 @@
       "x": -214,
       "y": 173,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -844,7 +816,6 @@
       "x": -252,
       "y": 167,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -861,7 +832,6 @@
       "x": -271,
       "y": 134,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -895,7 +865,6 @@
       "x": -220,
       "y": 87,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -912,7 +881,6 @@
       "x": -189,
       "y": 109,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -946,7 +914,6 @@
       "x": 99,
       "y": 57,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -963,7 +930,6 @@
       "x": 62,
       "y": 73,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -980,7 +946,6 @@
       "x": 35,
       "y": 44,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -997,7 +962,6 @@
       "x": 55,
       "y": 9,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1014,7 +978,6 @@
       "x": 95,
       "y": 17,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1137,7 +1100,7 @@
       "x": 112,
       "y": 141,
       "name": "Prospector",
-      "description": "Greed Chests have a 20% chance to drop their loot twice. You see it happen at the chest, and the doubled loot is marked in your crate.",
+      "description": "Greed Chests have a 20% chance to drop their loot twice.",
       "icon": "prospector",
       "attributes": [
         {
@@ -1239,7 +1202,7 @@
       "x": 227,
       "y": 131,
       "name": "Mastermind",
-      "description": "Every 4th ability you cast costs no mana and has 50% more Ability Power. Dash, Mega Jump and Heal don't count. Every 4 seconds spent channeling Arcane, Smite, Archon or Shockwave counts as one cast.",
+      "description": "Every 4th ability you cast costs no mana and has 50% more Ability Power",
       "icon": "mastermind",
       "attributes": [
         {
@@ -1268,7 +1231,6 @@
       "x": 252,
       "y": 167,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1285,7 +1247,6 @@
       "x": 214,
       "y": 173,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1302,7 +1263,6 @@
       "x": 186,
       "y": 147,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1319,7 +1279,6 @@
       "x": 189,
       "y": 109,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1353,7 +1312,6 @@
       "x": 257,
       "y": 99,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1389,7 +1347,6 @@
       "x": -144,
       "y": -83,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1405,7 +1362,6 @@
       "x": -190,
       "y": -71,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -1421,7 +1377,6 @@
       "x": -203,
       "y": -117,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1437,7 +1392,6 @@
       "x": -156,
       "y": -129,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -1473,7 +1427,6 @@
       "x": 34,
       "y": 200,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -1489,7 +1442,6 @@
       "x": 0,
       "y": 234,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1505,7 +1457,6 @@
       "x": -34,
       "y": 200,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -1521,7 +1472,6 @@
       "x": 0,
       "y": 166,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1557,7 +1507,6 @@
       "x": 190,
       "y": -71,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1573,7 +1522,6 @@
       "x": 144,
       "y": -83,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1589,7 +1537,6 @@
       "x": 156,
       "y": -129,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1605,7 +1552,6 @@
       "x": 203,
       "y": -117,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1660,7 +1606,6 @@
       "x": -141,
       "y": -261,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1677,7 +1622,6 @@
       "x": -168,
       "y": -232,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1747,7 +1691,6 @@
       "x": -258,
       "y": -297,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1763,7 +1706,6 @@
       "x": -231,
       "y": -270,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1795,7 +1737,6 @@
       "x": -267,
       "y": -211,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -1811,7 +1752,6 @@
       "x": -303,
       "y": -224,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -1843,7 +1783,6 @@
       "x": -296,
       "y": -292,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1879,7 +1818,6 @@
       "x": 272,
       "y": -268,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1895,7 +1833,6 @@
       "x": 294,
       "y": -236,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1927,7 +1864,6 @@
       "x": 246,
       "y": -186,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1943,7 +1879,6 @@
       "x": 213,
       "y": -206,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -1975,7 +1910,6 @@
       "x": 234,
       "y": -271,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2009,7 +1943,6 @@
       "x": -264,
       "y": -65,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -2026,7 +1959,6 @@
       "x": -238,
       "y": -34,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -2060,7 +1992,6 @@
       "x": -298,
       "y": -10,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -2131,7 +2062,6 @@
       "x": 294,
       "y": -6,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2148,7 +2078,6 @@
       "x": 255,
       "y": 3,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2165,7 +2094,6 @@
       "x": 234,
       "y": -31,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2182,7 +2110,6 @@
       "x": 260,
       "y": -61,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2216,7 +2143,6 @@
       "x": 146,
       "y": -371,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2233,7 +2159,6 @@
       "x": 172,
       "y": -343,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2267,7 +2192,6 @@
       "x": 133,
       "y": -286,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2284,7 +2208,6 @@
       "x": 98,
       "y": -300,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -2301,7 +2224,6 @@
       "x": 86,
       "y": -337,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2318,7 +2240,6 @@
       "x": 108,
       "y": -368,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2352,7 +2273,6 @@
       "x": -81,
       "y": -378,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2369,7 +2289,6 @@
       "x": -84,
       "y": -338,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2403,7 +2322,6 @@
       "x": -144,
       "y": -363,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -2420,7 +2338,6 @@
       "x": -118,
       "y": -393,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2437,7 +2354,7 @@
       "x": -344,
       "y": 198,
       "name": "Untouchable",
-      "description": "Your abilities get +5% increased damage for every second you go without taking damage, up to +100% after 20 seconds. Every hit you take sets it back 1 second for every 1% of your max health it takes.",
+      "description": "Your abilities get +5% increased damage for every second without taking damage, up to +100%",
       "icon": "untouchable",
       "attributes": [
         {
@@ -2454,7 +2371,6 @@
       "x": -300,
       "y": 198,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -2471,7 +2387,6 @@
       "x": -317,
       "y": 232,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2488,7 +2403,6 @@
       "x": -354,
       "y": 241,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -2505,7 +2419,6 @@
       "x": -384,
       "y": 217,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2539,7 +2452,6 @@
       "x": -354,
       "y": 155,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2556,7 +2468,6 @@
       "x": -317,
       "y": 164,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -2590,7 +2501,6 @@
       "x": 300,
       "y": 198,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2607,7 +2517,6 @@
       "x": 317,
       "y": 164,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2624,7 +2533,6 @@
       "x": 354,
       "y": 155,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2658,7 +2566,6 @@
       "x": 384,
       "y": 217,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2675,7 +2582,6 @@
       "x": 354,
       "y": 241,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2692,7 +2598,6 @@
       "x": 317,
       "y": 232,
       "name": "+7.5% Toughness",
-      "description": "Toughness divides all the damage you take. +100% halves it.",
       "icon": "toughness",
       "attributes": [
         {
@@ -2728,7 +2633,6 @@
       "x": 278,
       "y": -324,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2744,7 +2648,6 @@
       "x": 230,
       "y": -324,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2760,7 +2663,6 @@
       "x": 230,
       "y": -372,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {
@@ -2776,7 +2678,6 @@
       "x": 278,
       "y": -372,
       "name": "+10% All Damage",
-      "description": "All Damage multiplies all the damage you deal, abilities included. +100% doubles it.",
       "icon": "all_damage",
       "attributes": [
         {

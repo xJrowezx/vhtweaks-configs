@@ -20,7 +20,7 @@
               "type": "weighted_target",
               "target": "minecraft:chest",
               "output": {
-                "the_vault:treasure_chest{LootTable:\"the_vault:treasure_chest_lvl50\"}": 1
+                "the_vault:treasure_container{LootTable:\"the_vault:treasure_secret\"}": 1
               }
             }
           ]

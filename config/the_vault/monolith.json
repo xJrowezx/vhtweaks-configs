@@ -18,7 +18,8 @@
   "ringHeight": 3.0,
   "contestedSpeed": 0.0,
   "coldDrainSpeed": 1.0,
-  "secondWaveAt": 0.5,
+  "streamAliveCapWaves": 2.0,
+  "killProgressShare": 0.5,
   "mobHealthPerHeat": 0.1,
   "mobDamagePerHeat": 0.1,
   "waveSpawnMinDistance": 8.0,
@@ -43,6 +44,8 @@
       "mobsPerWave": 3,
       "mobsPerWavePerHeat": 2,
       "mobsPerExtraPlayer": 1,
+      "streamMobsPerSecond": 0.3,
+      "streamMobsPerSecondPerExtraPlayer": 0.1,
       "blessingStacks": {
         "the_vault:jackpot_chests": { "type": "uniform", "min": 3, "max": 6 }
       }
@@ -55,6 +58,8 @@
       "mobsPerWave": 4,
       "mobsPerWavePerHeat": 2,
       "mobsPerExtraPlayer": 1,
+      "streamMobsPerSecond": 0.4,
+      "streamMobsPerSecondPerExtraPlayer": 0.1,
       "blessingStacks": {
         "the_vault:jackpot_chests": { "type": "uniform", "min": 4, "max": 7 }
       }
@@ -67,6 +72,8 @@
       "mobsPerWave": 6,
       "mobsPerWavePerHeat": 2,
       "mobsPerExtraPlayer": 1,
+      "streamMobsPerSecond": 0.6,
+      "streamMobsPerSecondPerExtraPlayer": 0.1,
       "blessingStacks": {
         "the_vault:jackpot_chests": { "type": "uniform", "min": 5, "max": 8 }
       }
@@ -79,6 +86,8 @@
       "mobsPerWave": 8,
       "mobsPerWavePerHeat": 2,
       "mobsPerExtraPlayer": 1,
+      "streamMobsPerSecond": 0.8,
+      "streamMobsPerSecondPerExtraPlayer": 0.1,
       "blessingStacks": {
         "the_vault:jackpot_chests": { "type": "uniform", "min": 6, "max": 9 }
       }
@@ -91,6 +100,8 @@
       "mobsPerWave": 12,
       "mobsPerWavePerHeat": 2,
       "mobsPerExtraPlayer": 1,
+      "streamMobsPerSecond": 1.2,
+      "streamMobsPerSecondPerExtraPlayer": 0.1,
       "blessingStacks": {
         "the_vault:jackpot_chests": { "type": "uniform", "min": 7, "max": 10 }
       }
@@ -103,6 +114,8 @@
       "mobsPerWave": 14,
       "mobsPerWavePerHeat": 2,
       "mobsPerExtraPlayer": 1,
+      "streamMobsPerSecond": 1.4,
+      "streamMobsPerSecondPerExtraPlayer": 0.1,
       "blessingStacks": {
         "the_vault:jackpot_chests": { "type": "uniform", "min": 8, "max": 11 }
       }

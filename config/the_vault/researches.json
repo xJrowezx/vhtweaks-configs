@@ -15,7 +15,8 @@
       },
       "name": "Entangled",
       "cost": 3,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -32,7 +33,8 @@
       },
       "name": "Industrial Foregoing",
       "cost": 8,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -49,7 +51,8 @@
       },
       "name": "Pneumaticraft",
       "cost": 3,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -66,7 +69,8 @@
       },
       "name": "Laser IO",
       "cost": 2,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -89,7 +93,8 @@
         "the_vault:gear/armor/scout/chestplate",
         "the_vault:gear/armor/scout/leggings",
         "the_vault:gear/armor/scout/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -106,7 +111,8 @@
       },
       "name": "Waystones",
       "cost": 1,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -129,7 +135,8 @@
         "the_vault:gear/armor/torch/chestplate",
         "the_vault:gear/armor/torch/leggings",
         "the_vault:gear/armor/torch/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -152,7 +159,8 @@
         "the_vault:gear/armor/trash/chestplate",
         "the_vault:gear/armor/trash/leggings",
         "the_vault:gear/armor/trash/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -176,7 +184,8 @@
         "the_vault:gear/armor/builder/chestplate",
         "the_vault:gear/armor/builder/leggings",
         "the_vault:gear/armor/builder/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -193,7 +202,8 @@
       },
       "name": "Mining Gadgets",
       "cost": 3,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -216,7 +226,8 @@
         "the_vault:gear/armor/arcade/chestplate",
         "the_vault:gear/armor/arcade/leggings",
         "the_vault:gear/armor/arcade/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -239,7 +250,8 @@
         "the_vault:gear/armor/robotic/chestplate",
         "the_vault:gear/armor/robotic/leggings",
         "the_vault:gear/armor/robotic/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -256,7 +268,8 @@
       },
       "name": "Iron Furnaces",
       "cost": 4,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -273,7 +286,8 @@
       },
       "name": "Elevators",
       "cost": 1,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -296,7 +310,8 @@
         "the_vault:gear/armor/xnet/chestplate",
         "the_vault:gear/armor/xnet/leggings",
         "the_vault:gear/armor/xnet/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -313,7 +328,8 @@
       },
       "name": "Modular Routers",
       "cost": 3,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -330,30 +346,8 @@
       },
       "name": "Chunk Loading",
       "cost": 5,
-      "usesKnowledge": true
-    },
-    {
-      "modIds": [
-        "ispawner"
-      ],
-      "restrictions": {
-        "restricts": {
-          "HITTABILITY": false,
-          "BLOCK_INTERACTABILITY": true,
-          "USABILITY": true,
-          "CRAFTABILITY": true,
-          "ENTITY_INTERACTABILITY": false
-        }
-      },
-      "name": "Mob Spawners",
-      "cost": 3,
       "usesKnowledge": true,
-      "discoversModels": [
-        "the_vault:gear/armor/zombie/helmet",
-        "the_vault:gear/armor/zombie/chestplate",
-        "the_vault:gear/armor/zombie/leggings",
-        "the_vault:gear/armor/zombie/boots"
-      ]
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -376,7 +370,8 @@
         "the_vault:gear/armor/botania/chestplate",
         "the_vault:gear/armor/botania/leggings",
         "the_vault:gear/armor/botania/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -399,7 +394,8 @@
         "the_vault:gear/armor/meka_light/chestplate",
         "the_vault:gear/armor/meka_light/leggings",
         "the_vault:gear/armor/meka_light/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -440,7 +436,8 @@
       },
       "name": "Dark Utilities",
       "cost": 1,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -467,7 +464,8 @@
         "the_vault:gear/armor/create/leggings",
         "the_vault:gear/armor/create/boots",
         "the_vault:gear/sword/create_sword"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -484,7 +482,8 @@
       },
       "name": "SNAD",
       "cost": 1,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -501,7 +500,8 @@
       },
       "name": "Cagerium",
       "cost": 3,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -524,7 +524,8 @@
         "the_vault:gear/armor/fairy/chestplate",
         "the_vault:gear/armor/fairy/leggings",
         "the_vault:gear/armor/fairy/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -547,7 +548,8 @@
         "the_vault:gear/armor/flux/chestplate",
         "the_vault:gear/armor/flux/leggings",
         "the_vault:gear/armor/flux/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -570,7 +572,8 @@
         "the_vault:gear/armor/thermal/chestplate",
         "the_vault:gear/armor/thermal/leggings",
         "the_vault:gear/armor/thermal/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -593,7 +596,8 @@
         "the_vault:gear/armor/powah/chestplate",
         "the_vault:gear/armor/powah/leggings",
         "the_vault:gear/armor/powah/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "modIds": [
@@ -616,7 +620,8 @@
         "the_vault:gear/armor/meka_dark/chestplate",
         "the_vault:gear/armor/meka_dark/leggings",
         "the_vault:gear/armor/meka_dark/boots"
-      ]
+      ],
+      "gameruleLock": true
     }
   ],
   "CUSTOM_RESEARCHES": [
@@ -662,7 +667,8 @@
       "entityRestrictions": {},
       "name": "Iron Generators",
       "cost": 1,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "itemRestrictions": {
@@ -714,69 +720,6 @@
             "USABILITY": true,
             "CRAFTABILITY": true
           }
-        },
-        "ae2:molecular_assembler": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "refinedstorage:pattern_grid": {
-          "restricts": {
-            "USABILITY": true,
-            "HITTABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "ae2:pattern_encoding_terminal": {
-          "restricts": {
-            "USABILITY": true,
-            "HITTABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "ae2:pattern_access_terminal": {
-          "restricts": {
-            "USABILITY": true,
-            "HITTABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "ae2:pattern_provider": {
-          "restricts": {
-            "USABILITY": true,
-            "HITTABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "ae2:cable_pattern_provider": {
-          "restricts": {
-            "USABILITY": true,
-            "HITTABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "refinedstorage:crafter": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "ae2:blank_pattern": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "refinedstorage:pattern": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
         }
       },
       "blockRestrictions": {},
@@ -789,7 +732,8 @@
         "the_vault:gear/armor/atomatic/chestplate",
         "the_vault:gear/armor/atomatic/leggings",
         "the_vault:gear/armor/atomatic/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "itemRestrictions": {
@@ -868,7 +812,8 @@
       "entityRestrictions": {},
       "name": "Mekanism QIO",
       "cost": 6,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "itemRestrictions": {
@@ -884,6 +829,22 @@
       "entityRestrictions": {},
       "name": "Vault Compass",
       "cost": 1,
+      "usesKnowledge": true
+    },
+    {
+      "itemRestrictions": {},
+      "blockRestrictions": {},
+      "entityRestrictions": {},
+      "name": "Lodestone",
+      "cost": 3,
+      "usesKnowledge": true
+    },
+    {
+      "itemRestrictions": {},
+      "blockRestrictions": {},
+      "entityRestrictions": {},
+      "name": "Astrolabe",
+      "cost": 5,
       "usesKnowledge": true
     },
     {
@@ -945,21 +906,7 @@
             "CRAFTABILITY": true
           }
         },
-        "vaultintegrations:speed_enhancement": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "vaultintegrations:quantity_enhancement": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
-        },
-        "vaultintegrations:teleport_enhancement": {
+        "vaultintegrations:link_card": {
           "restricts": {
             "HITTABILITY": true,
             "USABILITY": true,
@@ -1029,18 +976,11 @@
       "entityRestrictions": {},
       "name": "Thermal Dynamos",
       "cost": 2,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
-      "itemRestrictions": {
-        "the_vault:bottle{type:\"potion\"}": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
-        }
-      },
+      "itemRestrictions": {},
       "blockRestrictions": {},
       "entityRestrictions": {},
       "name": "Potions",
@@ -1048,15 +988,7 @@
       "usesKnowledge": true
     },
     {
-      "itemRestrictions": {
-        "the_vault:bottle{type:\"mixture\"}": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
-        }
-      },
+      "itemRestrictions": {},
       "blockRestrictions": {},
       "entityRestrictions": {},
       "name": "Mixtures",
@@ -1064,15 +996,7 @@
       "usesKnowledge": true
     },
     {
-      "itemRestrictions": {
-        "the_vault:bottle{type:\"brew\"}": {
-          "restricts": {
-            "HITTABILITY": true,
-            "USABILITY": true,
-            "CRAFTABILITY": true
-          }
-        }
-      },
+      "itemRestrictions": {},
       "blockRestrictions": {},
       "entityRestrictions": {},
       "name": "Brews",
@@ -1093,7 +1017,8 @@
       "entityRestrictions": {},
       "name": "Digital Miner",
       "cost": 6,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "itemRestrictions": {
@@ -1109,7 +1034,8 @@
       "entityRestrictions": {},
       "name": "Phytogenic Insulator",
       "cost": 2,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "itemRestrictions": {
@@ -1138,7 +1064,8 @@
         "the_vault:gear/armor/dank/chestplate",
         "the_vault:gear/armor/dank/leggings",
         "the_vault:gear/armor/dank/boots"
-      ]
+      ],
+      "gameruleLock": true
     },
     {
       "itemRestrictions": {
@@ -1315,7 +1242,8 @@
       "entityRestrictions": {},
       "name": "Barrels",
       "cost": 2,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "itemRestrictions": {
@@ -1338,7 +1266,8 @@
       "entityRestrictions": {},
       "name": "Industrial Mob Farm",
       "cost": 3,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
       "itemRestrictions": {
@@ -1354,16 +1283,54 @@
       "entityRestrictions": {},
       "name": "Botania Flux Field",
       "cost": 2,
-      "usesKnowledge": true
+      "usesKnowledge": true,
+      "gameruleLock": true
     },
     {
-      "itemRestrictions": {},
-      "blockRestrictions": {},
+      "itemRestrictions": {
+        "the_vault:survival_spawner": {
+          "restricts": {
+            "HITTABILITY": false,
+            "USABILITY": true,
+            "CRAFTABILITY": true
+          }
+        },
+        "the_vault:cage_dust": {
+          "restricts": {
+            "HITTABILITY": false,
+            "USABILITY": true,
+            "CRAFTABILITY": true
+          }
+        },
+        "the_vault:cage_piece": {
+          "restricts": {
+            "HITTABILITY": false,
+            "USABILITY": true,
+            "CRAFTABILITY": true
+          }
+        }
+      },
+      "blockRestrictions": {
+        "the_vault:survival_spawner": {
+          "restricts": {
+            "HITTABILITY": false,
+            "BLOCK_INTERACTABILITY": true
+          }
+        }
+      },
       "entityRestrictions": {},
-      "name": "Vault Decks",
-      "cost": 12,
-      "usesKnowledge": true
+      "name": "Mob Spawners",
+      "cost": 3,
+      "usesKnowledge": true,
+      "discoversModels": [
+        "the_vault:gear/armor/zombie/helmet",
+        "the_vault:gear/armor/zombie/chestplate",
+        "the_vault:gear/armor/zombie/leggings",
+        "the_vault:gear/armor/zombie/boots"
+      ],
+      "gameruleLock": true
     },
+
     {
       "itemRestrictions": {
         "woldsvaults:chromatic_iron_angel_ring": {

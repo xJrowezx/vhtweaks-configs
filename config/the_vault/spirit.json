@@ -16,7 +16,8 @@
         "RARE": 1,
         "EPIC": 2,
         "OMEGA": 3,
-        "UNIQUE": 0
+        "UNIQUE": 0,
+        "CHAOTIC": 3
       },
       "toolMaterialCost": {
         "CHROMATIC_IRON_INGOT": 0,
@@ -126,7 +127,8 @@
         "RARE": 2,
         "EPIC": 4,
         "OMEGA": 5,
-        "UNIQUE": 16
+        "UNIQUE": 16,
+        "CHAOTIC": 5
       },
       "toolMaterialCost": {
         "CHROMATIC_IRON_INGOT": 0,
@@ -236,7 +238,8 @@
         "RARE": 4,
         "EPIC": 8,
         "OMEGA": 12,
-        "UNIQUE": 16
+        "UNIQUE": 16,
+        "CHAOTIC": 12
       },
       "toolMaterialCost": {
         "CHROMATIC_IRON_INGOT": 0,
@@ -346,7 +349,8 @@
         "RARE": 5,
         "EPIC": 9,
         "OMEGA": 14,
-        "UNIQUE": 20
+        "UNIQUE": 20,
+        "CHAOTIC": 14
       },
       "toolMaterialCost": {
         "CHROMATIC_IRON_INGOT": 0,
@@ -468,7 +472,9 @@
         "RARE": 8,
         "EPIC": 13,
         "OMEGA": 18,
-        "UNIQUE": 32
+        "UNIQUE": 32,
+        "MYTHIC": 48,
+        "CHAOTIC": 18
       },
       "toolMaterialCost": {
         "CHROMATIC_IRON_INGOT": 0,

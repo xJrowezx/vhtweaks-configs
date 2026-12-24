@@ -2361,6 +2361,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 8,
+                "max": 14
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 8,
+                "max": 14
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 8,
+                "max": 14
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -4774,6 +4837,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 50.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 10,
+                "max": 16
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 10,
+                "max": 16
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 10,
+                "max": 16
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -7187,6 +7313,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 12,
+                "max": 18
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 12,
+                "max": 18
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 12,
+                "max": 18
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -9602,6 +9791,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 12,
+                "max": 21
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 12,
+                "max": 21
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 12,
+                "max": 21
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -12015,6 +12267,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 50.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 15,
+                "max": 24
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 15,
+                "max": 24
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 15,
+                "max": 24
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -12071,8 +12386,8 @@
       {
         "level": 90,
         "type": "bingo",
-        "width": 4,
-        "height": 4,
+        "width": 5,
+        "height": 5,
         "renderer": {
           "type": "bingo"
         },
@@ -14428,6 +14743,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 50.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 18,
+                "max": 27
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 18,
+                "max": 27
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 18,
+                "max": 27
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -16843,6 +17221,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 16,
+                "max": 28
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 16,
+                "max": 28
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 16,
+                "max": 28
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -19256,6 +19697,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 20,
+                "max": 32
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 20,
+                "max": 32
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 20,
+                "max": 32
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -21669,6 +22173,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 24,
+                "max": 36
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 24,
+                "max": 36
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 24,
+                "max": 36
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -24084,6 +24651,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 20,
+                "max": 35
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 20,
+                "max": 35
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 20,
+                "max": 35
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -26497,6 +27127,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 25,
+                "max": 40
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 25,
+                "max": 40
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 25,
+                "max": 40
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -28910,6 +29603,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 30,
+                "max": 45
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 30,
+                "max": 45
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 30,
+                "max": 45
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -31325,6 +32081,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 32,
+                "max": 56
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 32,
+                "max": 56
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 32,
+                "max": 56
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -33738,6 +34557,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 40,
+                "max": 64
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 40,
+                "max": 64
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 40,
+                "max": 64
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -36151,6 +37033,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 48,
+                "max": 72
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 48,
+                "max": 72
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 48,
+                "max": 72
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -38566,6 +39511,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 48,
+                "max": 84
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 48,
+                "max": 84
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 48,
+                "max": 84
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -40979,6 +41987,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 60,
+                "max": 96
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 60,
+                "max": 96
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 60,
+                "max": 96
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -43392,6 +44463,69 @@
               "icon": "the_vault:textures/gui/bingo/killelite.png"
             },
             "weight": 60.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_gilded",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 72,
+                "max": 108
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Gilded Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/gildedbarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_ornate",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 72,
+                "max": 108
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Ornate Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/ornatebarrel.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:dungeon_living",
+            "counter": {
+              "type": "target",
+              "target": {
+                "type": "uniform",
+                "min": 72,
+                "max": 108
+              },
+              "variables": {
+                "targetPlayerContribution": 1.0
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Loot Living Dungeon Barrels",
+              "icon": "the_vault:textures/gui/bingo/livingbarrel.png"
+            },
+            "weight": 100.0
           }
         ],
         "firstBingo": [
@@ -43442,6 +44576,305 @@
               }
             ],
             "weight": 100.0
+          }
+        ]
+      }
+    ],
+    "the_vault:greed_task_challenges": [
+      {
+        "level": 0,
+        "type": "bingo",
+        "width": 3,
+        "height": 1,
+        "renderer": {
+          "type": "bingo"
+        },
+        "firstBingo": [],
+        "subsequentBingo": [],
+        "tasks": [
+          {
+            "type": "kill_entity",
+            "filter": "@the_vault:horde",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 15,
+                "max": 20
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.75
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Kill Horde Mobs",
+              "text": "Kill {target} horde mobs within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidhorde.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "kill_entity",
+            "filter": "@the_vault:assassin",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 4,
+                "max": 6
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.75
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Kill Assassins",
+              "text": "Kill {target} assassins within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidassassin.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:wooden",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 5,
+                "max": 7
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.75
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Wooden Chests",
+              "text": "Loot {target} wooden chests within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidwooden.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:gilded",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 2,
+                "max": 3
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.5
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Gilded Chests",
+              "text": "Loot {target} gilded chests within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidgilded.png"
+            },
+            "weight": 50.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:ornate",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 2,
+                "max": 3
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.5
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Ornate Chests",
+              "text": "Loot {target} ornate chests within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidornate.png"
+            },
+            "weight": 50.0
+          },
+          {
+            "type": "loot_chest",
+            "filter": "@the_vault:living",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 2,
+                "max": 3
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.5
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Living Chests",
+              "text": "Loot {target} living chests within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidliving.png"
+            },
+            "weight": 50.0
+          },
+          {
+            "type": "mine_block",
+            "filter": "the_vault:coin_pile[size=1]",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 3,
+                "max": 4
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.5
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Loot Coins",
+              "text": "Mine {target} coin piles within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/rapidcoins.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "take_damage",
+            "filter": "@the_vault:mobs",
+            "phase": "PRE_MITIGATION",
+            "counter": {
+              "type": "sliding_timed_target",
+              "target": {
+                "type": "uniform",
+                "min": 200.0,
+                "max": 200.0
+              },
+              "window": {
+                "type": "constant",
+                "count": 120
+              },
+              "variables": {
+                "targetPlayerContribution": 0.75
+              }
+            },
+            "renderer": {
+              "type": "bingo",
+              "name": "Rapidly Mitigate Damage",
+              "text": "Take {target} damage from mobs within {window} seconds",
+              "icon": "the_vault:textures/gui/bingo/mitigate_damage.png"
+            },
+            "weight": 100.0
+          },
+          {
+            "type": "take_no_damage",
+            "children": [
+              {
+                "type": "elapsed_seconds",
+                "counter": {
+                  "type": "target",
+                  "target": {
+                    "type": "constant",
+                    "count": 30
+                  },
+                  "variables": {
+                    "targetPlayerContribution": 0.0
+                  }
+                },
+                "renderer": {
+                  "type": "bingo",
+                  "name": "Take No Damage",
+                  "text": "Take no damage for {target} seconds",
+                  "icon": "the_vault:textures/gui/bingo/resilient.png"
+                }
+              }
+            ],
+            "weight": 50.0
+          },
+          {
+            "type": "use_no_mana",
+            "children": [
+              {
+                "type": "elapsed_seconds",
+                "counter": {
+                  "type": "target",
+                  "target": {
+                    "type": "constant",
+                    "count": 45
+                  },
+                  "variables": {
+                    "targetPlayerContribution": 0.0
+                  }
+                },
+                "renderer": {
+                  "type": "bingo",
+                  "name": "Use No Mana",
+                  "text": "Use no mana for {target} seconds",
+                  "icon": "the_vault:textures/gui/bingo/draining.png"
+                }
+              }
+            ],
+            "weight": 50.0
+          },
+          {
+            "type": "deal_no_damage",
+            "children": [
+              {
+                "type": "elapsed_seconds",
+                "counter": {
+                  "type": "target",
+                  "target": {
+                    "type": "constant",
+                    "count": 20
+                  },
+                  "variables": {
+                    "targetPlayerContribution": 0.0
+                  }
+                },
+                "renderer": {
+                  "type": "bingo",
+                  "name": "Deal No Damage",
+                  "text": "Deal no damage for {target} seconds",
+                  "icon": "the_vault:textures/gui/bingo/safezone.png"
+                }
+              }
+            ],
+            "weight": 50.0
           }
         ]
       }

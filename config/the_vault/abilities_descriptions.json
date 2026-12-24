@@ -3,19 +3,15 @@
     "Dash_Base": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
           "text": "Propels you a ",
           "color": "$text"
         },
         {
-          "text": "distance ",
+          "text": "distance",
           "color": "$distance"
         },
         {
-          "text": "in the direction you are facing.\n\n",
+          "text": " in the direction you are facing!\n\n",
           "color": "$text"
         },
         {
@@ -37,27 +33,15 @@
     "Dash_Damage": {
       "description": [
         {
-          "text": "Barrell through those that would bar your path.\n\n",
+          "text": "Turns your dashes into bullets, making you deal a percentage of your ",
           "color": "$text"
         },
         {
-          "text": "Propels you a ",
-          "color": "$text"
-        },
-        {
-          "text": "distance ",
-          "color": "$distance"
-        },
-        {
-          "text": "in the direction you are facing, dealing a percentage of your ",
-          "color": "$text"
-        },
-        {
-          "text": "Attack Damage ",
+          "text": "physical damage",
           "color": "$damage"
         },
         {
-          "text": "to mobs hit. \n\n",
+          "text": " to any mob you hit with your dash.\n\n",
           "color": "$text"
         },
         {
@@ -81,11 +65,27 @@
     "Dash_Warp": {
       "description": [
         {
-          "text": "Cast forth an arrow of transposition.\n\n",
+          "text": "Shoot a ",
           "color": "$text"
         },
         {
-          "text": "Shoot a magic arrow that teleports you to the impact location. Mobs or other players hit with the arrow will instead swap places with you.\n\n",
+          "text": "magic arrow",
+          "color": "$force"
+        },
+        {
+          "text": " that teleports you to its location ",
+          "color": "$text"
+        },
+        {
+          "text": "on impact",
+          "color": "$name"
+        },
+        {
+          "text": "\nIf you hit a mob or another player you swap places with them",
+          "color": "$text"
+        },
+        {
+          "text": ".\n\n",
           "color": "$text"
         },
         {
@@ -375,39 +375,15 @@
     "Ghost_Walk_Base": {
       "description": [
         {
-          "text": "Entwine yourself in the veil of the unseen, hiding all but the most raucous of actions.\n\n",
+          "text": "Makes you invisible for a ",
           "color": "$text"
         },
         {
-          "text": "Makes you ",
-          "color": "$text"
-        },
-        {
-          "text": "Invisible ",
-          "color": "$keyword"
-        },
-        {
-          "text": "until you attack or the ",
-          "color": "$text"
-        },
-        {
-          "text": "duration ",
+          "text": "duration of time",
           "color": "$duration"
         },
         {
-          "text": "expires.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Invisible",
-          "color": "$keyword"
-        },
-        {
-          "text": ": Mobs will not attack or path towards you.\n\n",
+          "text": ". Attacking anything during the Ghost Walk will cancel its effect.\n\n",
           "color": "$text"
         },
         {
@@ -429,39 +405,23 @@
     "Ghost_Walk_Spirit": {
       "description": [
         {
-          "text": "Slip partially into the veil, diminishing your presence.\n\n",
+          "text": "Makes you invisible for a ",
           "color": "$text"
         },
         {
-          "text": "Makes you ",
-          "color": "$text"
-        },
-        {
-          "text": "Invisible ",
-          "color": "$keyword"
-        },
-        {
-          "text": "until you attack, break a block, open a container, or the ",
-          "color": "$text"
-        },
-        {
-          "text": "duration ",
+          "text": "duration of time",
           "color": "$duration"
         },
         {
-          "text": "expires. \n\n",
+          "text": ". Attacking anything, breaking a block, or opening a container during the ",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
+          "text": "Spirit Walk",
+          "color": "$name"
         },
         {
-          "text": "Invisible",
-          "color": "$keyword"
-        },
-        {
-          "text": ": Mobs will not attack or path towards you.\n\n",
+          "text": " will cancel its effect.\n\n",
           "color": "$text"
         },
         {
@@ -482,10 +442,6 @@
     },
     "Heal_Base": {
       "description": [
-        {
-          "text": "Sooth the woes of battle and ameliorate your injuries.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Heals you for an amount of ",
           "color": "$text"
@@ -517,10 +473,6 @@
     "Heal_Cleanse": {
       "description": [
         {
-          "text": "Embrace tranquility to alleviate the conditions that ail you.\n\n",
-          "color": "$text"
-        },
-        {
           "text": "Cleanses negative effects affecting you.\n\n",
           "color": "$text"
         },
@@ -541,11 +493,15 @@
     "Heal_Group": {
       "description": [
         {
-          "text": "A wellspring of rejuvenation emits from you, healing your allies near and far.\n\n",
+          "text": "Allows your Heal to affect all members of your Vault Party.\n\nParty members within the heal's ",
           "color": "$text"
         },
         {
-          "text": "Heals all members of your Vault Party for an amount of ",
+          "text": "radius",
+          "color": "$heal"
+        },
+        {
+          "text": " will be healed for the full amount of ",
           "color": "$text"
         },
         {
@@ -553,15 +509,7 @@
           "color": "$heal"
         },
         {
-          "text": ". Party members outside of the ",
-          "color": "$text"
-        },
-        {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "will only be healed for half the ",
+          "text": " while those outside the radius will heal for half the ",
           "color": "$text"
         },
         {
@@ -593,27 +541,23 @@
     "Hunter_Base": {
       "description": [
         {
-          "text": "Gain the truest of sight, revealing the riches of the vault to guide you through your delve.\n\n",
+          "text": "Highlights all",
           "color": "$text"
         },
         {
-          "text": "Highlight all ",
+          "text": " POI's",
+          "color": "$qhighlight"
+        },
+        {
+          "text": " in a ",
           "color": "$text"
         },
         {
-          "text": "Points of Interest ",
-          "color": "$keyword"
-        },
-        {
-          "text": "within a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius ",
+          "text": "radius",
           "color": "$radius"
         },
         {
-          "text": "for a ",
+          "text": " for a ",
           "color": "$text"
         },
         {
@@ -621,20 +565,40 @@
           "color": "$duration"
         },
         {
-          "text": ". The highlights are visible through blocks. \n\n",
+          "text": " of time.\n\n",
           "color": "$text"
         },
         {
-          "text": "-",
+          "text": "POI's include ",
           "color": "$text"
         },
         {
-          "text": "Points of Interest",
-          "color": "$keyword"
+          "text": "all chests",
+          "color": "$chance"
         },
         {
-          "text": ": Chests, Coins, God Altars, and Objective Points.\n\n",
+          "text": ", ",
           "color": "$text"
+        },
+        {
+          "text": "coins",
+          "color": "$chance"
+        },
+        {
+          "text": ", ",
+          "color": "$text"
+        },
+        {
+          "text": "god altars",
+          "color": "$chance"
+        },
+        {
+          "text": " and ",
+          "color": "$text"
+        },
+        {
+          "text": "objective points",
+          "color": "$chance"
         },
         {
           "text": "\n\n\u2734 Cast Ability ",
@@ -897,107 +861,67 @@
     "Shield_Bash": {
       "description": [
         {
-          "text": "Strike forth with your shield, forcing back those nearby.\n\n",
+          "text": "Dash forward and bash mobs with your shield, dealing an amount of ",
           "color": "$text"
         },
         {
-          "text": "Dash forward, dealing a percentage of your ",
-          "color": "$text"
-        },
-        {
-          "text": "Attack Damage ",
+          "text": "Attack Damage",
           "color": "$damage"
         },
         {
-          "text": "in a ",
+          "text": " in a ",
           "color": "$text"
         },
         {
-          "text": "cone ",
+          "text": "cone",
           "color": "$radius"
         },
         {
-          "text": "in front of you. Additionally, the dash will apply ",
+          "text": " in front of you. Mobs hit by the bash can be ",
           "color": "$text"
         },
         {
-          "text": "Knockback ",
-          "color": "$keyword"
+          "text": "stunned",
+          "color": "$stun"
         },
         {
-          "text": "and ",
+          "text": " and ",
           "color": "$text"
         },
         {
-          "text": "Stun ",
-          "color": "$keyword"
+          "text": "knocked back",
+          "color": "$knockback"
         },
         {
-          "text": "to mobs struck. ",
-          "color": "$text"
-        },
-        {
-          "text": "Knockback ",
-          "color": "$keyword"
-        },
-        {
-          "text": "and ",
-          "color": "$text"
-        },
-        {
-          "text": "Stun ",
-          "color": "$keyword"
-        },
-        {
-          "text": "chance are improved based on ",
+          "text": ", with increasing stun chance and knockback strength based on your ",
           "color": "$text"
         },
         {
           "text": "Block Chance",
-          "color": "$keyword"
-        },
-        {
-          "text": ". For each mob struck, 1 second of ",
-          "color": "$text"
-        },
-        {
-          "text": "cooldown ",
-          "color": "$cooldown"
-        },
-        {
-          "text": " is refunded, up to 80% of the total ",
-          "color": "$text"
-        },
-        {
-          "text": "cooldown",
-          "color": "$cooldown"
+          "color": "$chance"
         },
         {
           "text": ".\n\n",
           "color": "$text"
         },
         {
-          "text": "-",
+          "text": "Each mob hit refunds ",
           "color": "$text"
         },
         {
-          "text": "Knockback",
-          "color": "$keyword"
+          "text": "1 second of cooldown",
+          "color": "$cooldown"
         },
         {
-          "text": ": How far a player or mob is pushed back from one another.\n\n",
+          "text": ", up to ",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
+          "text": "80%",
+          "color": "$chance"
         },
         {
-          "text": "Stun",
-          "color": "$keyword"
-        },
-        {
-          "text": ": The mob will not move or attack for 1 second.\n\n",
+          "text": " of the total cooldown.\n\n",
           "color": "$text"
         },
         {
@@ -1025,27 +949,27 @@
     "Mana_Shield_Base": {
       "description": [
         {
-          "text": "Channel your mana into a protective membrane.\n\n",
+          "text": "Grants a ",
           "color": "$text"
         },
         {
-          "text": "Gain a protective barrier, absorbing all damage until ",
+          "text": "protective barrier",
+          "color": "$absorb"
+        },
+        {
+          "text": " for a ",
           "color": "$text"
         },
         {
-          "text": "Barrier Points ",
-          "color": "$keyword"
-        },
-        {
-          "text": "are depleted or ",
-          "color": "$text"
-        },
-        {
-          "text": "duration ",
+          "text": "limited time",
           "color": "$duration"
         },
         {
-          "text": "expires.\n\n",
+          "text": ", absorbing all incoming damage until the shield is depleted, or the time runs out.",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n",
           "color": "$text"
         },
         {
@@ -1067,27 +991,35 @@
     "Mana_Barrier": {
       "description": [
         {
-          "text": "Compress your mana into and impervious bunker.\n\n",
+          "text": "Summon a magical ",
           "color": "$text"
         },
         {
-          "text": "Summon a stationary Mana Cube around you, with an ",
+          "text": "Mana Cube",
+          "color": "$absorb"
+        },
+        {
+          "text": " around you for a ",
           "color": "$text"
         },
         {
-          "text": "inradius",
-          "color": "$radius"
-        },
-        {
-          "text": ", for a ",
-          "color": "$text"
-        },
-        {
-          "text": "duration",
+          "text": "duration of time",
           "color": "$duration"
         },
         {
-          "text": ". The Mana Cube prevents mobs from passing through, while you can freely pass through.\n\n",
+          "text": ". Mobs can not pass through these ",
+          "color": "$text"
+        },
+        {
+          "text": "blocks",
+          "color": "$absorb"
+        },
+        {
+          "text": " but you can!",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n",
           "color": "$text"
         },
         {
@@ -1111,19 +1043,15 @@
     "Retribution_Base": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "Gives you a mana shield that ",
           "color": "$text"
         },
         {
-          "text": "Channel a protective barrier to redirect a ",
-          "color": "$text"
+          "text": "redirects a percentage",
+          "color": "$absorb"
         },
         {
-          "text": "percentage ",
-          "color": "$keyword"
-        },
-        {
-          "text": "of incoming damage to your ",
+          "text": " of incoming damage to your ",
           "color": "$text"
         },
         {
@@ -1172,10 +1100,6 @@
     },
     "Mana_Shield_Retribution": {
       "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Gives you a powerful aura of vengeance. When activated any incoming damage from mobs will build up ",
           "color": "$text"
@@ -1237,27 +1161,15 @@
     "Mana_Shield_Implode": {
       "description": [
         {
-          "text": "Detonate all the mana within you and unleash its power on those around.\n\n",
+          "text": "Drains all of your mana dealing damage equal to a ",
           "color": "$text"
         },
         {
-          "text": "Drain all of your current ",
-          "color": "$text"
+          "text": "percentage",
+          "color": "$damage"
         },
         {
-          "text": "Mana",
-          "color": "$manaCost"
-        },
-        {
-          "text": ", dealing a percentage of the ",
-          "color": "$text"
-        },
-        {
-          "text": "Mana ",
-          "color": "$manaCost"
-        },
-        {
-          "text": "drained as damage to all mobs within a ",
+          "text": " of the mana drained to all enemies in a ",
           "color": "$text"
         },
         {
@@ -1287,19 +1199,15 @@
     "Mega_Jump_Base": {
       "description": [
         {
-          "text": "Spring forth in a great display of acrobatics.\n\n",
+          "text": "Launch yourself ",
           "color": "$text"
         },
         {
-          "text": "Propels you vertically for a ",
-          "color": "$text"
+          "text": "high into the air",
+          "color": "$range"
         },
         {
-          "text": "distance",
-          "color": "$distance"
-        },
-        {
-          "text": ".\n\n",
+          "text": ". Sprint into it to carry your run into a long leap. Your own jump never gives you fall damage.\n\n",
           "color": "$text"
         },
         {
@@ -1321,27 +1229,31 @@
     "Mega_Jump_Break_Down": {
       "description": [
         {
-          "text": "Embrace your inner mole and burrow through the ground below you.\n\n",
+          "text": "Summon a ",
           "color": "$text"
         },
         {
-          "text": "Drills you downward through blocks for ",
+          "text": "springboard",
+          "color": "$name"
+        },
+        {
+          "text": " at your feet for a ",
           "color": "$text"
         },
         {
-          "text": "distance",
-          "color": "$distance"
+          "text": "duration",
+          "color": "$duration"
         },
         {
-          "text": ", breaking them in a ",
+          "text": ". You and your party bounce ",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
+          "text": "high into the air",
+          "color": "$range"
         },
         {
-          "text": "as you descend.\n\n",
+          "text": " when you step on it, with no fall damage. Sneak to walk across without bouncing. The cooldown starts when it folds away.\n\n",
           "color": "$text"
         },
         {
@@ -1353,21 +1265,17 @@
         "cooldown",
         "manaCost",
         "rangeVertical",
-        "radius"
+        "adjustedDuration"
       ],
       "next": [
         "cooldown",
         "manaCost",
         "rangeVertical",
-        "radius"
+        "adjustedDuration"
       ]
     },
     "Mega_Jump_Break_Up": {
       "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Launches you upward and breaks blocks you jump into.\n\nThis ability only works inside vaults.\n\n",
           "color": "$text"
@@ -1391,15 +1299,11 @@
     "Nova_Base": {
       "description": [
         {
-          "text": "Erupt with a wave of devastating power, damaging all that are nearby.\n\n",
-          "color": "$text"
-        },
-        {
           "text": "Deal a percentage of your ",
           "color": "$text"
         },
         {
-          "text": "Ability Power ",
+          "text": "ability power ",
           "color": "$ability_power"
         },
         {
@@ -1411,15 +1315,15 @@
           "color": "$radius"
         },
         {
-          "text": " around yourself, with damage decreasing until the ",
+          "text": " around yourself.\n",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
+          "text": "Nova's ",
+          "color": "$name"
         },
         {
-          "text": "is reached.\n\n",
+          "text": "damage decreases the further away the target is hit in its radius.",
           "color": "$text"
         },
         {
@@ -1443,55 +1347,31 @@
     "Nova_Dot": {
       "description": [
         {
-          "text": "Vent with noxious fumes, afflicting those around with toxins.\n\n",
+          "text": "Poisons mobs around you in a ",
           "color": "$text"
         },
         {
-          "text": "Mobs in a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius ",
+          "text": "radius",
           "color": "$radius"
         },
         {
-          "text": "are ",
+          "text": ", dealing a percentage of your ",
           "color": "$text"
         },
         {
-          "text": "Poisoned",
-          "color": "$poison"
-        },
-        {
-          "text": ", dealing a percentage of ",
-          "color": "$text"
-        },
-        {
-          "text": "Ability Power",
+          "text": "ability power",
           "color": "$ability_power"
         },
         {
-          "text": ", over a ",
+          "text": " as damage over a ",
           "color": "$text"
         },
         {
-          "text": "duration",
+          "text": "duration of time",
           "color": "$duration"
         },
         {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Poison",
-          "color": "$poison"
-        },
-        {
-          "text": ": Deal a percentage of your ability power over its duration, ticking every second. Longer duration increases the amount of ticks and reduces the damage per tick to compensate.\n\n",
+          "text": ". Your poison stacks up to 3 times on a mob, a 4th cast replaces the oldest.\n\n",
           "color": "$text"
         },
         {
@@ -1517,47 +1397,39 @@
     "Nova_Slow": {
       "description": [
         {
-          "text": "Erupt with a torrent of cold, afflicting a frigid bane on those around you.\n\n",
+          "text": "Freezes mobs around you in a ",
           "color": "$text"
         },
         {
-          "text": "Mobs in a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius ",
+          "text": "radius",
           "color": "$radius"
         },
         {
-          "text": "are ",
+          "text": " for a ",
           "color": "$text"
         },
         {
-          "text": "chilled ",
-          "color": "$chilled"
-        },
-        {
-          "text": "for a ",
-          "color": "$text"
-        },
-        {
-          "text": "duration",
+          "text": "duration of time",
           "color": "$duration"
         },
         {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-         {
-          "text": "-",
+          "text": ", then applies ",
           "color": "$text"
         },
         {
-          "text": "Chill",
+          "text": "Hypothermia",
+          "color": "$slowness"
+        },
+        {
+          "text": ", causing them to stay ",
+          "color": "$text"
+        },
+        {
+          "text": "chilled",
           "color": "$chilled"
         },
         {
-          "text": ": Reduce mob speed by 15% per stack.\n\n",
+          "text": " and take damage every 3 seconds.\n\n",
           "color": "$text"
         },
         {
@@ -1575,91 +1447,21 @@
         "cooldown",
         "manaCost",
         "adjustedRadius",
-        "adjustedDuration"
-      ]
-    },
-    "Nova_Burn": {
-      "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Mobs in a radius begin to ",
-          "color": "$text"
-        },
-        {
-          "text": "Burn",
-          "color": "$burn"
-        },
-        {
-          "text": ", dealing a percentage of ",
-          "color": "$text"
-        },
-        {
-          "text": "Ability Power",
-          "color": "$ability_power"
-        },
-        {
-          "text": ", over a ",
-          "color": "$text"
-        },
-        {
-          "text": "duration",
-          "color": "$duration"
-        },
-        {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
-          "color": "$castType"
-        }
-      ],
-      "current": [
-        "cooldown",
-        "manaCost",
-        "adjustedRadius",
-        "ability_power",
-        "adjustedDuration"
-      ],
-      "next": [
-        "cooldown",
-        "manaCost",
-        "adjustedRadius",
-        "ability_power",
         "adjustedDuration"
       ]
     },
     "Rampage_Base": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "Enter a battle frenzy, increasing damage dealt by your ",
           "color": "$text"
         },
         {
-          "text": "While channeling, increase your ",
-          "color": "$text"
-        },
-        {
-          "text": "melee hit damage ",
+          "text": "direct melee hits",
           "color": "$damage"
         },
         {
-          "text": "for non-critical strikes.\n\n",
-          "color": "$text"
-        },
-         {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Melee Hit Damage",
-          "color": "$damage"
-        },
-        {
-          "text": ": Melee attacks while on the ground.\n\n",
+          "text": ". Valid direct melee hits come from fully charged, non-critical melee attacks made by you.\n\n",
           "color": "$text"
         },
         {
@@ -1669,21 +1471,19 @@
       ],
       "current": [
         "damage",
+        "damageTaken",
         "manaCostPerSecond",
         "cooldown"
       ],
       "next": [
         "damage",
+        "damageTaken",
         "manaCostPerSecond",
         "cooldown"
       ]
     },
     "Rampage_Chain": {
       "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Enter a chaining frenzy, giving your direct melee attacks a ",
           "color": "$text"
@@ -1715,10 +1515,6 @@
     "Rampage_Leech": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
           "text": "Enter a leeching frenzy, causing your direct melee attacks to restore health through ",
           "color": "$text"
         },
@@ -1748,10 +1544,6 @@
     },
     "Earthquake_Landmine": {
       "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Summon a ",
           "color": "$text"
@@ -1811,58 +1603,33 @@
     "Stonefall_Base": {
       "description": [
         {
-          "text": "Brace for impact when falling, sending a forceful wave when landing.\n\n",
-          "color": "$text"
-        },
-        {
           "text": "Reduces ",
           "color": "$text"
         },
         {
-          "text": "Fall Damage ",
-          "color": "$keyword"
+          "text": "fall damage",
+          "color": "$damage"
         },
         {
-          "text": "for a ",
+          "text": " when landing while ",
           "color": "$text"
         },
         {
-          "text": "duration",
+          "text": "active",
           "color": "$duration"
         },
         {
-          "text": ". Additionally, apply ",
-          "color": "$text"
-        },
-        {
-          "text": "Knockback ",
-          "color": "$keyword"
-        },
-        {
-          "text": "to mobs within a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius",
+          "text": " knocking back",
           "color": "$radius"
         },
         {
-          "text": ", upon impact.\n\n",
+          "text": " mobs in a radius",
           "color": "$text"
         },
         {
-          "text": "-",
+          "text": ".\n\n",
           "color": "$text"
         },
-        {
-          "text": "Knockback",
-          "color": "$keyword"
-        },
-        {
-          "text": ": How far a player or mob is pushed back from one another.\n\n",
-          "color": "$text"
-        },
-
         {
           "text": "\u2734 Cast Ability ",
           "color": "$castType"
@@ -1888,75 +1655,43 @@
     "Stonefall_Cold": {
       "description": [
         {
-          "text": "Brace for impact when falling, sending a chilling wave when landing.\n\n",
-          "color": "$text"
-        },
-        {
           "text": "Reduces ",
           "color": "$text"
         },
         {
-          "text": "Fall Damage ",
-          "color": "$keyword"
+          "text": "fall damage",
+          "color": "$damage"
         },
         {
-          "text": "for a ",
+          "text": " when landing while ",
           "color": "$text"
         },
         {
-          "text": "duration",
+          "text": "active.\n",
           "color": "$duration"
         },
         {
-          "text": ". Additionally, ",
-          "color": "$text"
-        },
-        {
-          "text": "Chill ",
+          "text": "Chilling",
           "color": "$chilled"
         },
         {
-          "text": "and ",
+          "text": " and creating ",
           "color": "$text"
         },
         {
-          "text": "Glacially Imprison ",
+          "text": "glacial prisons ",
           "color": "$maxGlacialPrison"
         },
         {
-          "text": "mobs within a ",
+          "text": "to mobs in a radius.\n",
           "color": "$text"
         },
         {
-          "text": "radius",
-          "color": "$radius"
-        },
-        {
-          "text": ", upon impact.\n\n",
+          "text": "The radius is affected by fall distance.",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Chill",
-          "color": "$chilled"
-        },
-        {
-          "text": ": Reduce mob speed by 15% per stack.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Glacially Imprisoned",
-          "color": "$maxGlacialPrison"
-        },
-        {
-          "text": ": When a melee attack strikes the mob, it will be executed. Champion or  Elite mobs will instead take 25% of their max hp as damage.\n\n",
+          "text": ".\n\n",
           "color": "$text"
         },
         {
@@ -1986,43 +1721,35 @@
     "Stonefall_Snow": {
       "description": [
         {
-          "text": "Brace for impact when falling, sending a damaging wave when landing.\n\n",
-          "color": "$text"
-        },
-        {
           "text": "Reduces ",
           "color": "$text"
         },
         {
-          "text": "Fall Damage ",
-          "color": "$keyword"
+          "text": "fall damage",
+          "color": "$damage"
         },
         {
-          "text": "for a ",
+          "text": " when landing while ",
           "color": "$text"
         },
         {
-          "text": "duration",
+          "text": "active ",
           "color": "$duration"
         },
         {
-          "text": ". Additionally, deal a percentage of ",
+          "text": "dealing damage based off ",
           "color": "$text"
         },
         {
-          "text": "Ability Power ",
+          "text": "ability power",
           "color": "$ability_power"
         },
         {
-          "text": "to mobs in a ",
+          "text": " to nearby mobs in a radius\nThe radius is increased with your fall distance.",
           "color": "$text"
         },
         {
-          "text": "radius",
-          "color": "$radius"
-        },
-        {
-          "text": ", upon impact.\n\n",
+          "text": ".\n\n",
           "color": "$text"
         },
         {
@@ -2049,10 +1776,6 @@
     },
     "Summon_Eternal_Base": {
       "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Summons your ",
           "color": "$text"
@@ -2086,43 +1809,23 @@
     "Empower_Base": {
       "description": [
         {
-          "text": "Let the spirit of the cheetah bring great speed to your steps.\n\n",
+          "text": "Gives you an aura of ",
           "color": "$text"
         },
         {
-          "text": "Channel an aura of ",
+          "text": "movement speed",
+          "color": "$speed"
+        },
+        {
+          "text": ". Affecting you and other players within ",
           "color": "$text"
         },
         {
-          "text": "Movement Speed",
-          "color": "$keyword"
-        },
-        {
-          "text": ", affecting all players within a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius",
+          "text": "range",
           "color": "$radius"
         },
         {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Movement Speed",
-          "color": "$keyword"
-        },
-        {
-          "text": ": Increases base movement speed while on the ground.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25cf Toggle Ability ",
+          "text": "  while active\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
@@ -2142,42 +1845,25 @@
     "Empower_Ice_Armor": {
       "description": [
         {
-          "text": "Let the depths of winter manifest around, chilling any mob that would dare to strike.\n\n",
+          "text": "Encase yourself in a barrier of frost, ",
           "color": "$text"
         },
         {
-          "text": "Channel an aura of frost, ",
-          "color": "$text"
-        },
-        {
-          "text": "Chilling ",
+          "text": "chilling",
           "color": "$chilled"
         },
         {
-          "text": "any mob that strikes you for a ",
+          "text": " any mob that hits you for a ",
           "color": "$text"
         },
         {
-          "text": "duration",
+          "text": "duration of time",
           "color": "$duration"
         },
         {
-          "text": ".\n\n",
+          "text": " while active\n\n",
           "color": "$text"
         },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Chill",
-          "color": "$chilled"
-        },
-        {
-          "text": ": Reduce mob speed by 15% per stack.\n\n",
-          "color": "$text"
-        },
-
         {
           "text": "\u25cf Toggle Ability ",
           "color": "$castType"
@@ -2199,11 +1885,15 @@
     "Empower_Slowness_Aura": {
       "description": [
         {
-          "text": "Allow the spirit of sloth to permeate through the air around you, slowing all that would enter its range.\n\n",
+          "text": "Gives you an aura of entropy ",
           "color": "$text"
         },
         {
-          "text": "Channel an aura of sloth, slowing all mobs within a ",
+          "text": "slowing down",
+          "color": "$slowness"
+        },
+        {
+          "text": " mobs in a ",
           "color": "$text"
         },
         {
@@ -2211,7 +1901,7 @@
           "color": "$radius"
         },
         {
-          "text": ".\n\n",
+          "text": " around you while active\n\n",
           "color": "$text"
         },
         {
@@ -2230,14 +1920,10 @@
         "cooldown"
       ]
     },
-    "Empower_Fire_Aura": {
+    "Taunt_Base": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Applies a Burn stack per second to mobs in a ",
+          "text": "Taunts mobs around you in a ",
           "color": "$text"
         },
         {
@@ -2245,82 +1931,43 @@
           "color": "$radius"
         },
         {
-          "text": ". Each damage tick deals a percentage of your"
-        },
-        {
-          "text": " ability power ",
-          "color": "$ability_power"
-        },
-        {
-          "text": "per stack",
+          "text": ", angering them towards you, and making them ",
           "color": "$text"
         },
         {
-          "text": "\n\n\u25cf Toggle Ability ",
-          "color": "$castType"
-        }
-      ],
-      "current": [
-        "adjustedRadius",
-        "percentAbilityPowerPerStack",
-        "manaCostPerSecond",
-        "cooldown"
-      ],
-      "next": [
-        "adjustedRadius",
-        "percentAbilityPowerPerStack",
-        "manaCostPerSecond",
-        "cooldown"
-      ]
-    },
-    "Taunt_Base": {
-      "description": [
+          "text": "vulnerable",
+          "color": "$vulnerable"
+        },
         {
-          "text": "Goad those around you, becoming the center of their attention.\n\n",
+          "text": " for a ",
           "color": "$text"
         },
         {
-          "text": "Forces mobs in a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "around you to continually attack you for a ",
-          "color": "$text"
-        },
-        {
-          "text": "duration",
+          "text": "duration of time",
           "color": "$duration"
         },
         {
-          "text": ". Affected mobs also have ",
+          "text": ".\n\n",
           "color": "$text"
         },
         {
-          "text": "Vulnerability ",
-          "color": "$keyword"
-        },
-        {
-          "text": "applied to them.\n\n",
+          "text": "Each ",
           "color": "$text"
         },
         {
-          "text": "-",
+          "text": "level of Vulnerability",
+          "color": "$vulnerable"
+        },
+        {
+          "text": " increases damage taken to that mob by ",
           "color": "$text"
         },
         {
-          "text": "Vulnerability",
-          "color": "$keyword"
+          "text": "10%",
+          "color": "$vulnerable"
         },
         {
-          "text": ": Increase damage taken by 10% per stack.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": ".\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -2342,47 +1989,23 @@
     "Taunt_Repel": {
       "description": [
         {
-          "text": "Curse those around you with a sense of panic, causing them to withdraw.\n\n",
+          "text": "Fears mobs around you in a ",
           "color": "$text"
         },
         {
-          "text": "Mobs within a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius ",
+          "text": "radius",
           "color": "$radius"
         },
         {
-          "text": "of you are afflicted with ",
+          "text": ". Feared mobs are pushed away and refuse to attack you for a ",
           "color": "$text"
         },
         {
-          "text": "Knockback ",
-          "color": "$keyword"
-        },
-        {
-          "text": ", and will not direct attacks at you for a ",
-          "color": "$text"
-        },
-        {
-          "text": "duration",
+          "text": "duration of time",
           "color": "$duration"
         },
         {
           "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Knockback",
-          "color": "$keyword"
-        },
-        {
-          "text": ": How far a player or mob is pushed back from one another.\n\n",
           "color": "$text"
         },
         {
@@ -2408,27 +2031,7 @@
     "Taunt_Decoy": {
       "description": [
         {
-          "text": "Summon a dummy to distract those that are nearby.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Fire a magic arrow that, when it lands, creates a stationary ",
-          "color": "$text"
-        },
-        {
-          "text": "Clone ",
-          "color": "$keyword"
-        },
-        {
-          "text": "of you. The ",
-          "color": "$text"
-        },
-        {
-          "text": "Clone ",
-          "color": "$keyword"
-        },
-        {
-          "text": "will attract all mobs within a ",
+          "text": "Fires a magic decoy projectile. When it lands, it creates a dummy using your skin that taunts mobs in a ",
           "color": "$text"
         },
         {
@@ -2436,35 +2039,15 @@
           "color": "$radius"
         },
         {
-          "text": ", for a ",
+          "text": " for a ",
           "color": "$text"
         },
         {
-          "text": "duration",
+          "text": "duration of time",
           "color": "$duration"
         },
         {
-          "text": ". ",
-          "color": "$text"
-        },
-        {
-          "text": "Cooldown ",
-          "color": "$cooldown"
-        },
-        {
-          "text": "will only start once the ",
-          "color": "$text"
-        },
-        {
-          "text": "Clone ",
-          "color": "$keyword"
-        },
-        {
-          "text": "duration ",
-          "color": "$duration"
-        },
-        {
-          "text": "has expired.\n\n",
+          "text": ". The cooldown starts after the decoy disappears.\n\n",
           "color": "$text"
         },
         {
@@ -2489,10 +2072,6 @@
     },
     "Taunt_Charm": {
       "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Charms a ",
           "color": "$text"
@@ -2564,19 +2143,15 @@
     "Totem_Base": {
       "description": [
         {
-          "text": "Place a totem that releases an aura of rejuvenation, granting continuous healing to all within its reach.\n\n",
+          "text": "Creates a totem near you that ",
           "color": "$text"
         },
         {
-          "text": "Summon a totem nearby that will ",
-          "color": "$text"
-        },
-        {
-          "text": "heal ",
+          "text": "heals",
           "color": "$heal"
         },
         {
-          "text": "all players in a ",
+          "text": " all players in a ",
           "color": "$text"
         },
         {
@@ -2584,23 +2159,7 @@
           "color": "$radius"
         },
         {
-          "text": ", sending a ",
-          "color": "$text"
-        },
-        {
-          "text": "healing ",
-          "color": "$heal"
-        },
-        {
-          "text": "wave each second of its ",
-          "color": "$text"
-        },
-        {
-          "text": "duration",
-          "color": "duration"
-        },
-        {
-          "text": ".\n\n",
+          "text": " per second.\n\n",
           "color": "$text"
         },
         {
@@ -2626,19 +2185,15 @@
     "Totem_Mana_Regen": {
       "description": [
         {
-          "text": "Conjure a totem to release an aura of mana, improving one's arcane recovery.\n\n",
+          "text": "Creates a totem near you that regenerates ",
           "color": "$text"
         },
         {
-          "text": "Summon a totem nearby that will increase ",
-          "color": "$text"
-        },
-        {
-          "text": "Mana Regen ",
+          "text": "mana",
           "color": "$manaCost"
         },
         {
-          "text": "within its ",
+          "text": " of all players in a ",
           "color": "$text"
         },
         {
@@ -2646,15 +2201,7 @@
           "color": "$radius"
         },
         {
-          "text": ", for a ",
-          "color": "$text"
-        },
-        {
-          "text": "duration",
-          "color": "$duration"
-        },
-        {
-          "text": ".\n\n",
+          "text": " per second.\n\n",
           "color": "$text"
         },
         {
@@ -2680,19 +2227,23 @@
     "Totem_Mob_Damage": {
       "description": [
         {
-          "text": "Summon forth a totem that will be the bane of any within its range, continuously striking all with waves of piercing arcane.\n\n",
+          "text": "Creates a totem near you that does a minimal percentage of your ",
           "color": "$text"
         },
         {
-          "text": "Summon a totem nearby that will damage all mobs for 10% of your ",
-          "color": "$text"
-        },
-        {
-          "text": "Ability Power ",
+          "text": "ability power",
           "color": "$ability_power"
         },
         {
-          "text": "in a ",
+          "text": " to the ",
+          "color": "$text"
+        },
+        {
+          "text": "nearest mobs",
+          "color": "$maxTargets"
+        },
+        {
+          "text": " in a ",
           "color": "$text"
         },
         {
@@ -2700,20 +2251,24 @@
           "color": "$radius"
         },
         {
-          "text": ", sending a wave in ",
+          "text": " on a ",
           "color": "$text"
         },
         {
-          "text": "intervals ",
-          "color": "$duration"
+          "text": "delay",
+          "color": "$delay"
         },
         {
-          "text": "for its ",
+          "text": ". These hits applies any ",
           "color": "$text"
         },
         {
-          "text": "duration",
-          "color": "$duration"
+          "text": "on-hit effects ",
+          "color": "$name"
+        },
+        {
+          "text": "you may have, with the exception of Lucky Hit",
+          "color": "$text"
         },
         {
           "text": ".\n\n",
@@ -2729,6 +2284,7 @@
         "manaCost",
         "adjustedDuration",
         "adjustedRadius",
+        "maxTargets",
         "ability_power",
         "delay"
       ],
@@ -2737,6 +2293,7 @@
         "manaCost",
         "adjustedDuration",
         "adjustedRadius",
+        "maxTargets",
         "ability_power",
         "delay"
       ]
@@ -2744,32 +2301,20 @@
     "Totem_Player_Damage": {
       "description": [
         {
-          "text": "Bring forth a totem to fuel the rage within, granting all allies a boon in their combative actions.\n\n",
+          "text": "Creates a totem near you that increases ",
           "color": "$text"
         },
         {
-          "text": "Summon a totem nearby that will increase ",
-          "color": "$text"
-        },
-        {
-          "text": "Attack Damage ",
+          "text": "physical damage",
           "color": "$damage"
         },
         {
-          "text": "percentage within its ",
+          "text": " of all players in a ",
           "color": "$text"
         },
         {
           "text": "radius",
           "color": "$radius"
-        },
-        {
-          "text": ", for a ",
-          "color": "$text"
-        },
-        {
-          "text": "duration",
-          "color": "$duration"
         },
         {
           "text": ".\n\n",
@@ -2798,19 +2343,15 @@
     "Vein_Miner_Base": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
           "text": "Allows you to mine multiple ",
           "color": "$text"
         },
         {
-          "text": "blocks ",
-          "color": "$radius"
+          "text": "blocks",
+          "color": "$blocks"
         },
         {
-          "text": "at once.\n\n",
+          "text": " at once!\n\n",
           "color": "$text"
         },
         {
@@ -2828,35 +2369,23 @@
     "Vein_Miner_Durability": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "Mines multiple matching ",
           "color": "$text"
         },
         {
-          "text": "Allows you to mine multiple ",
+          "text": "blocks",
+          "color": "$blocks"
+        },
+        {
+          "text": " at once and adds ",
           "color": "$text"
         },
         {
-          "text": "blocks ",
-          "color": "$radius"
+          "text": "Unbreaking",
+          "color": "$unbreaking"
         },
         {
-          "text": "at once, and adds ",
-          "color": "$text"
-        },
-        {
-          "text": "Unbreaking ",
-          "color": "$keyword"
-        },
-        {
-          "text": "levels to the tool being used for the ",
-          "color": "$text"
-        },
-        {
-          "text": "Vein Mine",
-          "color": "$keyword"
-        },
-        {
-          "text": ".\n\n",
+          "text": " levels to the mining item used for the vein mine.\n\n",
           "color": "$text"
         },
         {
@@ -2875,10 +2404,6 @@
     },
     "Vein_Miner_Fortune": {
       "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Mines multiple matching ",
           "color": "$text"
@@ -2916,10 +2441,6 @@
     "Vein_Miner_Void": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
           "text": "Mines multiple matching ",
           "color": "$text"
         },
@@ -2954,42 +2475,29 @@
     "Javelin_Base": {
       "description": [
         {
-          "text": "Hurl a Javelin into your foe.\n\n",
+          "text": "Summon a magical Javelin to hit your foes afar\n\n",
           "color": "$text"
         },
         {
-          "text": "Launch a Javelin, dealing a percentage of ",
+          "text": "Deals an amount of ",
           "color": "$text"
         },
         {
-          "text": "Attack Damage ",
+          "text": "damage ",
           "color": "$damage"
         },
         {
-          "text": "and applying ",
+          "text": "based of your weapon damage and ",
           "color": "$text"
         },
         {
-          "text": "Knockback ",
-          "color": "$keyword"
+          "text": "knocks mobs away ",
+          "color": "$knockback"
         },
         {
-          "text": "to the first mob hit.\n\n",
+          "text": "on impact\n\n",
           "color": "$text"
         },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Knockback",
-          "color": "$keyword"
-        },
-        {
-          "text": ": How far a player or mob is pushed back from one another.\n\n",
-          "color": "$text"
-        },
-
         {
           "text": "\u2734 Cast Ability ",
           "color": "$castType"
@@ -3011,27 +2519,27 @@
     "Javelin_Piercing": {
       "description": [
         {
-          "text": "Launch a Javelin with such force it pierces through your foes.\n\n",
+          "text": "Summon a magical Javelin to hit your foes afar\n\n",
           "color": "$text"
         },
         {
-          "text": "Launch a Javelin, dealing a percentage of ",
+          "text": "Deals an amount of ",
           "color": "$text"
         },
         {
-          "text": "Attack Damage ",
+          "text": "damage ",
           "color": "$damage"
         },
         {
-          "text": "and ",
+          "text": "based of your weapon damage and ",
           "color": "$text"
         },
         {
-          "text": "Piercing ",
-          "color": "$keyword"
+          "text": "pierces an amount of mobs ",
+          "color": "$piercing"
         },
         {
-          "text": "mobs.\n\n",
+          "text": "on impact\n\n",
           "color": "$text"
         },
         {
@@ -3055,48 +2563,32 @@
     "Javelin_Scatter": {
       "description": [
         {
-          "text": "Throw a Javelin that scatters into multiple bouncing Javelins upon impact.\n\n",
+          "text": "Summon a magical Javelin to hit your foes afar\n\n",
           "color": "$text"
         },
         {
-          "text": "Launch a Javelin, dealing a percentage of ",
+          "text": "Deals an amount of ",
           "color": "$text"
         },
         {
-          "text": "Attack Damage ",
+          "text": "damage ",
           "color": "$damage"
         },
         {
-          "text": "and ",
+          "text": "based of your weapon damage and ",
           "color": "$text"
         },
         {
-          "text": "Scattering ",
-          "color": "$keyword"
+          "text": "scatters an amount of javelins ",
+          "color": "$numberOfJavelins"
         },
         {
-          "text": "into multiple ",
+          "text": "on impact ",
           "color": "$text"
         },
         {
-          "text": "Ricocheting ",
-          "color": "$keyword"
-        },
-        {
-          "text": "Javelins upon impact.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Ricocheting",
-          "color": "$keyword"
-        },
-        {
-          "text": ": The projectile of this ability bounces off blocks.\n\n",
-          "color": "$text"
+          "text": "bouncing several times\n\n",
+          "color": "$numberOfBounces"
         },
         {
           "text": "\u2734 Cast Ability ",
@@ -3121,44 +2613,44 @@
     "Javelin_Sight": {
       "description": [
         {
-          "text": "Cast an ethereal javelin to give a glimpse of the wealth hidden around.\n\n",
+          "text": "Shoot a magical ",
           "color": "$text"
         },
         {
-          "text": "Shoot a magical Javelin that, upon impact, highlights all ",
+          "text": "Javelin",
+          "color": "$qhighlight"
+        },
+        {
+          "text": " that scans the area on impact in a ",
           "color": "$text"
         },
         {
-          "text": "Chests ",
-          "color": "$keyword"
-        },
-        {
-          "text": "and ",
-          "color": "$text"
-        },
-        {
-          "text": "Mobs ",
-          "color": "$keyword"
-        },
-        {
-          "text": "within a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius ",
+          "text": "radius",
           "color": "$radius"
         },
         {
-          "text": "of it, for a ",
+          "text": " revealing all ",
           "color": "$text"
         },
         {
-          "text": "duration",
+          "text": "chests",
+          "color": "$qhighlight"
+        },
+        {
+          "text": " and ",
+          "color": "$text"
+        },
+        {
+          "text": "mobs",
+          "color": "$qhighlight"
+        },
+        {
+          "text": " for a ",
+          "color": "$text"
+        },
+        {
+          "text": "duration of time\n\n",
           "color": "$duration"
-        },
-        {
-          "text": ". The highlights are visible through blocks.\n\n",
-          "color": "$text"
         },
         {
           "text": "\u2734 Cast Ability ",
@@ -3181,59 +2673,51 @@
     "Smite_Base": {
       "description": [
         {
-          "text": "Call forth a thunderhead to swell above you, striking out at nearby mobs.\n\n",
+          "text": "While active, ",
           "color": "$text"
         },
         {
-          "text": "Channel a storm cloud around you, causing lightning bolts to strike mobs within its ",
+          "text": "Smite",
+          "color": "$name"
+        },
+        {
+          "text": " will ",
           "color": "$text"
         },
         {
-          "text": "radius ",
+          "text": " periodically ",
+          "color": "$damageInterval"
+        },
+        {
+          "text": " strike a mob within ",
+          "color": "$text"
+        },
+        {
+          "text": " range ",
           "color": "$radius"
         },
         {
-          "text": "for a percentage of ",
+          "text": " dealing a random percentage of your ",
           "color": "$text"
         },
         {
-          "text": "Ability Power",
+          "text": "ability power",
           "color": "$ability_power"
         },
         {
-          "text": ". The lighting bolts strike in ",
+          "text": ", and transferring any ",
           "color": "$text"
         },
         {
-          "text": "intervals",
-          "color": "$duration"
+          "text": "on-hit modifiers ",
+          "color": "$name"
         },
         {
-          "text": ", and can inflict ",
+          "text": "to the target with the exception of Lucky Hit.",
           "color": "$text"
         },
         {
-          "text": "On-hit Effects",
-          "color": "$keyword"
-        },
-        {
-          "text": ", with the exception of Lucky Hit.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "On-hit Effects",
-          "color": "$keyword"
-        },
-        {
-          "text": ": Chaining, Clouds, Echoing, Lucky Hit, Shocking, Stunning.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25cf Toggle Ability ",
+          "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
@@ -3257,23 +2741,43 @@
     "Smite_Thunderstorm": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "While active, ",
           "color": "$text"
         },
         {
-          "text": "Channel a storm cloud around you, causing any mob that touches you to be dealt a percentage of ",
+          "text": "Smite Thunderstorm",
+          "color": "$name"
+        },
+        {
+          "text": " will",
           "color": "$text"
         },
         {
-          "text": "Ability Power",
+          "text": " rain down lightning bolts ",
+          "color": "$damageInterval"
+        },
+        {
+          "text": " striking mobs within a ",
+          "color": "$text"
+        },
+        {
+          "text": " range ",
+          "color": "$radius"
+        },
+        {
+          "text": " dealing a random percentage of your ",
+          "color": "$text"
+        },
+        {
+          "text": "ability power",
           "color": "$ability_power"
         },
         {
-          "text": ".\n\n",
+          "text": ".",
           "color": "$text"
         },
         {
-          "text": "\u25cf Toggle Ability ",
+          "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
@@ -3295,23 +2799,47 @@
     "Smite_Archon": {
       "description": [
         {
-          "text": "Let the aura of the storm manifest around you, shocking any that dare touch you.\n\n",
+          "text": "While active, ",
           "color": "$text"
         },
         {
-          "text": "Channel a storm cloud around you, causing any mob that touches you to be dealt a percentage of ",
+          "text": "Smite Archon",
+          "color": "$name"
+        },
+        {
+          "text": " will turn you in to a spark. Making any mob you physically touch get bolted for a random percentage of your ",
           "color": "$text"
         },
         {
-          "text": "Ability Power",
+          "text": "ability power",
           "color": "$ability_power"
         },
         {
-          "text": ".\n\n",
+          "text": ". ",
           "color": "$text"
         },
         {
-          "text": "\u25cf Toggle Ability ",
+          "text": "Running out of ",
+          "color": "$text"
+        },
+        {
+          "text": "mana",
+          "color": "$text"
+        },
+        {
+          "text": " while it is on burns you out: it can't be turned on again for ",
+          "color": "$text"
+        },
+        {
+          "text": "30 seconds",
+          "color": "$duration"
+        },
+        {
+          "text": ", and Cooldown Speed doesn't shorten that. Turning it off yourself keeps the normal cooldown.",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
@@ -3331,35 +2859,27 @@
     "Shell_Base": {
       "description": [
         {
-          "text": "Channel your inner turtle, and daze those that would dare attack you.\n\n",
+          "text": "While active, ",
           "color": "$text"
         },
         {
-          "text": "Channel a reactive shell around you that causes mobs that strike you to have a chance of being ",
+          "text": "Shell",
+          "color": "$name"
+        },
+        {
+          "text": " will give you hardened skin, giving you a ",
           "color": "$text"
         },
         {
-          "text": "Stunned",
-          "color": "$keyword"
+          "text": " chance to stun mobs",
+          "color": "$chance"
         },
         {
-          "text": ".\n\n",
+          "text": " when getting hit.",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Stun",
-          "color": "$keyword"
-        },
-        {
-          "text": ": The mob will not move or attack for 1 second.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25cf Toggle Ability ",
+          "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
@@ -3379,23 +2899,27 @@
     "Shell_Porcupine": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "While active, ",
           "color": "$text"
         },
         {
-          "text": "Channel an aura that improves your ",
+          "text": "Porcupine",
+          "color": "$name"
+        },
+        {
+          "text": " will increase your",
           "color": "$text"
         },
         {
-          "text": "Thorns Damage",
+          "text": " Thorns Damage",
           "color": "$damage"
         },
         {
-          "text": ".\n\n",
+          "text": ".",
           "color": "$text"
         },
         {
-          "text": "\u25cf Toggle Ability ",
+          "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
@@ -3413,43 +2937,35 @@
     "Shell_Quill": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "While active, ",
           "color": "$text"
         },
         {
-          "text": "Channel an aura that improves your ",
+          "text": "Quill",
+          "color": "$name"
+        },
+        {
+          "text": " will increase your",
           "color": "$text"
         },
         {
-          "text": "Thorns Damage ",
+          "text": " Thorns Damage",
           "color": "$damage"
         },
         {
-          "text": "and allows them to ",
+          "text": " and",
           "color": "$text"
         },
         {
-          "text": "Chain ",
-          "color": "$chaining"
+          "text": " chain your thorns ",
+          "color": "$chains"
         },
         {
-          "text": "to additional mobs.\n\n",
+          "text": "to hit additional targets.",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Chaining",
-          "color": "$chaining"
-        },
-        {
-          "text": ": Deal damage to another nearby mob, with each additional chain halving the damage dealt by the previous chain.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25cf Toggle Ability ",
+          "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
@@ -3471,31 +2987,35 @@
     "Fireball_Base": {
       "description": [
         {
-          "text": "Summon a magical fireball to incinerate masses of foes.\n\n",
+          "text": "Summon a magical Fireball to hit your foes afar\n\n",
           "color": "$text"
         },
         {
-          "text": "Launch a ball of fire, exploding upon impact and dealing a percentage of ",
+          "text": "Deals an amount of ",
           "color": "$text"
         },
         {
-          "text": "Ability Power ",
+          "text": "damage ",
           "color": "$ability_power"
         },
         {
-          "text": "in a ",
+          "text": "based of your ability power.",
           "color": "$text"
         },
         {
-          "text": "radius",
-          "color": "$radius"
-        },
-        {
-          "text": ".\n\n",
+          "text": "\nThe further it flies, the harder it hits: ",
           "color": "$text"
         },
         {
-          "text": "\u2734 Cast Ability ",
+          "text": "40%",
+          "color": "$ability_power"
+        },
+        {
+          "text": " of its damage up close, full damage from 8 blocks away. Your own blast never hurts you.",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -3515,35 +3035,23 @@
     "Fireball_Volley": {
       "description": [
         {
-          "text": "Conjure a bouncing ball of fire, incinerating all it passes through.\n\n",
+          "text": "Summon a magical bouncing Fireball that ",
           "color": "$text"
         },
         {
-          "text": "Launch a ",
-          "color": "$text"
-        },
-        {
-          "text": "Ricocheting ",
-          "color": "$keyword"
-        },
-        {
-          "text": "ball of fire, dealing a percentage of ",
-          "color": "$text"
-        },
-        {
-          "text": "Ability Power ",
+          "text": "scorches ",
           "color": "$ability_power"
         },
         {
-          "text": "to any mobs it ",
+          "text": "mobs in its path and deals an amount of ",
           "color": "$text"
         },
         {
-          "text": "Pierces ",
-          "color": "$keyword"
+          "text": "damage ",
+          "color": "$ability_power"
         },
         {
-          "text": " through. After a ",
+          "text": "based of your ability power.\nAfter a ",
           "color": "$text"
         },
         {
@@ -3551,7 +3059,7 @@
           "color": "$duration"
         },
         {
-          "text": ", the ball of fire will explode in a ",
+          "text": " of time, it explodes in a ",
           "color": "$text"
         },
         {
@@ -3559,23 +3067,11 @@
           "color": "$radius"
         },
         {
-          "text": ".\n\n",
+          "text": " dealing its full damage.",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Ricocheting",
-          "color": "$keyword"
-        },
-        {
-          "text": ": The projectile of this ability bounces off blocks.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -3597,43 +3093,39 @@
     "Fireball_Fireshot": {
       "description": [
         {
-          "text": "Invoke a small ball of fire, striking at mobs from afar.\n\n",
+          "text": "Summon a small magical fireshot to hit mobs from afar\n\n",
           "color": "$text"
         },
         {
-          "text": "Summon a small ball of fire, dealing a percentage of ",
+          "text": "Deals an amount of ",
           "color": "$text"
         },
         {
-          "text": "Ability Power ",
+          "text": "damage ",
           "color": "$ability_power"
         },
         {
-          "text": "to the first mob it hits. Additionally, ",
+          "text": "based of your ",
           "color": "$text"
         },
         {
-          "text": "On-hit Effects ",
-          "color": "$keyword"
+          "text": "ability power",
+          "color": "$ability_power"
         },
         {
-          "text": "are transferred, with the exception of Lucky Hit.\n\n",
+          "text": ", and transfers any ",
           "color": "$text"
         },
         {
-          "text": "-",
+          "text": "on-hit effects ",
+          "color": "$name"
+        },
+        {
+          "text": "from you with the exception of Lucky Hit.",
           "color": "$text"
         },
         {
-          "text": "On-hit Effects",
-          "color": "$keyword"
-        },
-        {
-          "text": ": Chaining, Clouds, Echoing, Lucky Hit, Shocking, Stunning.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -3651,47 +3143,39 @@
     "Storm_Arrow_Base": {
       "description": [
         {
-          "text": "Call forth a roiling thunderhead to spread across the field of battle, striking down with lightning upon the mobs below.\n\n",
+          "text": "Shoot an arrow that creates a storm above upon impact\n\n",
           "color": "$text"
         },
         {
-          "text": "Launch an arrow that conjures a storm above where it impacts. Lightning will strike in ",
+          "text": "Deals a random amount of ",
           "color": "$text"
         },
         {
-          "text": "intervals",
-          "color": "$duration"
-        },
-        {
-          "text": ", hitting a mob within its ",
-          "color": "$text"
-        },
-        {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "for a percentage of ",
-          "color": "$text"
-        },
-        {
-          "text": "Ability Power",
+          "text": "damage ",
           "color": "$ability_power"
         },
         {
-          "text": ", until the ",
+          "text": "based of your ability power. The storm cloud stays for a ",
           "color": "$text"
         },
         {
-          "text": "duration ",
+          "text": "duration",
           "color": "$duration"
         },
         {
-          "text": "ends.\n\n",
+          "text": " and will ",
           "color": "$text"
         },
         {
-          "text": "\u2734 Cast Ability ",
+          "text": "strike",
+          "color": "$duration"
+        },
+        {
+          "text": " every so often.",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -3715,55 +3199,39 @@
     "Storm_Arrow_Blizzard": {
       "description": [
         {
-          "text": "Conjure a blizzard to rain down spears of ice, freezing struck mobs solid and susceptible to being shattered.\n\n",
+          "text": "Shoot an arrow that creates an ice storm above upon impact\n\n",
           "color": "$text"
         },
         {
-          "text": "Launch an arrow that conjures a storm above where it impacts. Icicles will strike in ",
+          "text": "Each ice shard will freeze mobs on hit for a ",
           "color": "$text"
         },
         {
-          "text": "intervals",
+          "text": "duration.",
           "color": "$duration"
         },
         {
-          "text": ", hitting a mob within its ",
+          "text": " Also has a ",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
+          "text": "chance",
+          "color": "$chance"
         },
         {
-          "text": "and ",
+          "text": " to glacially imprison the mob for a ",
           "color": "$text"
         },
         {
-          "text": "Chilling ",
-          "color": "$chilled"
-        },
-        {
-          "text": "them, until the ",
-          "color": "$text"
-        },
-        {
-          "text": "duration ",
+          "text": "duration",
           "color": "$duration"
         },
         {
-          "text": "ends. Additionally, struck mobs have a chance to be ",
+          "text": " every so often.",
           "color": "$text"
         },
         {
-          "text": "Glacially Imprisoned",
-          "color": "$maxGlacialPrison"
-        },
-        {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -3791,51 +3259,39 @@
     "Battle_Cry_Base": {
       "description": [
         {
-          "text": "The thrill of the fight fuels your frenzy, raising your power with that of the foes around you.\n\n",
+          "text": "Drain the essence of mobs around you, gathering ",
           "color": "$text"
         },
         {
-          "text": "Gain ",
+          "text": "Battle Cry stacks ",
+          "color": "$maxStacks"
+        },
+        {
+          "text": "and release an ",
           "color": "$text"
         },
         {
-          "text": "Battle Cry Stacks ",
-          "color": "$keyword"
+          "text": "amount ",
+          "color": "$stacksUsedPerHit"
         },
         {
-          "text": "based on the amount and difficulty of mobs within a ",
+          "text": "of stacks, giving you ",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "of you. Your next on-hit attack uses stacks to deal a percentage of ",
-          "color": "$text"
-        },
-        {
-          "text": "Attack Damage",
+          "text": "bonus attack damage ",
           "color": "$damage"
         },
         {
-          "text": ", continuing until either the ",
+          "text": "on your next direct on-hit attack.\nThe stacks will fizzle after a ",
           "color": "$text"
         },
         {
-          "text": "Battle Cry Stacks ",
-          "color": "$keyword"
-        },
-        {
-          "text": "are all consumed, or the ",
-          "color": "$text"
-        },
-        {
-          "text": "duration ",
+          "text": "duration of time ",
           "color": "$duration"
         },
         {
-          "text": "ends.\n\n",
+          "text": "if not used.\n\n",
           "color": "$text"
         },
         {
@@ -3865,51 +3321,39 @@
     "Battle_Cry_Spectral_Strike": {
       "description": [
         {
-          "text": "Turn the arcane aura of nearby foes into your power.\n\n",
+          "text": "Drain the essence of mobs around you, gathering ",
           "color": "$text"
         },
         {
-          "text": "Gain ",
+          "text": "Battle Cry stacks ",
+          "color": "$maxStacks"
+        },
+        {
+          "text": "and release an ",
           "color": "$text"
         },
         {
-          "text": "Battle Cry Stacks ",
-          "color": "$keyword"
+          "text": "amount ",
+          "color": "$stacksUsedPerHit"
         },
         {
-          "text": "based on the amount and difficulty of mobs within a ",
+          "text": "of stacks, adding ",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
+          "text": "ability power ",
+          "color": "$abilityPowerPerStack"
         },
         {
-          "text": "of you. Your next on-hit attack uses stacks to deal a percentage of ",
+          "text": "as damage, on your next direct on-hit attack.\nThe stacks will fizzle after a ",
           "color": "$text"
         },
         {
-          "text": "Ability Power",
-          "color": "$ability_power"
-        },
-        {
-          "text": ", continuing until either the ",
-          "color": "$text"
-        },
-        {
-          "text": "Battle Cry Stacks ",
-          "color": "$keyword"
-        },
-        {
-          "text": "are all consumed, or the ",
-          "color": "$text"
-        },
-        {
-          "text": "duration ",
+          "text": "duration of time ",
           "color": "$duration"
         },
         {
-          "text": "ends.\n\n",
+          "text": "if not used.\n\n",
           "color": "$text"
         },
         {
@@ -3939,63 +3383,39 @@
     "Battle_Cry_Lucky_Strike": {
       "description": [
         {
-          "text": "Steal the fortune of those around you, improving your odds on your next strike.\n\n",
+          "text": "Drain the essence of mobs around you, gathering ",
           "color": "$text"
         },
         {
-          "text": "Gain ",
+          "text": "Battle Cry stacks ",
+          "color": "$maxStacks"
+        },
+        {
+          "text": "and release an ",
           "color": "$text"
         },
         {
-          "text": "Battle Cry Stacks ",
-          "color": "$keyword"
+          "text": "amount ",
+          "color": "$stacksUsedPerHit"
         },
         {
-          "text": "based on the amount and difficulty of mobs within a ",
+          "text": "of stacks, giving you ",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "of you. Your next on-hit attack uses stacks to increase ",
-          "color": "$text"
-        },
-        {
-          "text": "Lucky Hit Chance",
+          "text": "bonus Lucky Hit chance ",
           "color": "$luckyHit"
         },
         {
-          "text": ", continuing until either the ",
+          "text": "on your next direct on-hit attack.\nThe stacks will fizzle after a ",
           "color": "$text"
         },
         {
-          "text": "Battle Cry Stacks ",
-          "color": "$keyword"
-        },
-        {
-          "text": "are all consumed, or the ",
-          "color": "$text"
-        },
-        {
-          "text": "duration ",
+          "text": "duration of time ",
           "color": "$duration"
         },
         {
-          "text": "ends.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Lucky Hit",
-          "color": "$luckyHit"
-        },
-        {
-          "text": ": Increase the damage of the melee hit by 50%.\n\n",
+          "text": "if not used.\n\n",
           "color": "$text"
         },
         {
@@ -4025,67 +3445,43 @@
     "Ice_Bolt_Base": {
       "description": [
         {
-          "text": "Invoke a small ice shard, striking and chilling mobs mobs from afar.\n\n",
+          "text": "Summon a small Ice Bolt, dealing ",
           "color": "$text"
         },
         {
-          "text": "Launch an Icicle, dealing ",
-          "color": "$text"
-        },
-        {
-          "text": "Attack Damage ",
+          "text": "flat and attack damage",
           "color": "$damage"
         },
         {
-          "text": "to the first mob hit, and ",
+          "text": " and ",
           "color": "$text"
         },
         {
-          "text": "Chilling ",
+          "text": "chilling",
           "color": "$chilled"
         },
         {
-          "text": "them for a ",
+          "text": " mobs hit for a duration of time. Hitting an already ",
           "color": "$text"
         },
         {
-          "text": "duration",
-          "color": "$duration"
-        },
-        {
-          "text": ". Hitting a ",
-          "color": "$text"
-        },
-        {
-          "text": "Chilled ",
+          "text": "chilled",
           "color": "$chilled"
         },
         {
-          "text": "mob with the Icicle will cause the bolt to ",
+          "text": " mob can ",
           "color": "$text"
         },
         {
-          "text": "Splinter ",
-          "color": "$keyword"
+          "text": "splinter",
+          "color": "$damage"
         },
         {
-          "text": "into multiple Icicles, launching in four directions and doing reduced damage.\n\n",
+          "text": " the bolt in a cross, dealing reduced total damage.",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Chill",
-          "color": "$chilled"
-        },
-        {
-          "text": ": Reduce mob speed by 15% per stack.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -4111,19 +3507,31 @@
     "Ice_Bolt_Blast": {
       "description": [
         {
-          "text": "Summon a magical iceball to freeze masses of foes.\n\n",
+          "text": "Fire a heavy Glacial Blast. Directly hitting a mob ",
           "color": "$text"
         },
         {
-          "text": "Launch a ball of ice, dealing a percentage of ",
+          "text": "glacially imprisons",
+          "color": "$maxGlacialPrison"
+        },
+        {
+          "text": " it and deals ",
           "color": "$text"
         },
         {
-          "text": "Attack Damage ",
+          "text": "attack damage",
           "color": "$damage"
         },
         {
-          "text": "to mobs within a ",
+          "text": ". The impact also ",
+          "color": "$text"
+        },
+        {
+          "text": "chills",
+          "color": "$chilled"
+        },
+        {
+          "text": " mobs in a ",
           "color": "$text"
         },
         {
@@ -4131,47 +3539,7 @@
           "color": "$radius"
         },
         {
-          "text": ". Mobs hit directly with the ball of ice are ",
-          "color": "$text"
-        },
-        {
-          "text": "Glacially Imprisoned",
-          "color": "$maxGlacialPrison"
-        },
-        {
-          "text": ", while other mobs within the radius are ",
-          "color": "$text"
-        },
-        {
-          "text": "Chilled",
-          "color": "$chilled"
-        },
-        {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Chill",
-          "color": "$chilled"
-        },
-        {
-          "text": ": Reduce mob speed by 15% per stack.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Glacially Imprisoned",
-          "color": "$maxGlacialPrison"
-        },
-        {
-          "text": ": When a melee attack strikes the mob, it will be executed. Champion or  Elite mobs will instead take 25% of their max hp as damage.\n\n",
+          "text": ", but splash targets are not glacially imprisoned.\n\n",
           "color": "$text"
         },
         {
@@ -4201,31 +3569,35 @@
     "Arcane_Base": {
       "description": [
         {
-          "text": "Loose a continuous barrage of dense mana.\n\n",
+          "text": "Channel a magical beam to melt mobs quickly by dealing a percentage of your ",
           "color": "$text"
         },
         {
-          "text": "Channel a beam a set ",
-          "color": "$text"
-        },
-        {
-          "text": "distance ",
-          "color": "$distance"
-        },
-        {
-          "text": "in front of you, damaging each mob it contacts for a percentage of your ",
-          "color": "$text"
-        },
-        {
-          "text": "Ability Power",
+          "text": "ability power",
           "color": "$ability_power"
         },
         {
-          "text": ".\n\n",
+          "text": " every half second in its ",
           "color": "$text"
         },
         {
-          "text": "\u25cf Hold Ability",
+          "text": "distance",
+          "color": "$distance"
+        },
+        {
+          "text": ".\n\nArcane drains the ",
+          "color": "$text"
+        },
+        {
+          "text": "mana cost",
+          "color": "$manaCost"
+        },
+        {
+          "text": " each second while being channeled.",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n\u25cf Hold Ability",
           "color": "$castType"
         }
       ],
@@ -4243,43 +3615,43 @@
     "Arcane_Rail": {
       "description": [
         {
-          "text": "Forge your mana into a dense rod, and launch it forth with devastating damage and speed.\n\n",
+          "text": "Summon a magical Arcane Rail to hit a single mob with incredible power",
           "color": "$text"
         },
         {
-          "text": "Launch a beam that deals a percentage of your ",
+          "text": ", dealing a percentage of your ",
           "color": "$text"
         },
         {
-          "text": "Ability Power ",
+          "text": "ability power",
           "color": "$ability_power"
         },
         {
-          "text": "to the first mob it hits. Additionally, ",
+          "text": " in damage, and triggering ",
           "color": "$text"
         },
         {
-          "text": "On-hit Effects ",
-          "color": "$keyword"
+          "text": "on-hit effects ",
+          "color": "$name"
         },
         {
-          "text": "are transferred, with the exception of Lucky Hit.\n\n",
+          "text": "like ",
           "color": "$text"
         },
         {
-          "text": "-",
+          "text": "Clouds",
+          "color": "$name"
+        },
+        {
+          "text": " and ",
           "color": "$text"
         },
         {
-          "text": "On-hit Effects",
-          "color": "$keyword"
+          "text": "Chaining",
+          "color": "$chaining"
         },
         {
-          "text": ": Chaining, Clouds, Echoing, Lucky Hit, Shocking, Stunning.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -4297,19 +3669,7 @@
     "Earthquake_Base": {
       "description": [
         {
-          "text": "Stomp the ground with tremendous force, causing a wave of devastating damage to all around you.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Release multiple waves in a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius",
-          "color": "$radius"
-        },
-        {
-          "text": ". The waves deal a percentage of your ",
+          "text": "Call forth an immediate earthquake shock where you stand, dealing damage based on your ",
           "color": "$text"
         },
         {
@@ -4317,27 +3677,31 @@
           "color": "$damage"
         },
         {
-          "text": ", decreasing the further they go, and will apply ",
+          "text": " and ",
           "color": "$text"
         },
         {
-          "text": "Knockback",
-          "color": "$keyword"
+          "text": "knocking back",
+          "color": "$knockback"
         },
         {
-          "text": " to mobs they hit.\n\n",
+          "text": " hostile mobs in a ",
           "color": "$text"
         },
         {
-          "text": "-",
+          "text": "radius",
+          "color": "$radius"
+        },
+        {
+          "text": ". The quake repeats as ",
           "color": "$text"
         },
         {
-          "text": "Knockback",
-          "color": "$keyword"
+          "text": "aftershocks",
+          "color": "$damageInterval"
         },
         {
-          "text": ": How far a player or mob is pushed back from one another.\n\n",
+          "text": " at fixed intervals. Damage decreases the further mobs are from the center.\n\n",
           "color": "$text"
         },
         {
@@ -4367,19 +3731,23 @@
     "Implode_Life_Tap": {
       "description": [
         {
-          "text": "Sacrifice your life-force to unleash a damaging surge.\n\n",
+          "text": "Drain 80% of your ",
           "color": "$text"
         },
         {
-          "text": "Drain 80% of your current health, dealing damage based on the amount of ",
-          "color": "$text"
-        },
-        {
-          "text": "hitpoints ",
+          "text": "remaining health",
           "color": "$health"
         },
         {
-          "text": "drained to mobs within a ",
+          "text": " dealing damage per ",
+          "color": "$text"
+        },
+        {
+          "text": "hitpoint drained",
+          "color": "$damage"
+        },
+        {
+          "text": " to all mobs in a ",
           "color": "$text"
         },
         {
@@ -4387,8 +3755,12 @@
           "color": "$radius"
         },
         {
-          "text": ".\n\n",
+          "text": " around you.\n\n",
           "color": "$text"
+        },
+        {
+          "text": "Note, 1 heart is 2 hitpoints.",
+          "color": "$darkgray"
         },
         {
           "text": "\n\n\u2734 Cast Ability ",
@@ -4409,31 +3781,43 @@
     "Chain_Lightning_Base": {
       "description": [
         {
-          "text": "Call forth a bolt of lightning that chains from one foe to the next.\n\n",
+          "text": "Conjure a lightning arrow that calls a ",
           "color": "$text"
         },
         {
-          "text": "Launch an arrow that calls down a chaining lightning bolt, dealing a percentage of your ",
+          "text": "lightning strike",
+          "color": "$name"
+        },
+        {
+          "text": " on impact, dealing ",
           "color": "$text"
         },
         {
-          "text": "Ability Power ",
+          "text": "lightning damage",
+          "color": "$lightning"
+        },
+        {
+          "text": " based on your ",
+          "color": "$text"
+        },
+        {
+          "text": "Ability Power",
           "color": "$ability_power"
         },
         {
-          "text": "to each mob within a ",
+          "text": " and spreads to mobs in a ",
           "color": "$text"
         },
         {
-          "text": "radius",
-          "color": "$radius"
+          "text": "range",
+          "color": "$range"
         },
         {
-          "text": ".\n\n",
+          "text": " around the impact.",
           "color": "$text"
         },
         {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -4454,10 +3838,6 @@
     },
     "Chain_Lightning_Orbs": {
       "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Launches a slow-moving ",
           "color": "$text"
@@ -4509,19 +3889,23 @@
     "Grenade_Base": {
       "description": [
         {
-          "text": "Launch a cube of plasma, sticking to mobs and exploding.\n\n",
+          "text": "Throw a mysterious, powerful ",
           "color": "$text"
         },
         {
-          "text": "Launch a cube that bounces and explodes, dealing a percentage of ",
+          "text": "Chaos Cube",
+          "color": "$qhighlight"
+        },
+        {
+          "text": " that bounces unpredictably before exploding, dealing ",
           "color": "$text"
         },
         {
-          "text": "Attack Damage ",
+          "text": "Attack Damage",
           "color": "$damage"
         },
         {
-          "text": "in a ",
+          "text": " scaled damage in a ",
           "color": "$text"
         },
         {
@@ -4529,7 +3913,11 @@
           "color": "$radius"
         },
         {
-          "text": ".\n\n",
+          "text": ".",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n",
           "color": "$text"
         },
         {
@@ -4553,55 +3941,59 @@
     "Toxic_Grenade": {
       "description": [
         {
-          "text": "Throw a vial of toxic liquid, releasing a cloud of noxious fumes.\n\n",
+          "text": "Throw a ",
           "color": "$text"
         },
         {
-          "text": "Launch a vial that bounces and explodes, and all mobs in a ",
+          "text": "Toxic",
+          "color": "$poison"
+        },
+        {
+          "text": ", ",
           "color": "$text"
         },
         {
-          "text": "radius ",
+          "text": "poison",
+          "color": "$poison"
+        },
+        {
+          "text": "-infused vial that bounces around. Every bounce leaves a ",
+          "color": "$text"
+        },
+        {
+          "text": "poison pool",
+          "color": "$poison"
+        },
+        {
+          "text": " on the floor for 3 seconds that poisons mobs walking through it for 30% of the vial's poison, up to 3 pools. When it shatters it poisons every mob in a ",
+          "color": "$text"
+        },
+        {
+          "text": "radius",
           "color": "$radius"
         },
         {
-          "text": "of it are ",
+          "text": ", dealing ",
           "color": "$text"
         },
         {
-          "text": "Poisoned",
-          "color": "$poison"
-        },
-        {
-          "text": ", dealing a percentage of ",
-          "color": "$text"
-        },
-        {
-          "text": "Ability Power ",
+          "text": "Ability Power",
           "color": "$ability_power"
         },
         {
-          "text": "over a ",
+          "text": " scaled damage over a certain ",
           "color": "$text"
         },
         {
-          "text": "duration",
+          "text": "amount of time",
           "color": "$duration"
         },
         {
-          "text": ".\n\n",
+          "text": ".",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Poison",
-          "color": "$poison"
-        },
-        {
-          "text": ": Deal a percentage of your ability power over its duration, ticking every second. Longer duration increases the amount of ticks and reduces the damage per tick to compensate.\n\n",
+          "text": "\n\n",
           "color": "$text"
         },
         {
@@ -4627,107 +4019,67 @@
     "Shield_Bash_Earthshatter": {
       "description": [
         {
-          "text": "Let the heft of your shield fall on your foes, crushing them beneath its weight.\n\n",
+          "text": "Dash forward and shatter the ground with your shield, dealing an amount of ",
           "color": "$text"
         },
         {
-          "text": "Dash forward and strike the ground with your shield, dealing a percent of ",
-          "color": "$text"
-        },
-        {
-          "text": "Attack Damage ",
+          "text": "Attack Damage",
           "color": "$damage"
         },
         {
-          "text": "to mobs within a ",
+          "text": " in a wide ",
           "color": "$text"
         },
         {
-          "text": "semi-circle ",
+          "text": "half-circle",
           "color": "$radius"
         },
         {
-          "text": " in front of you. Additionally, the dash will apply ",
+          "text": " in front of you. Mobs hit by the bash can be ",
           "color": "$text"
         },
         {
-          "text": "Knockback ",
-          "color": "$keyword"
+          "text": "stunned",
+          "color": "$stun"
         },
         {
-          "text": "and ",
+          "text": " and ",
           "color": "$text"
         },
         {
-          "text": "Stun ",
-          "color": "$keyword"
+          "text": "knocked back",
+          "color": "$knockback"
         },
         {
-          "text": "to mobs struck. ",
-          "color": "$text"
-        },
-        {
-          "text": "Knockback ",
-          "color": "$keyword"
-        },
-        {
-          "text": "and ",
-          "color": "$text"
-        },
-        {
-          "text": "Stun ",
-          "color": "$keyword"
-        },
-        {
-          "text": "chance are improved based on ",
+          "text": ", with increasing stun chance and knockback strength based on your ",
           "color": "$text"
         },
         {
           "text": "Block Chance",
-          "color": "$keyword"
-        },
-        {
-          "text": ". For each mob struck, 1 second of ",
-          "color": "$text"
-        },
-        {
-          "text": "cooldown ",
-          "color": "$cooldown"
-        },
-        {
-          "text": " is refunded, up to 80% of the total ",
-          "color": "$text"
-        },
-        {
-          "text": "cooldown ",
-          "color": "$cooldown"
+          "color": "$chance"
         },
         {
           "text": ".\n\n",
           "color": "$text"
         },
         {
-          "text": "-",
+          "text": "Each mob hit refunds ",
           "color": "$text"
         },
         {
-          "text": "Knockback",
-          "color": "$keyword"
+          "text": "1 second of cooldown",
+          "color": "$cooldown"
         },
         {
-          "text": ": How far a player or mob is pushed back from one another.\n\n",
+          "text": ", up to ",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
+          "text": "80%",
+          "color": "$chance"
         },
         {
-          "text": "Stun",
-          "color": "$keyword"
-        },
-        {
-          "text": ": The mob will not move or attack for 1 second.\n\n",
+          "text": " of the total cooldown.\n\n",
           "color": "$text"
         },
         {
@@ -4755,75 +4107,27 @@
     "Shield_Bash_Battering_Ram": {
       "description": [
         {
-          "text": "Let your shield lead the charge as it mangled visage damage struck mobs.\n\n",
+          "text": "Dash forward and ram mobs with your shield, dealing an amount of ",
           "color": "$text"
         },
         {
-          "text": "Dash forward, dealing a percentage of your ",
-          "color": "$text"
-        },
-        {
-          "text": "Attack Damage ",
+          "text": "Attack Damage",
           "color": "$damage"
         },
         {
-          "text": "and ",
+          "text": " in a cone in front of you, knocking them back, and adding ",
           "color": "$text"
         },
         {
-          "text": "Thorns Damage ",
+          "text": "Thorns Damage",
           "color": "$damage"
         },
         {
-          "text": "in a ",
+          "text": " on top of the hit.\n\nEach mob hit refunds 1 second of cooldown, up to 80% of the total cooldown.",
           "color": "$text"
         },
         {
-          "text": "cone ",
-          "color": "$radius"
-        },
-        {
-          "text": "in front of you. Additionally, the dash will apply ",
-          "color": "$text"
-        },
-        {
-          "text": "Knockback",
-          "color": "$keyword"
-        },
-        {
-          "text": ". For each mob struck, 1 second of ",
-          "color": "$text"
-        },
-        {
-          "text": "cooldown ",
-          "color": "$cooldown"
-        },
-        {
-          "text": "is refunded, up to 80% of the total ",
-          "color": "$text"
-        },
-        {
-          "text": "cooldown ",
-          "color": "$cooldown"
-        },
-        {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Knockback",
-          "color": "$keyword"
-        },
-        {
-          "text": ": How far a player or mob is pushed back from one another.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -4847,19 +4151,7 @@
     "Earthquake_Singularity": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Release multiple waves in a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius",
-          "color": "$radius"
-        },
-        {
-          "text": ". The waves deal a percentage of your ",
+          "text": "Call forth a collapsing earthquake where you stand, dealing ",
           "color": "$text"
         },
         {
@@ -4867,7 +4159,31 @@
           "color": "$damage"
         },
         {
-          "text": ", decreasing the further they go, and will pull mobs towards the epicenter.\n\n",
+          "text": " in a ",
+          "color": "$text"
+        },
+        {
+          "text": "radius",
+          "color": "$radius"
+        },
+        {
+          "text": ". Each shock ",
+          "color": "$text"
+        },
+        {
+          "text": "pulls",
+          "color": "$force"
+        },
+        {
+          "text": " hostile mobs toward the center. The quake repeats as ",
+          "color": "$text"
+        },
+        {
+          "text": "aftershocks",
+          "color": "$damageInterval"
+        },
+        {
+          "text": ".\n\n",
           "color": "$text"
         },
         {
@@ -4897,19 +4213,7 @@
     "Earthquake_Tremor": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Release multiple waves in a ",
-          "color": "$text"
-        },
-        {
-          "text": "radius",
-          "color": "$radius"
-        },
-        {
-          "text": ". The waves deal a percentage of your ",
+          "text": "Call forth a disruptive earthquake where you stand, dealing ",
           "color": "$text"
         },
         {
@@ -4917,27 +4221,31 @@
           "color": "$damage"
         },
         {
-          "text": ", decreasing the further they go, and have a chance to ",
+          "text": " in a ",
           "color": "$text"
         },
         {
-          "text": "Stun",
-          "color": "$keyword"
+          "text": "radius",
+          "color": "$radius"
         },
         {
-          "text": " mobs they hit.\n\n",
+          "text": ". Each shock has a chance to ",
           "color": "$text"
         },
         {
-          "text": "-",
+          "text": "stun",
+          "color": "$stun"
+        },
+        {
+          "text": " hostile mobs and has no knockback. The quake repeats as ",
           "color": "$text"
         },
         {
-          "text": "Stun",
-          "color": "$keyword"
+          "text": "aftershocks",
+          "color": "$damageInterval"
         },
         {
-          "text": ": The mob will not move or attack for 1 second.\n\n",
+          "text": ".\n\n",
           "color": "$text"
         },
         {
@@ -4969,84 +4277,33 @@
     "Rampage_Bloodlust": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "Enter a blood-hungry frenzy. ",
           "color": "$text"
         },
         {
-          "text": "While channeling, slightly increasing your ",
-          "color": "$text"
-        },
-        {
-          "text": "Melee Hit Damage",
+          "text": "Direct melee hits",
           "color": "$damage"
         },
         {
-          "text": ", and allowing melee kills to generate ",
+          "text": " deal bonus damage, and ",
           "color": "$text"
         },
         {
-          "text": "mana",
-          "color": "$manaCost"
-        },
-        {
-          "text": ", and generate ",
-          "color": "$text"
-        },
-        {
-          "text": "stacks ",
-          "color": "$keyword"
-        },
-        {
-          "text": "of ",
-          "color": "$text"
-        },
-        {
-          "text": "Movement Speed ",
-          "color": "$keyword"
-        },
-        {
-          "text": "for a ",
-          "color": "$text"
-        },
-        {
-          "text": "duration",
-          "color": "$duration"
-        },
-        {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Melee Hit Damage",
+          "text": "direct melee kills",
           "color": "$damage"
         },
         {
-          "text": ": Melee attacks while on the ground.\n\n",
+          "text": " refund mana and grant stacking movement speed.\n\nOnly direct melee kills can trigger Bloodlust rewards.",
           "color": "$text"
         },
         {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Movement Speed",
-          "color": "$keyword"
-        },
-        {
-          "text": ": Increases base movement speed while on the ground.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25cf Toggle Ability ",
+          "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
       "current": [
         "damage",
+        "damageTaken",
         "manaRefund",
         "speed",
         "maxStacks",
@@ -5056,6 +4313,7 @@
       ],
       "next": [
         "damage",
+        "damageTaken",
         "manaRefund",
         "speed",
         "maxStacks",
@@ -5067,54 +4325,32 @@
     "Rampage_Berserker": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "Enter an unstable frenzy. ",
           "color": "$text"
         },
         {
-          "text": "While channeling, massively increasing ",
-          "color": "$text"
-        },
-        {
-          "text": "Melee Hit Damage ",
+          "text": "Direct melee hits",
           "color": "$damage"
         },
         {
-          "text": "at the expense of a ",
+          "text": " deal heavy bonus damage while the frenzy consumes more mana the longer it is held.",
           "color": "$text"
         },
         {
-          "text": "ramping mana ",
-          "color": "$text"
-        },
-        {
-          "text": "cost.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Melee Hit Damage",
-          "color": "$damage"
-        },
-        {
-          "text": ": Melee attacks while on the ground.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25cf Toggle Ability ",
+          "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
       "current": [
         "damage",
+        "damageTaken",
         "manaCostPerSecond",
         "manaRamp",
         "cooldown"
       ],
       "next": [
         "damage",
+        "damageTaken",
         "manaCostPerSecond",
         "manaRamp",
         "cooldown"
@@ -5123,66 +4359,32 @@
     "Rampage_Instinct": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "Enter a focused hunting stance. ",
           "color": "$text"
         },
         {
-          "text": "While channeling, slightly increasing your ",
-          "color": "$text"
-        },
-        {
-          "text": "Melee Hit Damage ",
+          "text": "Direct melee hits",
           "color": "$damage"
         },
         {
-          "text": "and ",
+          "text": " deal bonus damage, and Lucky Hit Chance is increased while active.\n\nLucky Hit still only triggers from valid direct hits.",
           "color": "$text"
         },
         {
-          "text": "Lucky Hit Chance",
-          "color": "$luckyHit"
-        },
-        {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Melee Hit Damage",
-          "color": "$damage"
-        },
-        {
-          "text": ": Melee attacks while on the ground.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Lucky Hit",
-          "color": "$luckyHit"
-        },
-        {
-          "text": ": Increase the damage of the melee hit by 50%.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25cf Toggle Ability ",
+          "text": "\n\n\u25cf Toggle Ability ",
           "color": "$castType"
         }
       ],
       "current": [
         "damage",
+        "damageTaken",
         "luckyHitChance",
         "manaCostPerSecond",
         "cooldown"
       ],
       "next": [
         "damage",
+        "damageTaken",
         "luckyHitChance",
         "manaCostPerSecond",
         "cooldown"
@@ -5191,19 +4393,23 @@
     "Grenade_Sticky": {
       "description": [
         {
-          "text": "Launch a cube of plasma, sticking to mobs and exploding.\n\n",
+          "text": "Throw a ",
           "color": "$text"
         },
         {
-          "text": "Launch a cube that sticks to the first mob or block it contacts, before exploding and dealing a percentage of ",
+          "text": "Sticky Cube",
+          "color": "$qhighlight"
+        },
+        {
+          "text": " that sticks at the first impact point before exploding, dealing ",
           "color": "$text"
         },
         {
-          "text": "Attack Damage ",
+          "text": "Attack Damage",
           "color": "$damage"
         },
         {
-          "text": "in a ",
+          "text": " scaled damage in a ",
           "color": "$text"
         },
         {
@@ -5211,7 +4417,11 @@
           "color": "$radius"
         },
         {
-          "text": ".\n\n",
+          "text": ".",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n",
           "color": "$text"
         },
         {
@@ -5234,10 +4444,6 @@
     },
     "Arcane_Prism": {
       "description": [
-        {
-          "text": "Encase a mob an a prism of mana, launching a barrage of arcane beams from all directions.\n\n",
-          "color": "$text"
-        },
         {
           "text": "Launch an arcane seed that anchors a ",
           "color": "$text"
@@ -5285,39 +4491,27 @@
     "Chain_Lightning_Charged_Bolts": {
       "description": [
         {
-          "text": "Release a fan of lightning, damaging all in front of you.\n\n",
+          "text": "Release a slow fan of ",
           "color": "$text"
         },
         {
-          "text": "Release an arc of ",
-          "color": "$text"
-        },
-        {
-          "text": "Lightning Bolts",
+          "text": "Charged Bolts",
           "color": "$lightning"
         },
         {
-          "text": ", each traveling a ",
+          "text": " that spread forward in an arc. Each bolt stops on the first mob or block hit and rolls between minimum and maximum ",
           "color": "$text"
         },
         {
-          "text": "distance ",
-          "color": "$distance"
-        },
-        {
-          "text": "and dealing a percentage of ",
-          "color": "$text"
-        },
-        {
-          "text": "Ability Power ",
+          "text": "Ability Power",
           "color": "$ability_power"
         },
         {
-          "text": "to each mob struck.\n\n",
+          "text": " lightning damage. A single target only takes full damage from the first few bolts.",
           "color": "$text"
         },
         {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -5345,51 +4539,31 @@
     "Shard_Blizzard": {
       "description": [
         {
-          "text": "Flavor Text.\n\n",
+          "text": "Shoot an arrow that creates a shard blizzard above upon impact\n\n",
           "color": "$text"
         },
         {
-          "text": "Flavor Text.\n\n",
+          "text": "The storm drops ice shards that deal ",
           "color": "$text"
         },
         {
-          "text": "Launch an arrow that conjures a storm above where it impacts. Icicles will strike in ",
+          "text": "damage",
+          "color": "$damage"
+        },
+        {
+          "text": ", chill mobs, and set up ",
           "color": "$text"
         },
         {
-          "text": "intervals",
-          "color": "$duration"
+          "text": "Glacial Prison",
+          "color": "$chance"
         },
         {
-          "text": ", hitting a mob within its ",
+          "text": " with the Frost Bite talent. Hypothermia is applied after the chill expires.",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "and ",
-          "color": "$text"
-        },
-        {
-          "text": "Chilling ",
-          "color": "$maxGlacialPrison"
-        },
-        {
-          "text": "them, until the ",
-          "color": "$text"
-        },
-        {
-          "text": "duration ",
-          "color": "$duration"
-        },
-        {
-          "text": "ends.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -5417,55 +4591,23 @@
     "Smite_Blast_Wave": {
       "description": [
         {
-          "text": "Conjure a storm to follow you, calling forth strong bolts of lightning to blast away nearby mobs.\n\n",
+          "text": "While active, ",
           "color": "$text"
         },
         {
-          "text": "Channel a storm cloud around you, causing lightning shockwaves within its ",
+          "text": "Shockwave",
+          "color": "$name"
+        },
+        {
+          "text": " sends out small lightning pulses that knock mobs back and deal a random percentage of your ",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "to deal a percentage of ",
-          "color": "$text"
-        },
-        {
-          "text": "Ability Power ",
+          "text": "ability power",
           "color": "$ability_power"
         },
         {
-          "text": "to mobs. The shockwaves strike in ",
-          "color": "$text"
-        },
-        {
-          "text": "intervals",
-          "color": "$duration"
-        },
-        {
-          "text": ", and can ",
-          "color": "$text"
-        },
-        {
-          "text": "Knockback ",
-          "color": "$keyword"
-        },
-        {
-          "text": "mobs.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "-",
-          "color": "$text"
-        },
-        {
-          "text": "Knockback",
-          "color": "$keyword"
-        },
-        {
-          "text": ": How far a player or mob is pushed back from one another.\n\n",
+          "text": ". Every mob a pulse hits is shocked: if it crashes into another mob, everything around the crash takes the pulse damage again. Voltaic Impact makes crashes hit harder. It benefits from Lightning Mastery and Lightning Finesse at reduced stun chance.\n\n",
           "color": "$text"
         },
         {
@@ -5495,39 +4637,31 @@
     "Necromancy_Base": {
       "description": [
         {
-          "text": "Let the souls of your slain foes fuel your own army of the undead, bringing forth skeleton warriors to enter the melee.\n\n",
+          "text": "Fire a ",
           "color": "$text"
         },
         {
-          "text": "Launch a soul bolt that curses the first mob it hits for a ",
+          "text": "soul bolt",
+          "color": "$name"
+        },
+        {
+          "text": " that curses a mob. Killing cursed mobs gathers ",
           "color": "$text"
         },
         {
-          "text": "duration",
-          "color": "$duration"
+          "text": "souls",
+          "color": "$name"
         },
         {
-          "text": ". Killing cursed mobs will gather souls, summoning skeleton warriors to fight for you once 100 souls are reached. Skeleton warriors deal a percentage of ",
+          "text": "; enough souls summons skeleton warriors that fight for you. ",
           "color": "$text"
         },
         {
-          "text": "Ability Power ",
-          "color": "$ability_power"
-        },
-        {
-          "text": "to mobs they strike, and half as much in a ",
+          "text": "Warriors deal Ability Power damage and splash part of that damage around their target.",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "around the struck mobs.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -5555,39 +4689,31 @@
     "Necromancy_Archer": {
       "description": [
         {
-          "text": "Let the souls of your slain foes fuel your own army of the undead, bringing forth skeleton archers to strike from afar.\n\n",
+          "text": "Fire a ",
           "color": "$text"
         },
         {
-          "text": "Launch a soul bolt that curses the first mob it hits for a ",
+          "text": "soul bolt",
+          "color": "$name"
+        },
+        {
+          "text": " that curses a mob. Killing cursed mobs gathers ",
           "color": "$text"
         },
         {
-          "text": "duration",
-          "color": "$duration"
+          "text": "souls",
+          "color": "$name"
         },
         {
-          "text": ". Killing cursed mobs will gather souls, summoning skeleton archers to fight for you once 100 souls are reached. Skeleton archers deal a percentage of ",
+          "text": "; enough souls summons skeleton archers that fight from range. ",
           "color": "$text"
         },
         {
-          "text": "Ability Power ",
-          "color": "$ability_power"
-        },
-        {
-          "text": "to mobs they strike, and half as much in a ",
+          "text": "Archers deal Ability Power damage and splash part of that damage around their target.",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "around the struck mobs.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -5615,39 +4741,31 @@
     "Necromancy_Golem": {
       "description": [
         {
-          "text": "Fuse the souls of your slain foes into a massive monster to fight for you, growing in size and strength as you add more souls to it.\n\n",
+          "text": "Fire a ",
           "color": "$text"
         },
         {
-          "text": "Launch a soul bolt that curses the first mob it hits for a ",
+          "text": "soul bolt",
+          "color": "$name"
+        },
+        {
+          "text": " that curses a mob. Killing cursed mobs gathers ",
           "color": "$text"
         },
         {
-          "text": "duration",
-          "color": "$duration"
+          "text": "souls",
+          "color": "$name"
         },
         {
-          "text": ". Killing cursed mobs will gather souls, summoning a golem to fight for you once 100 souls are reached, and will grow for each additional 100 souls obtained. The Golem deals a percentage of ",
+          "text": "; enough souls summons or grows a single golem. ",
           "color": "$text"
         },
         {
-          "text": "Ability Power ",
-          "color": "$ability_power"
-        },
-        {
-          "text": "to mobs they strike, and 65% as much in a ",
+          "text": "The golem grows larger with stacks and deals Ability Power damage per stack.",
           "color": "$text"
         },
         {
-          "text": "radius ",
-          "color": "$radius"
-        },
-        {
-          "text": "around the struck mobs.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u2734 Cast Ability ",
+          "text": "\n\n\u2734 Cast Ability ",
           "color": "$castType"
         }
       ],
@@ -5670,6 +4788,268 @@
         "minionDamage",
         "splashRadius",
         "splashDamage"
+      ]
+    },
+    "Storm_Arrow_Meteor": {
+      "description": [
+        {
+          "text": "Shoot an arrow that marks the ground where it lands\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "After the fuse a ",
+          "color": "$text"
+        },
+        {
+          "text": "meteor",
+          "color": "$name"
+        },
+        {
+          "text": " crashes into the mark, dealing ",
+          "color": "$text"
+        },
+        {
+          "text": "damage ",
+          "color": "$ability_power"
+        },
+        {
+          "text": "based of your ability power to every mob in the ",
+          "color": "$text"
+        },
+        {
+          "text": "radius",
+          "color": "$radius"
+        },
+        {
+          "text": ". The mark shows you where it will land.",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n\u2734 Cast Ability ",
+          "color": "$castType"
+        }
+      ],
+      "current": [
+        "ability_power",
+        "adjustedRadius",
+        "duration",
+        "cooldown",
+        "manaCost"
+      ],
+      "next": [
+        "ability_power",
+        "adjustedRadius",
+        "duration",
+        "cooldown",
+        "manaCost"
+      ]
+    },
+    "Mega_Jump_Hangtime": {
+      "description": [
+        {
+          "text": "Launch yourself ",
+          "color": "$text"
+        },
+        {
+          "text": "up",
+          "color": "$range"
+        },
+        {
+          "text": " and hover at the top for a ",
+          "color": "$text"
+        },
+        {
+          "text": "duration",
+          "color": "$duration"
+        },
+        {
+          "text": ". Sneak to drop early. You have to touch the ground before you can cast it again, and the cooldown starts when the hover ends. Your own jump never gives you fall damage.\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "\u2734 Cast Ability ",
+          "color": "$castType"
+        }
+      ],
+      "current": [
+        "cooldown",
+        "manaCost",
+        "rangeVertical",
+        "adjustedDuration"
+      ],
+      "next": [
+        "cooldown",
+        "manaCost",
+        "rangeVertical",
+        "adjustedDuration"
+      ]
+    },
+
+    "Levitate": {
+      "description": [
+        {
+          "text": "Free yourself from the limits of gravity, and ascend to greater heights.\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "Float ",
+          "color": "$keyword"
+        },
+        {
+          "text": "up, with some limited horizontal movement.\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "\u25cf Hold Ability ",
+          "color": "$castType"
+        }
+      ],
+      "current": [
+        "manaCostPerSecond",
+        "levitateSpeed"
+      ],
+      "next": [
+        "manaCostPerSecond",
+        "levitateSpeed"
+      ]
+    },
+    "Empower_Fire_Aura": {
+      "description": [
+        {
+          "text": "Flavor Text.\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "Applies a Burn stack per second to mobs in a ",
+          "color": "$text"
+        },
+        {
+          "text": "radius",
+          "color": "$radius"
+        },
+        {
+          "text": ". Each damage tick deals a percentage of your"
+        },
+        {
+          "text": " ability power ",
+          "color": "$ability_power"
+        },
+        {
+          "text": "per stack",
+          "color": "$text"
+        },
+        {
+          "text": "\n\n\u25cf Toggle Ability ",
+          "color": "$castType"
+        }
+      ],
+      "current": [
+        "adjustedRadius",
+        "percentAbilityPowerPerStack",
+        "manaCostPerSecond",
+        "cooldown"
+      ],
+      "next": [
+        "adjustedRadius",
+        "percentAbilityPowerPerStack",
+        "manaCostPerSecond",
+        "cooldown"
+      ]
+    },
+    "Legacy_Mana_Shield_Base": {
+      "description": [
+        {
+          "text": "Flavor Text.\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "Channel a protective barrier to redirect a ",
+          "color": "$text"
+        },
+        {
+          "text": "percentage ",
+          "color": "$keyword"
+        },
+        {
+          "text": "of incoming damage to your ",
+          "color": "$text"
+        },
+        {
+          "text": "mana pool",
+          "color": "$manaCost"
+        },
+        {
+          "text": ".\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "\u25d0 Toggle Ability ",
+          "color": "$castType"
+        }
+      ],
+      "current": [
+        "cooldown",
+        "absorb",
+        "manaPerDamage"
+      ],
+      "next": [
+        "cooldown",
+        "absorb",
+        "manaPerDamage"
+      ]
+    },
+    "Nova_Burn": {
+      "description": [
+        {
+          "text": "Flavor Text.\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "Mobs in a radius begin to ",
+          "color": "$text"
+        },
+        {
+          "text": "Burn",
+          "color": "$burn"
+        },
+        {
+          "text": ", dealing a percentage of ",
+          "color": "$text"
+        },
+        {
+          "text": "Ability Power",
+          "color": "$ability_power"
+        },
+        {
+          "text": ", over a ",
+          "color": "$text"
+        },
+        {
+          "text": "duration",
+          "color": "$duration"
+        },
+        {
+          "text": ".\n\n",
+          "color": "$text"
+        },
+        {
+          "text": "\u2734 Cast Ability ",
+          "color": "$castType"
+        }
+      ],
+      "current": [
+        "cooldown",
+        "manaCost",
+        "adjustedRadius",
+        "ability_power",
+        "adjustedDuration"
+      ],
+      "next": [
+        "cooldown",
+        "manaCost",
+        "adjustedRadius",
+        "ability_power",
+        "adjustedDuration"
       ]
     },
     "Blade_Frenzy_Base": {
@@ -5764,116 +5144,6 @@
         "adjustedDuration",
         "manaCost",
         "cooldown"
-      ]
-    },
-    "Vein_Miner_Chain": {
-      "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Changes Vein Miner to mine blocks that are ",
-          "color": "$text"
-        },
-        {
-          "text": "further apart",
-          "color": "$distance"
-        },
-        {
-          "text": " at the cost of number of",
-          "color": "$text"
-        },
-        {
-          "text": " blocks mined",
-          "color": "$blocks"
-        },
-        {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25cf Hold Ability ",
-          "color": "$castType"
-        }
-      ],
-      "current": [
-        "blocks",
-        "distance"
-      ],
-      "next": [
-        "blocks",
-        "distance"
-      ]
-    },
-    "Levitate": {
-      "description": [
-        {
-          "text": "Free yourself from the limits of gravity, and ascend to greater heights.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Float ",
-          "color": "$keyword"
-        },
-        {
-          "text": "up, with some limited horizontal movement.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25cf Hold Ability ",
-          "color": "$castType"
-        }
-      ],
-      "current": [
-        "manaCostPerSecond",
-        "levitateSpeed"
-      ],
-      "next": [
-        "manaCostPerSecond",
-        "levitateSpeed"
-      ]
-    },
-    "Legacy_Mana_Shield_Base": {
-      "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Channel a protective barrier to redirect a ",
-          "color": "$text"
-        },
-        {
-          "text": "percentage ",
-          "color": "$keyword"
-        },
-        {
-          "text": "of incoming damage to your ",
-          "color": "$text"
-        },
-        {
-          "text": "mana pool",
-          "color": "$manaCost"
-        },
-        {
-          "text": ".\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\u25d0 Toggle Ability ",
-          "color": "$castType"
-        }
-      ],
-      "current": [
-        "cooldown",
-        "absorb",
-        "manaPerDamage"
-      ],
-      "next": [
-        "cooldown",
-        "absorb",
-        "manaPerDamage"
       ]
     },
     "Colossus_Base": {
@@ -6338,38 +5608,6 @@
         "travelSpeed",
         "stunDuration",
         "maxRange"
-      ]
-    },
-    "Storm_Arrow_Meteor": {
-      "description": [
-        {
-          "text": "Flavor Text.\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "Bustin put in a description por favor\n\n",
-          "color": "$text"
-        },
-        {
-          "text": "\n\n✴ Cast Ability",
-          "color": "$castType"
-        }
-      ],
-      "current": [
-        "manaCost",
-        "cooldown",
-        "adjustedRadius",
-        "stormInterval",
-        "burnDuration",
-        "amplifier"
-      ],
-      "next": [
-        "manaCost",
-        "cooldown",
-        "adjustedRadius",
-        "stormInterval",
-        "burnDuration",
-        "amplifier"
       ]
     }
   }

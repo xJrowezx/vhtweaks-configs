@@ -1,7 +1,6 @@
 {
   "sealRecipes": [
     {
-      "unlockLevel": 0,
       "id": "the_vault:crystal_seal_sage",
       "output": {
         "AMOUNT": 1,
@@ -19,10 +18,10 @@
           "ITEM": "the_vault:gem_alexandrite",
           "NBT": "{}"
         }
-      ]
+      ],
+      "unlockLevel": 0
     },
     {
-      "unlockLevel": 10,
       "id": "the_vault:crystal_seal_scout",
       "output": {
         "AMOUNT": 1,
@@ -40,10 +39,10 @@
           "ITEM": "the_vault:gem_alexandrite",
           "NBT": "{}"
         }
-      ]
+      ],
+      "unlockLevel": 10
     },
     {
-      "unlockLevel": 20,
       "id": "the_vault:crystal_seal_hunter",
       "output": {
         "AMOUNT": 1,
@@ -61,10 +60,10 @@
           "ITEM": "the_vault:gem_alexandrite",
           "NBT": "{}"
         }
-      ]
+      ],
+      "unlockLevel": 20
     },
     {
-      "unlockLevel": 30,
       "id": "the_vault:crystal_seal_chaos",
       "output": {
         "AMOUNT": 1,
@@ -82,10 +81,10 @@
           "ITEM": "the_vault:gem_alexandrite",
           "NBT": "{}"
         }
-      ]
+      ],
+      "unlockLevel": 30
     },
     {
-      "unlockLevel": 40,
       "id": "the_vault:crystal_seal_executioner",
       "output": {
         "AMOUNT": 1,
@@ -103,10 +102,10 @@
           "ITEM": "the_vault:gem_alexandrite",
           "NBT": "{}"
         }
-      ]
+      ],
+      "unlockLevel": 40
     },
     {
-      "unlockLevel": 50,
       "id": "the_vault:crystal_seal_prophet",
       "output": {
         "AMOUNT": 1,
@@ -124,8 +123,95 @@
           "ITEM": "the_vault:gem_alexandrite",
           "NBT": "{}"
         }
-      ]
+      ],
+      "unlockLevel": 50
     },
+    {
+      "id": "the_vault:crystal_seal_collector",
+      "output": {
+        "AMOUNT": 1,
+        "ITEM": "the_vault:crystal_seal_collector",
+        "NBT": "{}"
+      },
+      "inputs": [
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_empty",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 28,
+          "ITEM": "the_vault:gem_alexandrite",
+          "NBT": "{}"
+        }
+      ],
+      "unlockLevel": 35
+    },
+    {
+      "id": "the_vault:crystal_seal_big_prophet",
+      "output": {
+        "AMOUNT": 1,
+        "ITEM": "the_vault:crystal_seal_big_prophet",
+        "NBT": "{}"
+      },
+      "inputs": [
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_empty",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 28,
+          "ITEM": "the_vault:gem_alexandrite",
+          "NBT": "{}"
+        }
+      ],
+      "unlockLevel": 60
+    },
+    {
+      "id": "the_vault:crystal_seal_big_collector",
+      "output": {
+        "AMOUNT": 1,
+        "ITEM": "the_vault:crystal_seal_big_collector",
+        "NBT": "{}"
+      },
+      "inputs": [
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_empty",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 28,
+          "ITEM": "the_vault:gem_alexandrite",
+          "NBT": "{}"
+        }
+      ],
+      "unlockLevel": 60
+    },
+    {
+      "id": "the_vault:crystal_seal_vessel",
+      "output": {
+        "AMOUNT": 1,
+        "ITEM": "the_vault:crystal_seal_vessel",
+        "NBT": "{}"
+      },
+      "inputs": [
+        {
+          "AMOUNT": 1,
+          "ITEM": "the_vault:crystal_seal_empty",
+          "NBT": "{}"
+        },
+        {
+          "AMOUNT": 64,
+          "ITEM": "the_vault:gem_alexandrite",
+          "NBT": "{}"
+        }
+      ],
+      "unlockLevel": 100,
+      "unlockGreedTier": 1
+    },
+
     {
       "unlockLevel": 50,
       "id": "woldsvaults:crystal_seal_alchemy",
@@ -251,91 +337,6 @@
         },
         {
           "AMOUNT": 24,
-          "ITEM": "the_vault:gem_alexandrite",
-          "NBT": "{}"
-        }
-      ]
-    },
-    {
-      "unlockLevel": 60,
-      "id": "the_vault:crystal_seal_collector",
-      "output": {
-        "AMOUNT": 1,
-        "ITEM": "the_vault:crystal_seal_collector",
-        "NBT": "{}"
-      },
-      "inputs": [
-        {
-          "AMOUNT": 1,
-          "ITEM": "the_vault:crystal_seal_empty",
-          "NBT": "{}"
-        },
-        {
-          "AMOUNT": 28,
-          "ITEM": "the_vault:gem_alexandrite",
-          "NBT": "{}"
-        }
-      ]
-    },
-    {
-      "unlockLevel": 60,
-      "id": "the_vault:crystal_seal_big_prophet",
-      "output": {
-        "AMOUNT": 1,
-        "ITEM": "the_vault:crystal_seal_big_prophet",
-        "NBT": "{}"
-      },
-      "inputs": [
-        {
-          "AMOUNT": 1,
-          "ITEM": "the_vault:crystal_seal_empty",
-          "NBT": "{}"
-        },
-        {
-          "AMOUNT": 28,
-          "ITEM": "the_vault:gem_alexandrite",
-          "NBT": "{}"
-        }
-      ]
-    },
-    {
-      "unlockLevel": 60,
-      "id": "the_vault:crystal_seal_big_collector",
-      "output": {
-        "AMOUNT": 1,
-        "ITEM": "the_vault:crystal_seal_big_collector",
-        "NBT": "{}"
-      },
-      "inputs": [
-        {
-          "AMOUNT": 1,
-          "ITEM": "the_vault:crystal_seal_empty",
-          "NBT": "{}"
-        },
-        {
-          "AMOUNT": 28,
-          "ITEM": "the_vault:gem_alexandrite",
-          "NBT": "{}"
-        }
-      ]
-    },
-    {
-      "unlockLevel": 100,
-      "unlockGreedTier": 1,
-      "id": "the_vault:crystal_seal_vessel",
-      "output": {
-        "AMOUNT": 1,
-        "ITEM": "the_vault:crystal_seal_vessel",
-        "NBT": "{}"
-      },
-      "inputs": [
-        {
-          "AMOUNT": 1,
-          "ITEM": "the_vault:crystal_seal_empty",
-          "NBT": "{}"
-        },
-        {
-          "AMOUNT": 64,
           "ITEM": "the_vault:gem_alexandrite",
           "NBT": "{}"
         }

@@ -42,18 +42,6 @@
             {
                 "value": {
                     "item": {
-                        "ITEM": "the_vault:bounty_pearl",
-                        "AMOUNT": 16,
-                        "NBT": "{}"
-                    },
-                    "minPrice": 600,
-                    "maxPrice": 1200
-                },
-                "weight": 80
-            },
-            {
-                "value": {
-                    "item": {
                         "ITEM": "minecraft:elytra",
                         "AMOUNT": 1,
                         "NBT": "{}"
@@ -401,18 +389,6 @@
                     },
                     "minPrice": 2400,
                     "maxPrice": 4800
-                },
-                "weight": 40
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:bounty_pearl",
-                        "AMOUNT": 32,
-                        "NBT": "{}"
-                    },
-                    "minPrice": 600,
-                    "maxPrice": 1200
                 },
                 "weight": 40
             },

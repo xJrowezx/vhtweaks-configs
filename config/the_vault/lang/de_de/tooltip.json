@@ -185,10 +185,6 @@
       "value": "Köstlich"
     },
     {
-      "item": "the_vault:soul_flame",
-      "value": "Lege diesen Gewölbe-Stein auf einen Gewölbe-Altar, um einen Herausforderer-Kristall zu erstellen, der <#19ebef>Aufstieg <gray>zu deinem Kristall hinzufügt"
-    },
-    {
       "item": "the_vault:plunderer_pearl",
       "value": "Lege diesen Gewölbe-Stein auf einen Gewölbe-Altar, um einen Plünderer-Kristall zu erstellen, der keine Erfahrung oder Artefakte gewährt, aber die Beutemenge um <yellow>10% <gray>und die Gewölbe-Erzgeneration um <yellow>25% <gray>erhöht"
     },
@@ -439,6 +435,10 @@
     {
       "item": "the_vault:trader_core",
       "value": "In einen Verkaufsautomaten einsetzen, um zu handeln"
+    },
+    {
+      "item": "the_vault:orb_frame",
+      "value": "Herstellungsbasis für Fähigkeitskugeln"
     },
     {
       "item": "the_vault:skill_shard",
