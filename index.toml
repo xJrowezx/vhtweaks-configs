@@ -19455,11 +19455,6 @@ hash = "fd247c7c0e976d77f98afe78b59ae0a152ae5745282ffc761b3b049526d0d96e"
 metafile = true
 
 [[files]]
-file = "mods/just-enough-vh.pw.toml"
-hash = "4a2a75b6e8036c935a5fd1f9236b28152bfe9d553a415f27b6f998c302b4d7b2"
-metafile = true
-
-[[files]]
 file = "mods/just-zoom.pw.toml"
 hash = "7d4c7e2f80c47f25bc22f2adafa556c7ac875dd57cebff87e54cf7b0368c20ba"
 metafile = true
