@@ -335,26 +335,6 @@
         "ignoreArrow": true,
         "lockedBy": []
       },
-      "Lodestone": {
-        "dependsOn": [
-          {
-            "type": "constant",
-            "id": "Vault Compass"
-          }
-        ],
-        "ignoreArrow": true,
-        "lockedBy": []
-      },
-      "Astrolabe": {
-        "dependsOn": [
-          {
-            "type": "constant",
-            "id": "Lodestone"
-          }
-        ],
-        "ignoreArrow": true,
-        "lockedBy": []
-      },
       "Automatic Genius": {
         "dependsOn": [
           {
@@ -571,11 +551,7 @@
           },
           {
             "type": "constant",
-            "id": "Lodestone"
-          },
-          {
-            "type": "constant",
-            "id": "Astrolabe"
+            "id": "Vault Decks"
           },
           {
             "type": "constant",

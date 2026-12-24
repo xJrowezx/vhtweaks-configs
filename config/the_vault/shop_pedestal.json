@@ -547,17 +547,6 @@
         {
           "value": {
               "OFFER": {
-                  "item": "the_vault:lost_bounty"
-              },
-              "CURRENCY": "the_vault:vault_gold",
-              "MIN_COST": 16,
-              "MAX_COST": 24
-          },
-          "weight": 40
-        },
-        {
-          "value": {
-              "OFFER": {
                   "item": "the_vault:capstone_dungeon_hunter"
               },
               "CURRENCY": "the_vault:vault_gold",
@@ -1003,17 +992,6 @@
               "MAX_COST": 32
           },
           "weight": 16
-        },
-        {
-          "value": {
-              "OFFER": {
-                  "item": "the_vault:lost_bounty"
-              },
-              "CURRENCY": "the_vault:vault_gold",
-              "MIN_COST": 16,
-              "MAX_COST": 24
-          },
-          "weight": 40
         },
         {
           "value": {

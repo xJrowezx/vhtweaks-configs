@@ -1,6 +1,6 @@
 name = "Spark command profiling fix"
 filename = "spark_1_18_client_fix-1.0.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"
