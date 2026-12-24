@@ -976,7 +976,7 @@
                 }
             ]
         },
-         { "minLevel": 101,
+         { "minLevel": 201,
             "shardTrades": [
                 {
                     "value": {
