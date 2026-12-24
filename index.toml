@@ -1586,11 +1586,11 @@ hash = "737c74f66be6d81da841827533a27eeb8f37cf6687f88d25b747027a79589d42"
 
 [[files]]
 file = "config/the_vault/expertises.json"
-hash = "c5a03c882ee5ea7d422ecc77e914a2b0b3f99ccc5605b3d5c6a6f1a7b9ac80cf"
+hash = "76a60de2443598f2f0079b89510a2733294a0a459a52b2a65ff125570ef7d769"
 
 [[files]]
 file = "config/the_vault/expertises_gui_styles.json"
-hash = "e5fb8a0e5d2e56947260d70a9532b98f653f5bc5df77a3c6ef87786113bfefdb"
+hash = "bac536633488c1acd945e4792024af7ea32b238a40743c420b96391e750c4dd6"
 
 [[files]]
 file = "config/the_vault/eyesore.json"
@@ -1606,47 +1606,47 @@ hash = "7ebe8658ae72210c08ab42ef0fe53ee7210a6b7e76163d5bf98e1db9cf5f3087"
 
 [[files]]
 file = "config/the_vault/gear/etchings.json"
-hash = "ab25d5719c40f126e0eb2522078f21e088c6c0f9712c1dc66916302061234f00"
+hash = "83bf929d4f6f46534a651de39e1f4aa18ab43e0c831eee26fe12d91d2126ed17"
 
 [[files]]
 file = "config/the_vault/gear/gear_common.json"
-hash = "95daecaca2e94b98201ab782e4a46e721565604e2fc91704a9484753d4a936c7"
+hash = "270620571dc054701a8c80ed9aa055b94fa0f9fe8b913ed224ea215b6002b8ca"
 
 [[files]]
 file = "config/the_vault/gear/gear_crafting.json"
-hash = "412d4013f5ab3f315d10b289a3fec1c12a2d4eb1b62df9a63cbf3bc4032cb622"
+hash = "53dc966c4ba76875611b0a8648cf64b1ca5246b6036d16a23dd9379f15983b55"
 
 [[files]]
 file = "config/the_vault/gear/gear_modification.json"
-hash = "b327c5861bfe7c78c19620a5e77a5c434dac6ca3929a93255da759d7e05e23ed"
+hash = "07d75ebe167bc757420e5e8b55f4a51d20a2ed5a8dd175894fea5e5b117ef1a7"
 
 [[files]]
 file = "config/the_vault/gear/gear_roll_type.json"
-hash = "67466c6b37667a2a8e2b4e871ddc277c4f881fa18abc89553f6100b94266a9ce"
+hash = "8b852cef9c54183fb139cb128227fa9078300cbc800aa671c1f23747e61ba31e"
 
 [[files]]
 file = "config/the_vault/gear/gear_roll_type_pools.json"
-hash = "c5d428f5eb8b97102008ed715b93831fb22f167a0305baf7277a7f9f4c35e570"
+hash = "870690423dd2c6ff116a25a9162c10848f5c9c0d99f8c8c09c8b60bfd280b1e2"
 
 [[files]]
 file = "config/the_vault/gear/gear_tags.json"
-hash = "ca11f1c4001e90986fab785fe3e0084409638c66398651807863e55fc156ae29"
+hash = "a5265217c7aba1e80e1344725c33ccb2eee4d31735590062270c8a56bdb6244d"
 
 [[files]]
 file = "config/the_vault/gear/modifier_tooltips.json"
-hash = "6f6aade0f765e3d345684ab1296ca042e437a297133f93a42d043349bab63609"
+hash = "82485183accc77ce4272bc82e8d100c0d945e2e2bc563dfd4fbc58406fb9effd"
 
 [[files]]
 file = "config/the_vault/gear/unique_effects.json"
-hash = "c90b9a3bb533e76a86749ea18df4bcb52deeff7d996e7e184cac399179a5e32e"
+hash = "7a80b472bfe958453c17933f150ccfd1460f98c7e6808f595c901f1c2da2ed10"
 
 [[files]]
 file = "config/the_vault/gear_catalogue/affixes.json"
-hash = "b9c7c5874245ac71c644b8a3e4e5ce2051f8baa94997dcfd1dc3b53ee657079d"
+hash = "05f72db7576f5d1b5eae913967d2132f884d61f9f3774e848916e10429bd3be0"
 
 [[files]]
 file = "config/the_vault/gear_catalogue/gear_slots.json"
-hash = "ea5cc49aa288a61a40a78e0e745684b367b99527e19b9f5ff7355c0faa61dd5f"
+hash = "e33367581c64d9df6f73aa2003327582d15da8fca2edabd6a1395ab7c6401b8a"
 
 [[files]]
 file = "config/the_vault/gear_catalogue/legacy_tiers.json"
@@ -1686,7 +1686,7 @@ hash = "b7f2d8ccb3942f48655d12bd31ec548a4cde1714a7b8ea55303acbafb17fd506"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/bottle.json"
-hash = "445a6c9fe66900da360ee863ea0b751ee0c908fb029cc3b169f976ffb9c3398a"
+hash = "9a46dbfc64f0c89038da9b463d48dfa78931004436b64ea56c9c8702e72ca573"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/chestplate.json"
@@ -1698,7 +1698,7 @@ hash = "0cc3cfe959fd9ca7b2988ea7537f91e23aab8ce244ba04ac65ec923a1a15db71"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/drink.json"
-hash = "2eceb307c3dbcb2e845a6c6c12affe572f173ca178b50060f64a782ccc9900ac"
+hash = "d147e63c1bae664818c46b1867d5fb361364c7d660048e781a953012a6c08504"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/focus.json"
@@ -1718,7 +1718,7 @@ hash = "1f353ba6e0ab89280d2ca8f70d91897c9ae5ab02e7ecdc4279931b6112e2bcd3"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_benevolent.json"
-hash = "5d7bf448b63468ddc89903b9dfe719e705387a30997e37766da607674a9ea51d"
+hash = "b6410d9fcb9baaa78c4d4497dfd4a1e5afa305ddccbeb8aa6310280f5e1b2264"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_benevolent_mythic.json"
@@ -1726,7 +1726,7 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_malevolence.json"
-hash = "5d7bf448b63468ddc89903b9dfe719e705387a30997e37766da607674a9ea51d"
+hash = "b6410d9fcb9baaa78c4d4497dfd4a1e5afa305ddccbeb8aa6310280f5e1b2264"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_malevolence_mythic.json"
@@ -1734,7 +1734,7 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_omniscient.json"
-hash = "5d7bf448b63468ddc89903b9dfe719e705387a30997e37766da607674a9ea51d"
+hash = "b6410d9fcb9baaa78c4d4497dfd4a1e5afa305ddccbeb8aa6310280f5e1b2264"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_omniscient_mythic.json"
@@ -1742,7 +1742,7 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_timekeeper.json"
-hash = "5d7bf448b63468ddc89903b9dfe719e705387a30997e37766da607674a9ea51d"
+hash = "b6410d9fcb9baaa78c4d4497dfd4a1e5afa305ddccbeb8aa6310280f5e1b2264"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_timekeeper_mythic.json"
@@ -1750,7 +1750,7 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/jewel.json"
-hash = "852a83a6e6f95d07b106ca7e2453a8dcb1d133e9b43941601163020365dd7fe9"
+hash = "349413e89b1e152075d880c41640b6ca57364635e79e47efb518ce5cc8747cd8"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/jewel_mythic.json"
@@ -1830,7 +1830,7 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/vault_charm.json"
-hash = "3874669b960dedede3fb5afd493685cd82743c91838800d9419e7a4caf8469f8"
+hash = "ae56ff25c53afb68dcbff53eb525ef669a39f5cfa66de7e4e35459c085b682c3"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/vault_necklace.json"
@@ -1842,7 +1842,7 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/void_stone.json"
-hash = "2a9b050841af610c85abcbd69912e98ff678bd3371780e1735b23c0ad06fa1a0"
+hash = "0cc1270255688e71d914a28ce43e0b23c294dbf76171f08b40be8f397c2761e3"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/void_stone_mythic.json"
@@ -1858,7 +1858,7 @@ hash = "e8532d450be212ab9382d35d70e255d1053cb8d869c4a5fd669acc03651a75aa"
 
 [[files]]
 file = "config/the_vault/gear_workbench/axe.json"
-hash = "b44db790554dc87c683af350a01d4afe54d7883ca63f26ecb60332259c44ba35"
+hash = "0bda1a20f67a6656ac59fdc691b3af165ab39f37fd718627acc0c8ef2a2949f1"
 
 [[files]]
 file = "config/the_vault/gear_workbench/battlestaff.json"
@@ -1866,39 +1866,39 @@ hash = "507af7e8b60709a82902bc215cc513e48470e65d9eaac560e72dcc3dd2304cdf"
 
 [[files]]
 file = "config/the_vault/gear_workbench/boots.json"
-hash = "c07316e84e11f7829b93a36c976f9b85c1eb162101e8e12d197a52ed4fdb0d8c"
+hash = "282c0613aab246f362450c93c115cd6d367ed9f1563ddccd38750d40f2ba9fcc"
 
 [[files]]
 file = "config/the_vault/gear_workbench/chestplate.json"
-hash = "3a6544cec856ad46c1e965044028e5c318b85fba0280d3fe0966c5eb12d775ed"
+hash = "a220e08e4d51f949b0f30f161600f9801c9daee9357316493af1b39c6893b587"
 
 [[files]]
 file = "config/the_vault/gear_workbench/focus.json"
-hash = "a6a5960bc9caa1e0e48ecd345bbdf9a9e4aec609fd8dce355d33b83981c42106"
+hash = "a9f1fe6f978bd1e9d19b822a63aa757a903867e09a17544a5ed5279f26b4a11d"
 
 [[files]]
 file = "config/the_vault/gear_workbench/helmet.json"
-hash = "fb66e2e57280e595a99a04e5b96bee04fc1a0375bfd03f865a118bf21889f3fc"
+hash = "9226ab91bc553393063a01502c23c8b7856ee74b72974c2ff69793e7fbb22f30"
 
 [[files]]
 file = "config/the_vault/gear_workbench/idol_benevolent.json"
-hash = "934b6e12482cdf5205add130429e5ccba38520bd0ef5bdb40188668aaa44db91"
+hash = "35001a9aedba1efa7768293ffcc802e17073ae4edbd6e57582790c7d031ee3a4"
 
 [[files]]
 file = "config/the_vault/gear_workbench/idol_malevolence.json"
-hash = "934b6e12482cdf5205add130429e5ccba38520bd0ef5bdb40188668aaa44db91"
+hash = "35001a9aedba1efa7768293ffcc802e17073ae4edbd6e57582790c7d031ee3a4"
 
 [[files]]
 file = "config/the_vault/gear_workbench/idol_omniscient.json"
-hash = "934b6e12482cdf5205add130429e5ccba38520bd0ef5bdb40188668aaa44db91"
+hash = "35001a9aedba1efa7768293ffcc802e17073ae4edbd6e57582790c7d031ee3a4"
 
 [[files]]
 file = "config/the_vault/gear_workbench/idol_timekeeper.json"
-hash = "934b6e12482cdf5205add130429e5ccba38520bd0ef5bdb40188668aaa44db91"
+hash = "35001a9aedba1efa7768293ffcc802e17073ae4edbd6e57582790c7d031ee3a4"
 
 [[files]]
 file = "config/the_vault/gear_workbench/leggings.json"
-hash = "dad8aff5897fb5c5ac3e1075a96649d6652e14f0f4da173b6eae3d3b716bea68"
+hash = "55504a57e29ade515e5e4007d1eb0e0c0e705574dde05191d13fb308dc6d88f1"
 
 [[files]]
 file = "config/the_vault/gear_workbench/loot_sack.json"
@@ -1906,7 +1906,7 @@ hash = "507af7e8b60709a82902bc215cc513e48470e65d9eaac560e72dcc3dd2304cdf"
 
 [[files]]
 file = "config/the_vault/gear_workbench/magnet.json"
-hash = "9c8561c7426cb48eadba46e07d0d2d0630e45ee0f1434f60895bad41f27aae95"
+hash = "721cb5ff81208431befae9f4c889e4fee4ffd8a3b240bbf589b5e7dbea77646b"
 
 [[files]]
 file = "config/the_vault/gear_workbench/plushie.json"
@@ -1918,11 +1918,11 @@ hash = "507af7e8b60709a82902bc215cc513e48470e65d9eaac560e72dcc3dd2304cdf"
 
 [[files]]
 file = "config/the_vault/gear_workbench/shield.json"
-hash = "ec52c937e57c347d5ecfa86c53a4fe5a6cd40b7b5810f28db82889511b47307a"
+hash = "bc1e96aabfd2368e2e7a0a309d510354ca0d024d1f6dbb0fb00372a715613e9e"
 
 [[files]]
 file = "config/the_vault/gear_workbench/sword.json"
-hash = "86b72bf06b7f138bdd12a1df963e5f2e7e116dd7ef48ff8897a1f5911e543961"
+hash = "38665dcecfc3995ce9ec2b4e26e55eb108dd1ade81f3f0136ce9c0c2cdcca7c3"
 
 [[files]]
 file = "config/the_vault/gear_workbench/trident.json"
@@ -1930,7 +1930,7 @@ hash = "507af7e8b60709a82902bc215cc513e48470e65d9eaac560e72dcc3dd2304cdf"
 
 [[files]]
 file = "config/the_vault/gear_workbench/wand.json"
-hash = "e9dd456647780006df1f9b752ce7e805a8dcf5fedb6f37ec6f8e7d5f61cd07c0"
+hash = "592b38218f62faf535bcc6c8603815568fdce2243e96c5f90900bc5efa6fc24c"
 
 [[files]]
 file = "config/the_vault/gem_box.json"
@@ -14930,7 +14930,7 @@ hash = "8b629c558cb187e39b5f6118014aa9f534d0f3fbef510ec11c6cc79def3e7d56"
 
 [[files]]
 file = "config/the_vault/iridium/vault_modifiers.json"
-hash = "5db41949f2275cb7c734d8c3f248445ab9158a79265ab90b19698abf9b514914"
+hash = "d19b2cfd5511a8b5b12565bd15ca4f2a4c71b46afa5bd50c4b1fefc3c827046f"
 
 [[files]]
 file = "config/the_vault/item_groups.json"
@@ -15226,7 +15226,7 @@ hash = "385c09a6547c11b84f5cd36963a21b0b24c22560965b2276d654b56247670520"
 
 [[files]]
 file = "config/the_vault/omega_soul_shard.json"
-hash = "339c1ab3a63a568ccf20dcb02ca32b05b355c7f5efa58d94c43404d388debed4"
+hash = "31a301ab539788df8d2cda6d179c00587292ea2a3dd0e01fb4739a81c3424980"
 
 [[files]]
 file = "config/the_vault/overlevel_enchant.json"
@@ -15434,7 +15434,7 @@ hash = "4eb21663dc48c084dd5afc0f1662b799332c36b2e8060e562bbbca41305ca680"
 
 [[files]]
 file = "config/the_vault/soul_shard.json"
-hash = "8b54655646d9a4ee5587d9727ba331ea1ef8ee03b0e679a9aca1049c3f574ded"
+hash = "cc507654c8754881040d27bcc3007c5d9a464901b03dab4a076523868e1b110b"
 
 [[files]]
 file = "config/the_vault/spawn_profiles.json"
@@ -15462,7 +15462,7 @@ hash = "674b9af423146c4506ab84664419012f7319e55ff216e0babe5fb003c2c61b49"
 
 [[files]]
 file = "config/the_vault/talents_gui_styles.json"
-hash = "b9deaebfb884f1ad0ad8a24a79e278c52d360fd36dc4a578f73cf84122e5ffa4"
+hash = "09a89fe070b8387d15aef5cab8a082a46b135aaa12dc1d5a75d2f27ba96f0e40"
 
 [[files]]
 file = "config/the_vault/team_tasks.json"
@@ -18817,8 +18817,16 @@ file = "mods/AdvancedAE-1.18.2-0.1.0-alpha.jar"
 hash = "9bc3cc04ae43d8631557a755381321845834bf272f452489f8a68a3715012ff9"
 
 [[files]]
+file = "mods/BlackMarketTweaks-1.8.jar"
+hash = "42958aec18f8e8c39fccb9be15e3840ce1898afe32b723b0213fff0c4ffe599f"
+
+[[files]]
 file = "mods/ExtendedAE-1.18.2-0.2.2-backport.jar"
 hash = "18d984d91a312624a237907800d11c0c69bb9bb246e84175d73beef2c6ed5986"
+
+[[files]]
+file = "mods/JustEnoughVH-1.12.jar"
+hash = "209128e9190be065a5e3294ef1bc7cb99b59403312ba19849f1c619fc70ae0b0"
 
 [[files]]
 file = "mods/VHTweaks-0.23.2-all.jar"
@@ -19457,11 +19465,6 @@ hash = "7d4c7e2f80c47f25bc22f2adafa556c7ac875dd57cebff87e54cf7b0368c20ba"
 metafile = true
 
 [[files]]
-file = "mods/just_enough_vh.pw.toml"
-hash = "b13f8ca0355bf7249b846a57e1bb7bd5e65bfc378078cc762dae23c5fd317c6c"
-metafile = true
-
-[[files]]
 file = "mods/konkrete.pw.toml"
 hash = "e530ea5799c9cba3be208c61920298db391ed802137f25ffa5ad4e249366e421"
 metafile = true
@@ -19991,6 +19994,10 @@ hash = "562c6d904be108b47389a1ecdc5ef8b31155c200033d716a6cc038ad49a3b259"
 metafile = true
 
 [[files]]
+file = "mods/the_vault-1.18.2-22.0.3-remastered.7285.jar"
+hash = "c01ffb5ad4ee67bc6d9521f6740354f9980c5faa26286c0d16f6fbb287cb616e"
+
+[[files]]
 file = "mods/thermal-dynamics.pw.toml"
 hash = "f00e247eede31df32e4b5b201e3cd99e746c76a5ce504e64a2ea10a8ca0fd576"
 metafile = true
@@ -20031,18 +20038,8 @@ hash = "7487bc2e3dc8cc4e90bc34f3e0ae013b588c3b1414c9328c0e031b74b8ca6f92"
 metafile = true
 
 [[files]]
-file = "mods/vault-curios-enhancements.pw.toml"
-hash = "bd8aefde89aa5c8c3366286f1acd86ac22c8313ad508434d8fc01418dd2eef39"
-metafile = true
-
-[[files]]
 file = "mods/vault-filters.pw.toml"
 hash = "a87eddc81c59f27c1c23acd2e26c5021506fe2d690304c987167329fc0e4f9d3"
-metafile = true
-
-[[files]]
-file = "mods/vault-hunters-official-mod.pw.toml"
-hash = "f971aa88c843a2358056217e74fa9ed72f2f89033d773b6cc2bb10e4924b283c"
 metafile = true
 
 [[files]]
@@ -20060,9 +20057,8 @@ file = "mods/vhapi-6.1.2.jar"
 hash = "87d9b1d9194f36ba8c2cf31251a14c99097c8460d7d9706e113aadbf1b308a50"
 
 [[files]]
-file = "mods/vhat-can-i-roll-vault-hunters-3-addon.pw.toml"
-hash = "e5d6f7d9a106eae27a287fb9fcc36ac53e7bc6029cfd65408b4708b6f8daa63d"
-metafile = true
+file = "mods/vhatcaniroll-1.18.0.jar"
+hash = "36c880456d6c427ddae9d825e69cf3d2d46682e003f31454718e9e14aca2a80c"
 
 [[files]]
 file = "mods/waystones.pw.toml"
