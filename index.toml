@@ -1742,7 +1742,7 @@ hash = "6bc8f041f3b6ca8837bce94c4fe9764c8b526d037425a8d815af13aa82d8053f"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_timekeeper.json"
-hash = "5d7bf448b63468ddc89903b9dfe719e705387a30997e37766da607674a9ea51d"
+hash = "245f8256e381457af1369b6790a4efaf834b757d677866c00689f1664ae2d7f4"
 
 [[files]]
 file = "config/the_vault/gear_modifiers/idol_timekeeper_mythic.json"
