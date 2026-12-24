@@ -20056,8 +20056,8 @@ hash = "411f0297f228c957b63ae0d717524fb341c69010466cc5f8c44e2457f105b61d"
 metafile = true
 
 [[files]]
-file = "mods/vhapi-6.1.1-vh43-compat.jar"
-hash = "4dac181893e9ee3a4eac4e68cfe5a26abaf8f164262ec35c98ee15cc7549b422"
+file = "mods/vhapi-6.1.2.jar"
+hash = "87d9b1d9194f36ba8c2cf31251a14c99097c8460d7d9706e113aadbf1b308a50"
 
 [[files]]
 file = "mods/vhat-can-i-roll-vault-hunters-3-addon.pw.toml"
