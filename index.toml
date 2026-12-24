@@ -19991,10 +19991,6 @@ hash = "562c6d904be108b47389a1ecdc5ef8b31155c200033d716a6cc038ad49a3b259"
 metafile = true
 
 [[files]]
-file = "mods/the_vault-1.18.2-22.0.3-remastered.7285.jar"
-hash = "c01ffb5ad4ee67bc6d9521f6740354f9980c5faa26286c0d16f6fbb287cb616e"
-
-[[files]]
 file = "mods/thermal-dynamics.pw.toml"
 hash = "f00e247eede31df32e4b5b201e3cd99e746c76a5ce504e64a2ea10a8ca0fd576"
 metafile = true
@@ -20042,6 +20038,11 @@ metafile = true
 [[files]]
 file = "mods/vault-filters.pw.toml"
 hash = "a87eddc81c59f27c1c23acd2e26c5021506fe2d690304c987167329fc0e4f9d3"
+metafile = true
+
+[[files]]
+file = "mods/vault-hunters-official-mod.pw.toml"
+hash = "f971aa88c843a2358056217e74fa9ed72f2f89033d773b6cc2bb10e4924b283c"
 metafile = true
 
 [[files]]
